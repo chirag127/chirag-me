@@ -7,8 +7,8 @@
     "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
     "poster": "https://image.tmdb.org/t/p/w342/360qdtu2hLnqMu8SVHMywn420w1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-    "rating": 9.084,
-    "votes": 516,
+    "rating": 9.078,
+    "votes": 517,
     "release": "2026-08-25",
     "genres": [
       16,
@@ -16,7 +16,7 @@
       12,
       18
     ],
-    "popularity": 24.6797
+    "popularity": 22.414
   },
   {
     "id": 980431,
@@ -35,7 +35,7 @@
       14,
       28
     ],
-    "popularity": 43.9019
+    "popularity": 40.6464
   },
   {
     "id": 1007757,
@@ -45,8 +45,8 @@
     "overview": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
     "poster": "https://image.tmdb.org/t/p/w342/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
-    "rating": 8.827,
-    "votes": 2317,
+    "rating": 8.8,
+    "votes": 2319,
     "release": "2026-05-01",
     "genres": [
       12,
@@ -54,7 +54,7 @@
       10751,
       14
     ],
-    "popularity": 25.3795
+    "popularity": 25.3689
   },
   {
     "id": 1311031,
@@ -64,15 +64,15 @@
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "poster": "https://image.tmdb.org/t/p/w342/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "rating": 8.8,
-    "votes": 2407,
+    "rating": 8.799,
+    "votes": 2409,
     "release": "2025-07-18",
     "genres": [
       16,
       28,
       14
     ],
-    "popularity": 37.2413
+    "popularity": 34.4699
   },
   {
     "id": 1632181,
@@ -89,7 +89,7 @@
       35,
       10749
     ],
-    "popularity": 10.4162
+    "popularity": 9.272
   },
   {
     "id": 278,
@@ -100,13 +100,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
     "rating": 8.735,
-    "votes": 31952,
+    "votes": 31959,
     "release": "1994-09-23",
     "genres": [
       18,
       80
     ],
-    "popularity": 48.1763
+    "popularity": 49.541
   },
   {
     "id": 1621552,
@@ -116,15 +116,15 @@
     "overview": "Two Mexican officers must survive the final hours of their shift after crossing a ruthless cartel boss.",
     "poster": "https://image.tmdb.org/t/p/w342/alpf5v4UqSFawPmG9RX03Or4BDk.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
-    "rating": 8.732,
-    "votes": 1004,
+    "rating": 8.733,
+    "votes": 1005,
     "release": "2026-08-21",
     "genres": [
       80,
       28,
       53
     ],
-    "popularity": 20.5003
+    "popularity": 18.7789
   },
   {
     "id": 238,
@@ -135,13 +135,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ejdD20cdHNFAYAN2DlqPToXKyzx.jpg",
     "rating": 8.689,
-    "votes": 24064,
+    "votes": 24074,
     "release": "1972-03-14",
     "genres": [
       18,
       80
     ],
-    "popularity": 51.5066
+    "popularity": 51.0363
   },
   {
     "id": 687163,
@@ -152,13 +152,64 @@
     "poster": "https://image.tmdb.org/t/p/w342/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "rating": 8.616,
-    "votes": 9055,
+    "votes": 9068,
     "release": "2026-03-15",
     "genres": [
       878,
       12
     ],
-    "popularity": 62.762
+    "popularity": 62.6916
+  },
+  {
+    "id": 389,
+    "tmdb_id": 389,
+    "type": "movie",
+    "title": "12 Angry Men",
+    "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
+    "poster": "https://image.tmdb.org/t/p/w342/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+    "rating": 8.578,
+    "votes": 10646,
+    "release": "1957-04-10",
+    "genres": [
+      18
+    ],
+    "popularity": 22.578
+  },
+  {
+    "id": 240,
+    "tmdb_id": 240,
+    "type": "movie",
+    "title": "The Godfather Part II",
+    "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
+    "poster": "https://image.tmdb.org/t/p/w342/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kGzFbGhp99zva6oZODW5atUtnqi.jpg",
+    "rating": 8.574,
+    "votes": 14677,
+    "release": "1974-12-20",
+    "genres": [
+      18,
+      80
+    ],
+    "popularity": 27.3727
+  },
+  {
+    "id": 424,
+    "tmdb_id": 424,
+    "type": "movie",
+    "title": "Schindler's List",
+    "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+    "poster": "https://image.tmdb.org/t/p/w342/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+    "rating": 8.571,
+    "votes": 18248,
+    "release": "1993-12-15",
+    "genres": [
+      18,
+      36,
+      10752
+    ],
+    "popularity": 24.0848
   },
   {
     "id": 1232449,
@@ -175,58 +226,7 @@
       18,
       10749
     ],
-    "popularity": 13.5971
-  },
-  {
-    "id": 389,
-    "tmdb_id": 389,
-    "type": "movie",
-    "title": "12 Angry Men",
-    "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
-    "poster": "https://image.tmdb.org/t/p/w342/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
-    "rating": 8.577,
-    "votes": 10645,
-    "release": "1957-04-10",
-    "genres": [
-      18
-    ],
-    "popularity": 23.7126
-  },
-  {
-    "id": 240,
-    "tmdb_id": 240,
-    "type": "movie",
-    "title": "The Godfather Part II",
-    "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
-    "poster": "https://image.tmdb.org/t/p/w342/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kGzFbGhp99zva6oZODW5atUtnqi.jpg",
-    "rating": 8.574,
-    "votes": 14672,
-    "release": "1974-12-20",
-    "genres": [
-      18,
-      80
-    ],
-    "popularity": 26.8405
-  },
-  {
-    "id": 424,
-    "tmdb_id": 424,
-    "type": "movie",
-    "title": "Schindler's List",
-    "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
-    "poster": "https://image.tmdb.org/t/p/w342/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
-    "rating": 8.57,
-    "votes": 18244,
-    "release": "1993-12-15",
-    "genres": [
-      18,
-      36,
-      10752
-    ],
-    "popularity": 24.4756
+    "popularity": 13.7069
   },
   {
     "id": 936075,
@@ -236,14 +236,14 @@
     "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
     "poster": "https://image.tmdb.org/t/p/w342/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-    "rating": 8.564,
-    "votes": 4794,
+    "rating": 8.561,
+    "votes": 4804,
     "release": "2026-04-22",
     "genres": [
       10402,
       18
     ],
-    "popularity": 33.4608
+    "popularity": 34.0376
   },
   {
     "id": 1218925,
@@ -251,10 +251,10 @@
     "type": "movie",
     "title": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
-    "poster": "https://image.tmdb.org/t/p/w342/i69jR67amezdJ3sx6OOvOGn7HAR.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/jRCu8F0nypHTj9O2ofVZ42FcPER.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
-    "rating": 8.5,
-    "votes": 1325,
+    "rating": 8.552,
+    "votes": 1331,
     "release": "2025-09-19",
     "genres": [
       16,
@@ -262,7 +262,7 @@
       10749,
       14
     ],
-    "popularity": 34.4441
+    "popularity": 33.1039
   },
   {
     "id": 155,
@@ -273,14 +273,14 @@
     "poster": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
     "rating": 8.54,
-    "votes": 37497,
+    "votes": 37506,
     "release": "2008-07-16",
     "genres": [
       28,
       53,
       80
     ],
-    "popularity": 49.9543
+    "popularity": 48.2694
   },
   {
     "id": 129,
@@ -291,7 +291,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
     "rating": 8.537,
-    "votes": 19298,
+    "votes": 19308,
     "release": "2001-07-20",
     "genres": [
       16,
@@ -299,7 +299,7 @@
       14,
       12
     ],
-    "popularity": 43.9737
+    "popularity": 43.9228
   },
   {
     "id": 1630423,
@@ -317,7 +317,7 @@
       18,
       10749
     ],
-    "popularity": 11.2351
+    "popularity": 10.4412
   },
   {
     "id": 122,
@@ -328,14 +328,14 @@
     "poster": "https://image.tmdb.org/t/p/w342/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
     "rating": 8.509,
-    "votes": 27920,
+    "votes": 27928,
     "release": "2003-12-17",
     "genres": [
       12,
       14,
       28
     ],
-    "popularity": 33.8556
+    "popularity": 34.9826
   },
   {
     "id": 497,
@@ -346,13 +346,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
     "rating": 8.504,
-    "votes": 20209,
+    "votes": 20213,
     "release": "1999-12-10",
     "genres": [
       14,
       18,
       80
     ],
-    "popularity": 29.0872
+    "popularity": 29.5105
   }
 ]
