@@ -7,13 +7,13 @@
     "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
     "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-    "rating": 7.684,
-    "votes": 305,
+    "rating": 7.691,
+    "votes": 306,
     "release": "2022-01-24",
     "genres": [
       18
     ],
-    "popularity": 1309.0062
+    "popularity": 1167.6663
   },
   {
     "id": 37678,
@@ -29,7 +29,61 @@
     "genres": [
       10764
     ],
-    "popularity": 911.8986
+    "popularity": 776.8971
+  },
+  {
+    "id": 2734,
+    "tmdb_id": 2734,
+    "type": "tv",
+    "title": "Law & Order: Special Victims Unit",
+    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+    "rating": 7.962,
+    "votes": 4433,
+    "release": "1999-09-20",
+    "genres": [
+      80,
+      18,
+      9648
+    ],
+    "popularity": 737.2484
+  },
+  {
+    "id": 22980,
+    "tmdb_id": 22980,
+    "type": "tv",
+    "title": "Watch What Happens Live with Andy Cohen",
+    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
+    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+    "rating": 4.9,
+    "votes": 102,
+    "release": "2009-07-16",
+    "genres": [
+      10767,
+      35
+    ],
+    "popularity": 799.4683
+  },
+  {
+    "id": 1877,
+    "tmdb_id": 1877,
+    "type": "tv",
+    "title": "Phineas and Ferb",
+    "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
+    "poster": "https://image.tmdb.org/t/p/w342/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+    "rating": 7.895,
+    "votes": 1102,
+    "release": "2007-08-17",
+    "genres": [
+      16,
+      35,
+      10751,
+      10765
+    ],
+    "popularity": 586.3218
   },
   {
     "id": 46923,
@@ -47,44 +101,7 @@
       18,
       9648
     ],
-    "popularity": 725.7448
-  },
-  {
-    "id": 2734,
-    "tmdb_id": 2734,
-    "type": "tv",
-    "title": "Law & Order: Special Victims Unit",
-    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-    "rating": 8,
-    "votes": 4431,
-    "release": "1999-09-20",
-    "genres": [
-      80,
-      18,
-      9648
-    ],
-    "popularity": 862.6854
-  },
-  {
-    "id": 1877,
-    "tmdb_id": 1877,
-    "type": "tv",
-    "title": "Phineas and Ferb",
-    "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
-    "poster": "https://image.tmdb.org/t/p/w342/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
-    "rating": 7.894,
-    "votes": 1101,
-    "release": "2007-08-17",
-    "genres": [
-      16,
-      35,
-      10751,
-      10765
-    ],
-    "popularity": 742.1694
+    "popularity": 417.0958
   },
   {
     "id": 456,
@@ -95,30 +112,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
     "rating": 8.03,
-    "votes": 11204,
+    "votes": 11210,
     "release": "1989-12-17",
     "genres": [
       16,
       35
     ],
-    "popularity": 708.6538
-  },
-  {
-    "id": 22980,
-    "tmdb_id": 22980,
-    "type": "tv",
-    "title": "Watch What Happens Live with Andy Cohen",
-    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
-    "rating": 4.9,
-    "votes": 102,
-    "release": "2009-07-16",
-    "genres": [
-      10767,
-      35
-    ],
-    "popularity": 748.8371
+    "popularity": 621.6683
   },
   {
     "id": 33238,
@@ -135,7 +135,7 @@
       35,
       10764
     ],
-    "popularity": 545.7809
+    "popularity": 553.6685
   },
   {
     "id": 2224,
@@ -152,7 +152,7 @@
       10763,
       35
     ],
-    "popularity": 417.071
+    "popularity": 439.099
   },
   {
     "id": 11890,
@@ -168,7 +168,7 @@
     "genres": [
       10766
     ],
-    "popularity": 403.5628
+    "popularity": 425.8287
   },
   {
     "id": 549,
@@ -185,25 +185,7 @@
       80,
       18
     ],
-    "popularity": 379.535
-  },
-  {
-    "id": 4614,
-    "tmdb_id": 4614,
-    "type": "tv",
-    "title": "NCIS",
-    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-    "rating": 7.6,
-    "votes": 2630,
-    "release": "2003-09-23",
-    "genres": [
-      80,
-      18,
-      10759
-    ],
-    "popularity": 329.1855
+    "popularity": 377.5371
   },
   {
     "id": 291,
@@ -219,23 +201,7 @@
     "genres": [
       10766
     ],
-    "popularity": 341.5005
-  },
-  {
-    "id": 4656,
-    "tmdb_id": 4656,
-    "type": "tv",
-    "title": "Raw",
-    "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-    "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
-    "rating": 6.7,
-    "votes": 387,
-    "release": "1993-01-11",
-    "genres": [
-      10764
-    ],
-    "popularity": 319.9474
+    "popularity": 357.9603
   },
   {
     "id": 206559,
@@ -251,7 +217,41 @@
     "genres": [
       10766
     ],
-    "popularity": 332.627
+    "popularity": 341.3113
+  },
+  {
+    "id": 4614,
+    "tmdb_id": 4614,
+    "type": "tv",
+    "title": "NCIS",
+    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+    "rating": 7.602,
+    "votes": 2631,
+    "release": "2003-09-23",
+    "genres": [
+      80,
+      18,
+      10759
+    ],
+    "popularity": 328.0495
+  },
+  {
+    "id": 4656,
+    "tmdb_id": 4656,
+    "type": "tv",
+    "title": "Raw",
+    "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
+    "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
+    "rating": 6.7,
+    "votes": 387,
+    "release": "1993-01-11",
+    "genres": [
+      10764
+    ],
+    "popularity": 324.0896
   },
   {
     "id": 57775,
@@ -268,7 +268,7 @@
       16,
       35
     ],
-    "popularity": 302.9081
+    "popularity": 311.8393
   },
   {
     "id": 2661,
@@ -286,7 +286,7 @@
       10765,
       18
     ],
-    "popularity": 292.6363
+    "popularity": 301.5546
   },
   {
     "id": 153312,
@@ -296,15 +296,15 @@
     "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
     "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-    "rating": 8.322,
-    "votes": 2982,
+    "rating": 8.324,
+    "votes": 2987,
     "release": "2022-11-13",
     "genres": [
       80,
       18,
       35
     ],
-    "popularity": 273.1717
+    "popularity": 255.2279
   },
   {
     "id": 1871,
@@ -322,7 +322,7 @@
       18,
       80
     ],
-    "popularity": 268.9211
+    "popularity": 278.6353
   },
   {
     "id": 81329,
@@ -338,6 +338,6 @@
     "genres": [
       10766
     ],
-    "popularity": 254.0338
+    "popularity": 250.3777
   }
 ]
