@@ -8,14 +8,14 @@
     "poster": "https://image.tmdb.org/t/p/w342/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
     "rating": 7.668,
-    "votes": 29327,
+    "votes": 29343,
     "release": "2008-04-30",
     "genres": [
       28,
       878,
       12
     ],
-    "popularity": 309.9147
+    "popularity": 181.7538
   },
   {
     "id": 1300968,
@@ -24,71 +24,16 @@
     "title": "The Hunger Games: Sunrise on the Reaping",
     "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "rating": 7.685,
-    "votes": 470,
+    "backdrop": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+    "rating": 7.7,
+    "votes": 500,
     "release": "2026-11-18",
     "genres": [
       878,
       28,
       12
     ],
-    "popularity": 314.2514
-  },
-  {
-    "id": 801688,
-    "tmdb_id": 801688,
-    "type": "movie",
-    "title": "Kalki 2898-AD",
-    "overview": "In the year 2898 AD, around 6000 years after Kurukshetra war, Ashwatthama gears up for his final battle of redemption at the sign of hope in a dystopian world and Bhairava, a wisecracking and self-interested bounty hunter, tired of the perilous life becomes the hurdle in the process.",
-    "poster": "https://image.tmdb.org/t/p/w342/xRKmgcRUpjDubuWdHWpnXsdytY5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/seAIZLEq2Il2psjMUREDbSdRmbu.jpg",
-    "rating": 6.417,
-    "votes": 217,
-    "release": "2024-06-26",
-    "genres": [
-      18,
-      28,
-      14,
-      878
-    ],
-    "popularity": 249.4241
-  },
-  {
-    "id": 1368337,
-    "tmdb_id": 1368337,
-    "type": "movie",
-    "title": "The Odyssey",
-    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-    "rating": 8.033,
-    "votes": 5661,
-    "release": "2026-07-15",
-    "genres": [
-      12,
-      28,
-      14
-    ],
-    "popularity": 274.19
-  },
-  {
-    "id": 969681,
-    "tmdb_id": 969681,
-    "type": "movie",
-    "title": "Spider-Man: Brand New Day",
-    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-    "rating": 8.452,
-    "votes": 7219,
-    "release": "2026-07-29",
-    "genres": [
-      878,
-      28,
-      12
-    ],
-    "popularity": 273.9761
+    "popularity": 293.926
   },
   {
     "id": 1003596,
@@ -96,7 +41,7 @@
     "type": "movie",
     "title": "Avengers: Doomsday",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "poster": "https://image.tmdb.org/t/p/w342/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
     "rating": 0,
     "votes": 0,
@@ -106,7 +51,79 @@
       28,
       12
     ],
-    "popularity": 263.0783
+    "popularity": 267.8189
+  },
+  {
+    "id": 969681,
+    "tmdb_id": 969681,
+    "type": "movie",
+    "title": "Spider-Man: Brand New Day",
+    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "rating": 8.449,
+    "votes": 7249,
+    "release": "2026-07-29",
+    "genres": [
+      878,
+      28,
+      12
+    ],
+    "popularity": 251.0913
+  },
+  {
+    "id": 801688,
+    "tmdb_id": 801688,
+    "type": "movie",
+    "title": "Kalki 2898-AD",
+    "overview": "In the year 2898 AD, around 6000 years after Kurukshetra war, Ashwatthama gears up for his final battle of redemption at the sign of hope in a dystopian world and Bhairava, a wisecracking and self-interested bounty hunter, tired of the perilous life becomes the hurdle in the process.",
+    "poster": "https://image.tmdb.org/t/p/w342/xRKmgcRUpjDubuWdHWpnXsdytY5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/seAIZLEq2Il2psjMUREDbSdRmbu.jpg",
+    "rating": 6.4,
+    "votes": 218,
+    "release": "2024-06-26",
+    "genres": [
+      18,
+      28,
+      14,
+      878
+    ],
+    "popularity": 171.2747
+  },
+  {
+    "id": 1368337,
+    "tmdb_id": 1368337,
+    "type": "movie",
+    "title": "The Odyssey",
+    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+    "rating": 8.037,
+    "votes": 5702,
+    "release": "2026-07-15",
+    "genres": [
+      12,
+      28,
+      14
+    ],
+    "popularity": 235.0188
+  },
+  {
+    "id": 1153576,
+    "tmdb_id": 1153576,
+    "type": "movie",
+    "title": "Street Fighter",
+    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+    "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+    "rating": 6.415,
+    "votes": 447,
+    "release": "2026-10-13",
+    "genres": [
+      28,
+      14
+    ],
+    "popularity": 220.7418
   },
   {
     "id": 1263337,
@@ -116,49 +133,14 @@
     "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
     "poster": "https://image.tmdb.org/t/p/w342/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-    "rating": 7.937,
-    "votes": 1330,
+    "rating": 7.945,
+    "votes": 1352,
     "release": "2026-09-23",
     "genres": [
       12,
       53
     ],
-    "popularity": 207.8027
-  },
-  {
-    "id": 1153576,
-    "tmdb_id": 1153576,
-    "type": "movie",
-    "title": "Street Fighter",
-    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-    "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
-    "rating": 6.421,
-    "votes": 401,
-    "release": "2026-10-13",
-    "genres": [
-      28,
-      14
-    ],
-    "popularity": 213.0524
-  },
-  {
-    "id": 1423191,
-    "tmdb_id": 1423191,
-    "type": "movie",
-    "title": "Resident Evil",
-    "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-    "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-    "rating": 7.523,
-    "votes": 2676,
-    "release": "2026-09-16",
-    "genres": [
-      27,
-      878,
-      12
-    ],
-    "popularity": 156.7707
+    "popularity": 171.108
   },
   {
     "id": 1741617,
@@ -168,14 +150,32 @@
     "overview": "On Halloween night, six teens enter a candy-coated labyrinth from the tale of Hansel and Gretel, where a deadly Witch turns temptation into traps-and resisting the sweetest lure is their only way out.",
     "poster": "https://image.tmdb.org/t/p/w342/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
-    "rating": 6.8,
-    "votes": 9,
+    "rating": 6.65,
+    "votes": 10,
     "release": "2026-08-01",
     "genres": [
       27,
       14
     ],
-    "popularity": 170.2579
+    "popularity": 149.0346
+  },
+  {
+    "id": 1423191,
+    "tmdb_id": 1423191,
+    "type": "movie",
+    "title": "Resident Evil",
+    "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+    "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+    "rating": 7.53,
+    "votes": 2701,
+    "release": "2026-09-16",
+    "genres": [
+      27,
+      878,
+      12
+    ],
+    "popularity": 131.326
   },
   {
     "id": 1400837,
@@ -185,13 +185,13 @@
     "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
     "poster": "https://image.tmdb.org/t/p/w342/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
-    "rating": 6.586,
-    "votes": 684,
+    "rating": 6.585,
+    "votes": 697,
     "release": "2026-10-07",
     "genres": [
       27
     ],
-    "popularity": 142.6157
+    "popularity": 114.5944
   },
   {
     "id": 1058424,
@@ -201,15 +201,15 @@
     "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
     "poster": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-    "rating": 6.906,
-    "votes": 810,
+    "rating": 6.9,
+    "votes": 820,
     "release": "2026-07-15",
     "genres": [
       878,
       9648,
       28
     ],
-    "popularity": 129.8334
+    "popularity": 108.1171
   },
   {
     "id": 1765072,
@@ -219,13 +219,13 @@
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-    "rating": 8.5,
-    "votes": 300,
+    "rating": 8.402,
+    "votes": 323,
     "release": "2026-10-16",
     "genres": [
       99
     ],
-    "popularity": 127.4741
+    "popularity": 125.4892
   },
   {
     "id": 1595124,
@@ -235,8 +235,8 @@
     "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
     "poster": "https://image.tmdb.org/t/p/w342/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-    "rating": 7.2,
-    "votes": 142,
+    "rating": 7.158,
+    "votes": 155,
     "release": "2026-11-20",
     "genres": [
       16,
@@ -245,42 +245,7 @@
       12,
       14
     ],
-    "popularity": 111.356
-  },
-  {
-    "id": 1507696,
-    "tmdb_id": 1507696,
-    "type": "movie",
-    "title": "Apocalypse Z: New World",
-    "overview": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
-    "poster": "https://image.tmdb.org/t/p/w342/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-    "rating": 6.162,
-    "votes": 274,
-    "release": "2026-10-09",
-    "genres": [
-      28,
-      53,
-      27
-    ],
-    "popularity": 94.1645
-  },
-  {
-    "id": 1496696,
-    "tmdb_id": 1496696,
-    "type": "movie",
-    "title": "Breeder",
-    "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-    "poster": "https://image.tmdb.org/t/p/w342/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
-    "rating": 7.116,
-    "votes": 56,
-    "release": "2026-10-28",
-    "genres": [
-      27,
-      53
-    ],
-    "popularity": 98.8499
+    "popularity": 101.6434
   },
   {
     "id": 1458300,
@@ -290,49 +255,32 @@
     "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
     "poster": "https://image.tmdb.org/t/p/w342/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-    "rating": 7.5,
-    "votes": 117,
+    "rating": 7.485,
+    "votes": 138,
     "release": "2026-10-29",
     "genres": [
       10752,
       18
     ],
-    "popularity": 106.6626
+    "popularity": 103.2645
   },
   {
-    "id": 1244523,
-    "tmdb_id": 1244523,
+    "id": 1400940,
+    "tmdb_id": 1400940,
     "type": "movie",
-    "title": "Beware Boiúna",
-    "overview": "A medical mission deep in the Amazon becomes a desperate fight for survival when a colossal ancient predator awakens, turning the jungle into a deadly battleground where nature decides who lives and dies.",
-    "poster": "https://image.tmdb.org/t/p/w342/tENVMxKvOkslv8kagVNdIEQ13RT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9nU0FKNefmhbgi2xXlvZchZsqwm.jpg",
-    "rating": 5.949,
-    "votes": 78,
-    "release": "2026-10-01",
+    "title": "Clayface",
+    "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+    "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+    "rating": 7.4,
+    "votes": 517,
+    "release": "2026-10-19",
     "genres": [
-      12,
       27,
-      53
+      53,
+      878
     ],
-    "popularity": 85.7833
-  },
-  {
-    "id": 1551025,
-    "tmdb_id": 1551025,
-    "type": "movie",
-    "title": "Guarding Stars",
-    "overview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
-    "poster": "https://image.tmdb.org/t/p/w342/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-    "rating": 6.783,
-    "votes": 175,
-    "release": "2026-11-18",
-    "genres": [
-      10749,
-      35
-    ],
-    "popularity": 95.7353
+    "popularity": 103.4204
   },
   {
     "id": 1406492,
@@ -351,6 +299,59 @@
       10751,
       27
     ],
-    "popularity": 102.4486
+    "popularity": 82.9525
+  },
+  {
+    "id": 1538497,
+    "tmdb_id": 1538497,
+    "type": "movie",
+    "title": "Hexed",
+    "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+    "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+    "rating": 6.486,
+    "votes": 73,
+    "release": "2026-11-25",
+    "genres": [
+      16,
+      12,
+      14,
+      10751,
+      35
+    ],
+    "popularity": 99.6886
+  },
+  {
+    "id": 1496696,
+    "tmdb_id": 1496696,
+    "type": "movie",
+    "title": "Breeder",
+    "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
+    "poster": "https://image.tmdb.org/t/p/w342/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+    "rating": 7.075,
+    "votes": 60,
+    "release": "2026-10-28",
+    "genres": [
+      27,
+      53
+    ],
+    "popularity": 83.9612
+  },
+  {
+    "id": 1280115,
+    "tmdb_id": 1280115,
+    "type": "movie",
+    "title": "Way of the Warrior Kid",
+    "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+    "poster": "https://image.tmdb.org/t/p/w342/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+    "rating": 7.974,
+    "votes": 117,
+    "release": "2026-11-24",
+    "genres": [
+      18
+    ],
+    "popularity": 98.3508
   }
 ]

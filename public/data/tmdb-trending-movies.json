@@ -1,11 +1,29 @@
 [
   {
+    "id": 1300968,
+    "tmdb_id": 1300968,
+    "type": "movie",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+    "rating": 7.658,
+    "votes": 506,
+    "release": "2026-11-18",
+    "genres": [
+      878,
+      28,
+      12
+    ],
+    "popularity": 293.926
+  },
+  {
     "id": 1003596,
     "tmdb_id": 1003596,
     "type": "movie",
     "title": "Avengers: Doomsday",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "poster": "https://image.tmdb.org/t/p/w342/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
     "rating": 0,
     "votes": 0,
@@ -15,42 +33,7 @@
       28,
       12
     ],
-    "popularity": 263.0783
-  },
-  {
-    "id": 1153576,
-    "tmdb_id": 1153576,
-    "type": "movie",
-    "title": "Street Fighter",
-    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-    "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
-    "rating": 6.475,
-    "votes": 413,
-    "release": "2026-10-13",
-    "genres": [
-      28,
-      14
-    ],
-    "popularity": 213.0524
-  },
-  {
-    "id": 1300968,
-    "tmdb_id": 1300968,
-    "type": "movie",
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
-    "rating": 7.7,
-    "votes": 476,
-    "release": "2026-11-18",
-    "genres": [
-      878,
-      28,
-      12
-    ],
-    "popularity": 314.2514
+    "popularity": 267.8189
   },
   {
     "id": 1538497,
@@ -60,17 +43,171 @@
     "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
     "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-    "rating": 6.477,
-    "votes": 66,
+    "rating": 6.486,
+    "votes": 74,
     "release": "2026-11-25",
     "genres": [
-      12,
       16,
+      12,
       14,
       10751,
       35
     ],
-    "popularity": 100.5914
+    "popularity": 99.6886
+  },
+  {
+    "id": 1458300,
+    "tmdb_id": 1458300,
+    "type": "movie",
+    "title": "The Mosquito Bowl",
+    "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+    "poster": "https://image.tmdb.org/t/p/w342/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+    "rating": 7.486,
+    "votes": 139,
+    "release": "2026-10-29",
+    "genres": [
+      10752,
+      18
+    ],
+    "popularity": 103.2645
+  },
+  {
+    "id": 1153576,
+    "tmdb_id": 1153576,
+    "type": "movie",
+    "title": "Street Fighter",
+    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+    "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+    "rating": 6.41,
+    "votes": 452,
+    "release": "2026-10-13",
+    "genres": [
+      28,
+      14
+    ],
+    "popularity": 220.7418
+  },
+  {
+    "id": 1280115,
+    "tmdb_id": 1280115,
+    "type": "movie",
+    "title": "Way of the Warrior Kid",
+    "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+    "poster": "https://image.tmdb.org/t/p/w342/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+    "rating": 7.974,
+    "votes": 118,
+    "release": "2026-11-24",
+    "genres": [
+      18
+    ],
+    "popularity": 98.3508
+  },
+  {
+    "id": 1480665,
+    "tmdb_id": 1480665,
+    "type": "movie",
+    "title": "The Hunchback, Soul of Paris",
+    "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+    "poster": "https://image.tmdb.org/t/p/w342/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+    "rating": 6.494,
+    "votes": 88,
+    "release": "2026-11-27",
+    "genres": [
+      18
+    ],
+    "popularity": 85.8055
+  },
+  {
+    "id": 1281331,
+    "tmdb_id": 1281331,
+    "type": "movie",
+    "title": "The Social Reckoning",
+    "overview": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
+    "poster": "https://image.tmdb.org/t/p/w342/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
+    "rating": 6.9,
+    "votes": 228,
+    "release": "2026-10-07",
+    "genres": [
+      18,
+      53
+    ],
+    "popularity": 55.7686
+  },
+  {
+    "id": 1195803,
+    "tmdb_id": 1195803,
+    "type": "movie",
+    "title": "Wicker",
+    "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
+    "poster": "https://image.tmdb.org/t/p/w342/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+    "rating": 7.6,
+    "votes": 104,
+    "release": "2026-10-21",
+    "genres": [
+      10749,
+      14,
+      35
+    ],
+    "popularity": 76.7122
+  },
+  {
+    "id": 969681,
+    "tmdb_id": 969681,
+    "type": "movie",
+    "title": "Spider-Man: Brand New Day",
+    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "rating": 8.448,
+    "votes": 7255,
+    "release": "2026-07-29",
+    "genres": [
+      878,
+      28,
+      12
+    ],
+    "popularity": 251.0913
+  },
+  {
+    "id": 1368337,
+    "tmdb_id": 1368337,
+    "type": "movie",
+    "title": "The Odyssey",
+    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+    "rating": 8.037,
+    "votes": 5706,
+    "release": "2026-07-15",
+    "genres": [
+      12,
+      28,
+      14
+    ],
+    "popularity": 235.0188
+  },
+  {
+    "id": 1078446,
+    "tmdb_id": 1078446,
+    "type": "movie",
+    "title": "Violent Night 2",
+    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+    "poster": "https://image.tmdb.org/t/p/w342/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+    "rating": 7.1,
+    "votes": 4,
+    "release": "2026-12-02",
+    "genres": [
+      28,
+      35
+    ],
+    "popularity": 28.5432
   },
   {
     "id": 1170608,
@@ -87,161 +224,7 @@
       878,
       12
     ],
-    "popularity": 54.5824
-  },
-  {
-    "id": 1368337,
-    "tmdb_id": 1368337,
-    "type": "movie",
-    "title": "The Odyssey",
-    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-    "rating": 8.033,
-    "votes": 5664,
-    "release": "2026-07-15",
-    "genres": [
-      12,
-      28,
-      14
-    ],
-    "popularity": 274.19
-  },
-  {
-    "id": 1400940,
-    "tmdb_id": 1400940,
-    "type": "movie",
-    "title": "Clayface",
-    "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-    "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-    "rating": 7.4,
-    "votes": 506,
-    "release": "2026-10-19",
-    "genres": [
-      27,
-      53,
-      878
-    ],
-    "popularity": 84.8687
-  },
-  {
-    "id": 969681,
-    "tmdb_id": 969681,
-    "type": "movie",
-    "title": "Spider-Man: Brand New Day",
-    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-    "rating": 8.5,
-    "votes": 7221,
-    "release": "2026-07-29",
-    "genres": [
-      878,
-      28,
-      12
-    ],
-    "popularity": 273.9761
-  },
-  {
-    "id": 1458300,
-    "tmdb_id": 1458300,
-    "type": "movie",
-    "title": "The Mosquito Bowl",
-    "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-    "poster": "https://image.tmdb.org/t/p/w342/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-    "rating": 7.496,
-    "votes": 119,
-    "release": "2026-10-29",
-    "genres": [
-      10752,
-      18
-    ],
-    "popularity": 106.6626
-  },
-  {
-    "id": 1480665,
-    "tmdb_id": 1480665,
-    "type": "movie",
-    "title": "The Hunchback, Soul of Paris",
-    "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-    "poster": "https://image.tmdb.org/t/p/w342/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-    "rating": 6.768,
-    "votes": 69,
-    "release": "2026-11-27",
-    "genres": [
-      18
-    ],
-    "popularity": 86.4326
-  },
-  {
-    "id": 1765072,
-    "tmdb_id": 1765072,
-    "type": "movie",
-    "title": "You Can See Everything",
-    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-    "rating": 8.449,
-    "votes": 304,
-    "release": "2026-10-16",
-    "genres": [
-      99
-    ],
-    "popularity": 127.4741
-  },
-  {
-    "id": 1280115,
-    "tmdb_id": 1280115,
-    "type": "movie",
-    "title": "Way of the Warrior Kid",
-    "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
-    "poster": "https://image.tmdb.org/t/p/w342/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-    "rating": 7.948,
-    "votes": 97,
-    "release": "2026-11-24",
-    "genres": [
-      18
-    ],
-    "popularity": 95.7545
-  },
-  {
-    "id": 1281331,
-    "tmdb_id": 1281331,
-    "type": "movie",
-    "title": "The Social Reckoning",
-    "overview": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
-    "poster": "https://image.tmdb.org/t/p/w342/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
-    "rating": 6.878,
-    "votes": 222,
-    "release": "2026-10-07",
-    "genres": [
-      18,
-      53
-    ],
-    "popularity": 64.8011
-  },
-  {
-    "id": 1195803,
-    "tmdb_id": 1195803,
-    "type": "movie",
-    "title": "Wicker",
-    "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
-    "poster": "https://image.tmdb.org/t/p/w342/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-    "rating": 7.54,
-    "votes": 99,
-    "release": "2026-10-21",
-    "genres": [
-      10749,
-      14,
-      35
-    ],
-    "popularity": 82.8161
+    "popularity": 62.937
   },
   {
     "id": 1595124,
@@ -251,8 +234,8 @@
     "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
     "poster": "https://image.tmdb.org/t/p/w342/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-    "rating": 7.171,
-    "votes": 146,
+    "rating": 7.157,
+    "votes": 156,
     "release": "2026-11-20",
     "genres": [
       16,
@@ -261,7 +244,57 @@
       12,
       14
     ],
-    "popularity": 111.356
+    "popularity": 101.6434
+  },
+  {
+    "id": 1765072,
+    "tmdb_id": 1765072,
+    "type": "movie",
+    "title": "You Can See Everything",
+    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+    "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+    "rating": 8.401,
+    "votes": 324,
+    "release": "2026-10-16",
+    "genres": [
+      99
+    ],
+    "popularity": 125.4892
+  },
+  {
+    "id": 1255833,
+    "tmdb_id": 1255833,
+    "type": "movie",
+    "title": "Whalefall",
+    "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+    "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/dUzzwJpX4Fiet2QJy5P1TxpW1Qa.jpg",
+    "rating": 6.699,
+    "votes": 196,
+    "release": "2026-10-14",
+    "genres": [
+      53
+    ],
+    "popularity": 71.2474
+  },
+  {
+    "id": 1400940,
+    "tmdb_id": 1400940,
+    "type": "movie",
+    "title": "Clayface",
+    "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+    "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+    "rating": 7.384,
+    "votes": 519,
+    "release": "2026-10-19",
+    "genres": [
+      27,
+      53,
+      878
+    ],
+    "popularity": 103.4204
   },
   {
     "id": 1400336,
@@ -271,82 +304,48 @@
     "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
     "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-    "rating": 7.181,
-    "votes": 58,
+    "rating": 7.3,
+    "votes": 67,
     "release": "2026-11-21",
     "genres": [
       35,
       10749
     ],
-    "popularity": 69.2353
+    "popularity": 65.7171
   },
   {
-    "id": 1423191,
-    "tmdb_id": 1423191,
+    "id": 1457866,
+    "tmdb_id": 1457866,
     "type": "movie",
-    "title": "Resident Evil",
-    "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-    "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-    "rating": 7.525,
-    "votes": 2683,
-    "release": "2026-09-16",
+    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+    "poster": "https://image.tmdb.org/t/p/w342/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
+    "rating": 7.9,
+    "votes": 33,
+    "release": "2026-11-24",
     "genres": [
-      27,
+      53,
+      80
+    ],
+    "popularity": 32.0464
+  },
+  {
+    "id": 1381071,
+    "tmdb_id": 1381071,
+    "type": "movie",
+    "title": "Godzilla Minus Zero",
+    "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+    "poster": "https://image.tmdb.org/t/p/w342/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+    "rating": 7.637,
+    "votes": 329,
+    "release": "2026-11-03",
+    "genres": [
       878,
-      12
-    ],
-    "popularity": 156.7707
-  },
-  {
-    "id": 1611767,
-    "tmdb_id": 1611767,
-    "type": "movie",
-    "title": "Clashing Through the Snow",
-    "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
-    "poster": "https://image.tmdb.org/t/p/w342/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
-    "rating": 6.19,
-    "votes": 100,
-    "release": "2026-11-23",
-    "genres": [
-      10749,
-      35
-    ],
-    "popularity": 58.5805
-  },
-  {
-    "id": 1496696,
-    "tmdb_id": 1496696,
-    "type": "movie",
-    "title": "Breeder",
-    "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there’s a catch.",
-    "poster": "https://image.tmdb.org/t/p/w342/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
-    "rating": 7.1,
-    "votes": 57,
-    "release": "2026-10-28",
-    "genres": [
       27,
-      53
+      28
     ],
-    "popularity": 98.8499
-  },
-  {
-    "id": 1078446,
-    "tmdb_id": 1078446,
-    "type": "movie",
-    "title": "Violent Night 2",
-    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-    "poster": "https://image.tmdb.org/t/p/w342/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
-    "rating": 5.8,
-    "votes": 2,
-    "release": "2026-12-02",
-    "genres": [
-      28,
-      35
-    ],
-    "popularity": 17.5951
+    "popularity": 52.8661
   }
 ]

@@ -1,5 +1,39 @@
 [
   {
+    "id": 81723,
+    "tmdb_id": 81723,
+    "type": "tv",
+    "title": "The Gilded Age",
+    "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+    "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+    "rating": 7.706,
+    "votes": 308,
+    "release": "2022-01-24",
+    "genres": [
+      18
+    ],
+    "popularity": 964.9928
+  },
+  {
+    "id": 79744,
+    "tmdb_id": 79744,
+    "type": "tv",
+    "title": "The Rookie",
+    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
+    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+    "rating": 8.53,
+    "votes": 3645,
+    "release": "2018-10-16",
+    "genres": [
+      80,
+      18,
+      35
+    ],
+    "popularity": 899.7206
+  },
+  {
     "id": 1420,
     "tmdb_id": 1420,
     "type": "tv",
@@ -8,30 +42,12 @@
     "poster": "https://image.tmdb.org/t/p/w342/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/959IFVeGqz2M6qGvQ1RxN2r6Mq6.jpg",
     "rating": 7.359,
-    "votes": 1794,
+    "votes": 1795,
     "release": "2011-09-20",
     "genres": [
       35
     ],
-    "popularity": 1089.8163
-  },
-  {
-    "id": 42009,
-    "tmdb_id": 42009,
-    "type": "tv",
-    "title": "Black Mirror",
-    "overview": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
-    "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
-    "rating": 8.293,
-    "votes": 6754,
-    "release": "2011-12-04",
-    "genres": [
-      10765,
-      18,
-      9648
-    ],
-    "popularity": 1002.3007
+    "popularity": 825.3283
   },
   {
     "id": 1438,
@@ -42,100 +58,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/aQTtua5pG490fMfeKgtYg5B853e.jpg",
     "rating": 8.638,
-    "votes": 2933,
+    "votes": 2935,
     "release": "2002-06-02",
     "genres": [
       80,
       18
     ],
-    "popularity": 1072.1527
-  },
-  {
-    "id": 95480,
-    "tmdb_id": 95480,
-    "type": "tv",
-    "title": "Slow Horses",
-    "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
-    "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
-    "rating": 8.092,
-    "votes": 1169,
-    "release": "2022-04-01",
-    "genres": [
-      80,
-      18,
-      9648
-    ],
-    "popularity": 983.7885
-  },
-  {
-    "id": 79744,
-    "tmdb_id": 79744,
-    "type": "tv",
-    "title": "The Rookie",
-    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
-    "rating": 8.532,
-    "votes": 3643,
-    "release": "2018-10-16",
-    "genres": [
-      80,
-      18,
-      35
-    ],
-    "popularity": 1099.7901
-  },
-  {
-    "id": 81723,
-    "tmdb_id": 81723,
-    "type": "tv",
-    "title": "The Gilded Age",
-    "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
-    "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-    "rating": 7.7,
-    "votes": 306,
-    "release": "2022-01-24",
-    "genres": [
-      18
-    ],
-    "popularity": 1167.6663
-  },
-  {
-    "id": 4620,
-    "tmdb_id": 4620,
-    "type": "tv",
-    "title": "Eureka",
-    "overview": "The sleepy Pacific Northwest town of Eureka is hiding a mysterious secret. The government has been relocating the world's geniuses and their families to this rustic town for years where innovation and chaos have lived hand in hand. U.S. Marshal Jack Carter stumbles upon this odd town after wrecking his car and becoming stranded there. When the denizens of the town unleash an unknown scientific creation, Carter jumps in to try to restore order and consequently learns of one of the country's best kept secrets.",
-    "poster": "https://image.tmdb.org/t/p/w342/f2l5hUk63hPqYTucnFy2HmElFV0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/8MQeyFsWrp2ILjbumtxrinmk7t4.jpg",
-    "rating": 7.7,
-    "votes": 761,
-    "release": "2006-07-18",
-    "genres": [
-      10765,
-      35,
-      18
-    ],
-    "popularity": 873.1155
-  },
-  {
-    "id": 247718,
-    "tmdb_id": 247718,
-    "type": "tv",
-    "title": "MobLand",
-    "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
-    "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-    "rating": 8.7,
-    "votes": 1332,
-    "release": "2025-03-30",
-    "genres": [
-      80,
-      18
-    ],
-    "popularity": 975.8942
+    "popularity": 819.2188
   },
   {
     "id": 84773,
@@ -146,13 +75,47 @@
     "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
     "rating": 7.225,
-    "votes": 4173,
+    "votes": 4177,
     "release": "2022-09-01",
     "genres": [
       10759,
       10765
     ],
-    "popularity": 959.7517
+    "popularity": 790.8383
+  },
+  {
+    "id": 22980,
+    "tmdb_id": 22980,
+    "type": "tv",
+    "title": "Watch What Happens Live with Andy Cohen",
+    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
+    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+    "rating": 4.942,
+    "votes": 103,
+    "release": "2009-07-16",
+    "genres": [
+      10767,
+      35
+    ],
+    "popularity": 783.7169
+  },
+  {
+    "id": 247718,
+    "tmdb_id": 247718,
+    "type": "tv",
+    "title": "MobLand",
+    "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
+    "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+    "rating": 8.679,
+    "votes": 1334,
+    "release": "2025-03-30",
+    "genres": [
+      80,
+      18
+    ],
+    "popularity": 769.0572
   },
   {
     "id": 5920,
@@ -162,15 +125,33 @@
     "overview": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
     "poster": "https://image.tmdb.org/t/p/w342/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
-    "rating": 8.42,
-    "votes": 5060,
+    "rating": 8.421,
+    "votes": 5066,
     "release": "2008-09-23",
     "genres": [
       80,
       18,
       9648
     ],
-    "popularity": 927.1525
+    "popularity": 757.0326
+  },
+  {
+    "id": 95480,
+    "tmdb_id": 95480,
+    "type": "tv",
+    "title": "Slow Horses",
+    "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
+    "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
+    "rating": 8.1,
+    "votes": 1169,
+    "release": "2022-04-01",
+    "genres": [
+      80,
+      18,
+      9648
+    ],
+    "popularity": 742.1831
   },
   {
     "id": 57243,
@@ -188,7 +169,107 @@
       18,
       10765
     ],
-    "popularity": 905.6429
+    "popularity": 732.5142
+  },
+  {
+    "id": 2691,
+    "tmdb_id": 2691,
+    "type": "tv",
+    "title": "Two and a Half Men",
+    "overview": "A hedonistic jingle writer's free-wheeling life comes to an abrupt halt when his brother and 10-year-old nephew move into his beach-front house.",
+    "poster": "https://image.tmdb.org/t/p/w342/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg",
+    "rating": 7.435,
+    "votes": 3873,
+    "release": "2003-09-22",
+    "genres": [
+      35
+    ],
+    "popularity": 722.0328
+  },
+  {
+    "id": 1421,
+    "tmdb_id": 1421,
+    "type": "tv",
+    "title": "Modern Family",
+    "overview": "The Pritchett-Dunphy-Tucker clan is a wonderfully large and blended family. They give us an honest and often hilarious look into the sometimes warm, sometimes twisted, embrace of the modern family.",
+    "poster": "https://image.tmdb.org/t/p/w342/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
+    "rating": 7.91,
+    "votes": 3662,
+    "release": "2009-09-23",
+    "genres": [
+      35
+    ],
+    "popularity": 698.6098
+  },
+  {
+    "id": 1100,
+    "tmdb_id": 1100,
+    "type": "tv",
+    "title": "How I Met Your Mother",
+    "overview": "A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
+    "poster": "https://image.tmdb.org/t/p/w342/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
+    "rating": 8.108,
+    "votes": 6130,
+    "release": "2005-09-19",
+    "genres": [
+      35
+    ],
+    "popularity": 680.9244
+  },
+  {
+    "id": 136315,
+    "tmdb_id": 136315,
+    "type": "tv",
+    "title": "The Bear",
+    "overview": "Carmy, a young fine-dining chef, comes home to Chicago to run his family sandwich shop. As he fights to transform the shop and himself, he works alongside a rough-around-the-edges crew that ultimately reveal themselves as his chosen family.",
+    "poster": "https://image.tmdb.org/t/p/w342/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
+    "rating": 8.152,
+    "votes": 2077,
+    "release": "2022-06-23",
+    "genres": [
+      18,
+      35
+    ],
+    "popularity": 679.108
+  },
+  {
+    "id": 42009,
+    "tmdb_id": 42009,
+    "type": "tv",
+    "title": "Black Mirror",
+    "overview": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+    "poster": "https://image.tmdb.org/t/p/w342/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
+    "rating": 8.294,
+    "votes": 6759,
+    "release": "2011-12-04",
+    "genres": [
+      10765,
+      18,
+      9648
+    ],
+    "popularity": 673.7376
+  },
+  {
+    "id": 80240,
+    "tmdb_id": 80240,
+    "type": "tv",
+    "title": "The Queen of Flow",
+    "overview": "Seventeen years after being wrongly imprisoned, a talented songwriter seeks justice against the men who caused her downfall and killed her family.",
+    "poster": "https://image.tmdb.org/t/p/w342/fuVuDYrs8sxvEolnYr0wCSvtyTi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uxKS3Wmi5xH3zRxZCo7retMpvPR.jpg",
+    "rating": 8,
+    "votes": 1585,
+    "release": "2018-06-12",
+    "genres": [
+      18,
+      80
+    ],
+    "popularity": 658.6462
   },
   {
     "id": 1413,
@@ -206,105 +287,7 @@
       9648,
       10765
     ],
-    "popularity": 820.0201
-  },
-  {
-    "id": 1100,
-    "tmdb_id": 1100,
-    "type": "tv",
-    "title": "How I Met Your Mother",
-    "overview": "A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
-    "poster": "https://image.tmdb.org/t/p/w342/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
-    "rating": 8.109,
-    "votes": 6127,
-    "release": "2005-09-19",
-    "genres": [
-      35
-    ],
-    "popularity": 844.0762
-  },
-  {
-    "id": 1421,
-    "tmdb_id": 1421,
-    "type": "tv",
-    "title": "Modern Family",
-    "overview": "The Pritchett-Dunphy-Tucker clan is a wonderfully large and blended family. They give us an honest and often hilarious look into the sometimes warm, sometimes twisted, embrace of the modern family.",
-    "poster": "https://image.tmdb.org/t/p/w342/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
-    "rating": 7.911,
-    "votes": 3659,
-    "release": "2009-09-23",
-    "genres": [
-      35
-    ],
-    "popularity": 843.3292
-  },
-  {
-    "id": 32573,
-    "tmdb_id": 32573,
-    "type": "tv",
-    "title": "Strike Back",
-    "overview": "The series follows John Porter, a former British Special Forces soldier, who is drafted back into service by Section 20, a fictional branch of the Secret Intelligence Service.",
-    "poster": "https://image.tmdb.org/t/p/w342/c0ItaC2Grf4WVJ06G87BjNn9pRs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/2tL3pNaPQb2ioEYswMkDGVTo1pt.jpg",
-    "rating": 7.4,
-    "votes": 424,
-    "release": "2010-05-05",
-    "genres": [
-      18,
-      10759
-    ],
-    "popularity": 711.5785
-  },
-  {
-    "id": 18347,
-    "tmdb_id": 18347,
-    "type": "tv",
-    "title": "Community",
-    "overview": "Follow the lives of a group of students at what is possibly the world’s worst community college in the fictional locale of Greendale, Colorado.",
-    "poster": "https://image.tmdb.org/t/p/w342/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1xRfgONYmK3T6FSmbtcuo8eyxVt.jpg",
-    "rating": 8,
-    "votes": 2264,
-    "release": "2009-09-17",
-    "genres": [
-      35
-    ],
-    "popularity": 783.9385
-  },
-  {
-    "id": 2691,
-    "tmdb_id": 2691,
-    "type": "tv",
-    "title": "Two and a Half Men",
-    "overview": "A hedonistic jingle writer's free-wheeling life comes to an abrupt halt when his brother and 10-year-old nephew move into his beach-front house.",
-    "poster": "https://image.tmdb.org/t/p/w342/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg",
-    "rating": 7.435,
-    "votes": 3873,
-    "release": "2003-09-22",
-    "genres": [
-      35
-    ],
-    "popularity": 930.2233
-  },
-  {
-    "id": 18165,
-    "tmdb_id": 18165,
-    "type": "tv",
-    "title": "The Vampire Diaries",
-    "overview": "The story of two vampire brothers obsessed with the same girl, who bears a striking resemblance to the beautiful but ruthless vampire they knew and loved in 1864.",
-    "poster": "https://image.tmdb.org/t/p/w342/aBkVgChtyyJaHyZh1gfd8DbzQon.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/cJYLon9ejKJV7ua03ab8Tj9u067.jpg",
-    "rating": 8.3,
-    "votes": 9871,
-    "release": "2009-09-10",
-    "genres": [
-      18,
-      10765
-    ],
-    "popularity": 782.1397
+    "popularity": 655.9072
   },
   {
     "id": 2316,
@@ -314,13 +297,13 @@
     "overview": "The everyday lives of office employees in the Scranton, Pennsylvania branch of the fictional Dunder Mifflin Paper Company.",
     "poster": "https://image.tmdb.org/t/p/w342/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
-    "rating": 8.581,
-    "votes": 5782,
+    "rating": 8.582,
+    "votes": 5788,
     "release": "2005-03-24",
     "genres": [
       35
     ],
-    "popularity": 788.7395
+    "popularity": 654.4618
   },
   {
     "id": 37678,
@@ -330,12 +313,28 @@
     "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
     "poster": "https://image.tmdb.org/t/p/w342/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-    "rating": 5.9,
-    "votes": 235,
+    "rating": 5.867,
+    "votes": 236,
     "release": "2011-04-26",
     "genres": [
       10764
     ],
-    "popularity": 776.8971
+    "popularity": 640.6645
+  },
+  {
+    "id": 2710,
+    "tmdb_id": 2710,
+    "type": "tv",
+    "title": "It's Always Sunny in Philadelphia",
+    "overview": "Four egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them to trouble, creating a myriad of uncomfortable situations that usually only get worse before they get better.",
+    "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/u2K2hyUSds4KzOegsC8Eon9oNf2.jpg",
+    "rating": 8.248,
+    "votes": 1483,
+    "release": "2005-08-04",
+    "genres": [
+      35
+    ],
+    "popularity": 639.5502
   }
 ]

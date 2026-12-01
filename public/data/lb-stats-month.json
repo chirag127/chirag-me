@@ -1,1 +1,37 @@
-{}
+{
+  "artists": [
+    {
+      "artist_mbid": null,
+      "artist_name": "Imagine Dragons",
+      "listen_count": 2
+    },
+    {
+      "artist_mbid": null,
+      "artist_name": "Justin Bieber",
+      "listen_count": 1
+    },
+    {
+      "artist_mbid": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+      "artist_name": "Harry Styles",
+      "listen_count": 1
+    },
+    {
+      "artist_mbid": null,
+      "artist_name": "DaneAmar",
+      "listen_count": 1
+    },
+    {
+      "artist_mbid": "e3d5b5ec-101a-4529-9f2d-01dca64cf44e",
+      "artist_name": "Anne‐Marie",
+      "listen_count": 1
+    }
+  ],
+  "count": 5,
+  "from_ts": 1793491200,
+  "last_updated": 1796143427,
+  "offset": 0,
+  "range": "month",
+  "to_ts": 1796083200,
+  "total_artist_count": 5,
+  "user_id": "chirag127"
+}

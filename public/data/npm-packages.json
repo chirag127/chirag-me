@@ -1,12 +1,12 @@
 [
   {
     "downloads": {
-      "monthly": 1203,
-      "weekly": 59
+      "monthly": 957,
+      "weekly": 70
     },
     "dependents": 0,
-    "updated": "2026-11-24T05:36:16.118Z",
-    "searchScore": 36.42151,
+    "updated": "2026-12-01T05:41:08.602Z",
+    "searchScore": 35.04358,
     "package": {
       "name": "@chirag127/ai",
       "keywords": [
@@ -43,7 +43,7 @@
       }
     },
     "score": {
-      "final": 36.42151,
+      "final": 35.04358,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -61,7 +61,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-30T07:41:08.202Z",
-    "searchScore": 29.604319,
+    "searchScore": 29.839834,
     "package": {
       "name": "@chirag127/oriz-ai-providers",
       "keywords": [
@@ -103,7 +103,7 @@
       }
     },
     "score": {
-      "final": 29.604319,
+      "final": 29.839834,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -121,7 +121,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-30T11:16:07.602Z",
-    "searchScore": 28.523087,
+    "searchScore": 28.838314,
     "package": {
       "name": "@chirag127/oz-ai",
       "keywords": [
@@ -160,7 +160,7 @@
       }
     },
     "score": {
-      "final": 28.523087,
+      "final": 28.838314,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -178,7 +178,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-27T14:21:08.406Z",
-    "searchScore": 22.48895,
+    "searchScore": 22.806479,
     "package": {
       "name": "@chirag127/oz-tokens-base",
       "keywords": [
@@ -213,7 +213,7 @@
       }
     },
     "score": {
-      "final": 22.48895,
+      "final": 22.806479,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -226,12 +226,68 @@
   },
   {
     "downloads": {
-      "monthly": 90,
-      "weekly": 25
+      "monthly": 127,
+      "weekly": 50
     },
     "dependents": "1",
-    "updated": "2026-11-24T08:26:26.239Z",
-    "searchScore": 21.784563,
+    "updated": "2026-12-01T07:36:34.244Z",
+    "searchScore": 22.57362,
+    "package": {
+      "name": "@chirag127/keyless-kilo",
+      "keywords": [
+        "ai",
+        "llm",
+        "chat",
+        "kilo",
+        "kilo-gateway",
+        "openai-compatible",
+        "keyless",
+        "no-key",
+        "framework-agnostic",
+        "design-system"
+      ],
+      "version": "0.3.0",
+      "description": "Keyless Kilo Gateway client. OpenAI-compatible chat over https://api.kilo.ai/api/gateway, no API key. Framework-agnostic (Node + browser via global fetch). ~200 req/hr per IP.",
+      "sanitized_name": "@chirag127/keyless-kilo",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-08-11T06:15:21.604Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/design-system#readme",
+        "repository": "git+https://github.com/chirag127/design-system.git",
+        "bugs": "https://github.com/chirag127/design-system/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/keyless-kilo"
+      }
+    },
+    "score": {
+      "final": 22.57362,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 103,
+      "weekly": 31
+    },
+    "dependents": "1",
+    "updated": "2026-12-01T08:31:26.078Z",
+    "searchScore": 22.486122,
     "package": {
       "name": "@chirag127/keyless-pollinations",
       "keywords": [
@@ -268,7 +324,7 @@
       }
     },
     "score": {
-      "final": 21.784563,
+      "final": 22.486122,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -281,12 +337,12 @@
   },
   {
     "downloads": {
-      "monthly": 104,
-      "weekly": 25
+      "monthly": 109,
+      "weekly": 28
     },
     "dependents": 0,
-    "updated": "2026-11-23T19:46:14.746Z",
-    "searchScore": 21.669994,
+    "updated": "2026-11-30T19:51:15.309Z",
+    "searchScore": 22.166098,
     "package": {
       "name": "@chirag127/mdv-mcp",
       "keywords": [
@@ -326,7 +382,7 @@
       }
     },
     "score": {
-      "final": 21.669994,
+      "final": 22.166098,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -344,7 +400,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-27T14:21:08.750Z",
-    "searchScore": 21.241693,
+    "searchScore": 21.478645,
     "package": {
       "name": "@chirag127/oz-chrome",
       "keywords": [
@@ -378,7 +434,7 @@
       }
     },
     "score": {
-      "final": 21.241693,
+      "final": 21.478645,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -391,60 +447,12 @@
   },
   {
     "downloads": {
-      "monthly": 99,
-      "weekly": 31
+      "monthly": 84,
+      "weekly": 45
     },
     "dependents": 0,
-    "updated": "2026-11-25T06:56:12.324Z",
-    "searchScore": 21.0157,
-    "package": {
-      "name": "@chirag127/astro-shell",
-      "keywords": [
-        "chirag127",
-        "oriz"
-      ],
-      "version": "0.4.0",
-      "description": "Astro 6 base layer â€” shell() defineConfig wrapper + OrizSiteConfig type + integrations preset (React + sitemap + MDX) + Tailwind v4 vite plugin + reusable Cloudflare Pages deploy workflow + design tokens + dynamic family-data registry (FAMILY_APPS / FAM",
-      "sanitized_name": "@chirag127/astro-shell",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-06-24T05:07:06.156Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/astro-shell-npm-pkg#readme",
-        "repository": "git+https://github.com/chirag127/astro-shell-npm-pkg.git",
-        "bugs": "https://github.com/chirag127/astro-shell-npm-pkg/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/astro-shell"
-      }
-    },
-    "score": {
-      "final": 21.0157,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 81,
-      "weekly": 16
-    },
-    "dependents": 0,
-    "updated": "2026-11-23T11:26:09.913Z",
-    "searchScore": 20.991835,
+    "updated": "2026-11-30T11:31:16.554Z",
+    "searchScore": 21.308922,
     "package": {
       "name": "@chirag127/astro-chrome",
       "keywords": [
@@ -474,7 +482,55 @@
       }
     },
     "score": {
-      "final": 20.991835,
+      "final": 21.308922,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 99,
+      "weekly": 31
+    },
+    "dependents": 0,
+    "updated": "2026-11-25T06:56:12.324Z",
+    "searchScore": 21.24796,
+    "package": {
+      "name": "@chirag127/astro-shell",
+      "keywords": [
+        "chirag127",
+        "oriz"
+      ],
+      "version": "0.4.0",
+      "description": "Astro 6 base layer â€” shell() defineConfig wrapper + OrizSiteConfig type + integrations preset (React + sitemap + MDX) + Tailwind v4 vite plugin + reusable Cloudflare Pages deploy workflow + design tokens + dynamic family-data registry (FAMILY_APPS / FAM",
+      "sanitized_name": "@chirag127/astro-shell",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-06-24T05:07:06.156Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/astro-shell-npm-pkg#readme",
+        "repository": "git+https://github.com/chirag127/astro-shell-npm-pkg.git",
+        "bugs": "https://github.com/chirag127/astro-shell-npm-pkg/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/astro-shell"
+      }
+    },
+    "score": {
+      "final": 21.24796,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -492,7 +548,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-27T14:21:06.791Z",
-    "searchScore": 20.962381,
+    "searchScore": 21.194052,
     "package": {
       "name": "@chirag127/oz-file",
       "keywords": [
@@ -529,7 +585,7 @@
       }
     },
     "score": {
-      "final": 20.962381,
+      "final": 21.194052,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -542,68 +598,12 @@
   },
   {
     "downloads": {
-      "monthly": 92,
-      "weekly": 32
-    },
-    "dependents": "1",
-    "updated": "2026-11-24T07:31:32.096Z",
-    "searchScore": 20.630825,
-    "package": {
-      "name": "@chirag127/keyless-kilo",
-      "keywords": [
-        "ai",
-        "llm",
-        "chat",
-        "kilo",
-        "kilo-gateway",
-        "openai-compatible",
-        "keyless",
-        "no-key",
-        "framework-agnostic",
-        "design-system"
-      ],
-      "version": "0.3.0",
-      "description": "Keyless Kilo Gateway client. OpenAI-compatible chat over https://api.kilo.ai/api/gateway, no API key. Framework-agnostic (Node + browser via global fetch). ~200 req/hr per IP.",
-      "sanitized_name": "@chirag127/keyless-kilo",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-08-11T06:15:21.604Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/design-system#readme",
-        "repository": "git+https://github.com/chirag127/design-system.git",
-        "bugs": "https://github.com/chirag127/design-system/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/keyless-kilo"
-      }
-    },
-    "score": {
-      "final": 20.630825,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 75,
+      "monthly": 80,
       "weekly": 21
     },
     "dependents": 0,
-    "updated": "2026-11-24T07:36:40.122Z",
-    "searchScore": 20.609064,
+    "updated": "2026-12-01T07:41:39.119Z",
+    "searchScore": 20.862791,
     "package": {
       "name": "@chirag127/keyless-opencode-zen",
       "keywords": [
@@ -641,7 +641,7 @@
       }
     },
     "score": {
-      "final": 20.609064,
+      "final": 20.862791,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -654,12 +654,12 @@
   },
   {
     "downloads": {
-      "monthly": 63,
-      "weekly": 25
+      "monthly": 67,
+      "weekly": 18
     },
     "dependents": "0",
-    "updated": "2026-11-24T07:36:39.509Z",
-    "searchScore": 19.652649,
+    "updated": "2026-12-01T07:41:38.844Z",
+    "searchScore": 19.893055,
     "package": {
       "name": "@chirag127/keyless-ai",
       "keywords": [
@@ -697,7 +697,7 @@
       }
     },
     "score": {
-      "final": 19.652649,
+      "final": 19.893055,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -715,7 +715,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-29T19:01:13.138Z",
-    "searchScore": 19.208654,
+    "searchScore": 19.479866,
     "package": {
       "name": "@chirag127/astro-data",
       "keywords": [
@@ -745,7 +745,7 @@
       }
     },
     "score": {
-      "final": 19.208654,
+      "final": 19.479866,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -763,7 +763,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-30T06:41:10.137Z",
-    "searchScore": 18.791445,
+    "searchScore": 19.056767,
     "package": {
       "name": "@chirag127/omni-publish",
       "keywords": [
@@ -805,7 +805,7 @@
       }
     },
     "score": {
-      "final": 18.791445,
+      "final": 19.056767,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -818,12 +818,12 @@
   },
   {
     "downloads": {
-      "monthly": 46,
-      "weekly": 22
+      "monthly": 51,
+      "weekly": 17
     },
     "dependents": "1",
-    "updated": "2026-11-24T08:26:33.148Z",
-    "searchScore": 17.906246,
+    "updated": "2026-12-01T08:31:38.242Z",
+    "searchScore": 18.566526,
     "package": {
       "name": "@chirag127/keyless-ovh",
       "keywords": [
@@ -861,7 +861,7 @@
       }
     },
     "score": {
-      "final": 17.906246,
+      "final": 18.566526,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -879,7 +879,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-29T15:21:10.344Z",
-    "searchScore": 17.782806,
+    "searchScore": 17.981174,
     "package": {
       "name": "@chirag127/astro-test-utils",
       "keywords": [
@@ -913,7 +913,7 @@
       }
     },
     "score": {
-      "final": 17.782806,
+      "final": 17.981174,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -931,7 +931,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-30T08:51:12.022Z",
-    "searchScore": 17.50308,
+    "searchScore": 17.642324,
     "package": {
       "name": "@chirag127/oriz-ui",
       "keywords": [
@@ -965,7 +965,7 @@
       }
     },
     "score": {
-      "final": 17.50308,
+      "final": 17.642324,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -983,7 +983,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-25T01:26:20.261Z",
-    "searchScore": 16.485586,
+    "searchScore": 16.669485,
     "package": {
       "name": "@chirag127/astro-billing",
       "keywords": [
@@ -1016,7 +1016,7 @@
       }
     },
     "score": {
-      "final": 16.485586,
+      "final": 16.669485,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1029,27 +1029,27 @@
   },
   {
     "downloads": {
-      "monthly": 34,
-      "weekly": 12
+      "monthly": 32,
+      "weekly": 14
     },
     "dependents": 0,
-    "updated": "2026-11-28T10:16:07.314Z",
-    "searchScore": 16.317019,
+    "updated": "2026-11-29T12:26:14.782Z",
+    "searchScore": 16.475283,
     "package": {
-      "name": "secenv-mcp",
+      "name": "@chirag127/astro-forms",
       "keywords": [
-        "mcp",
-        "secrets",
-        "env",
-        "model-context-protocol",
-        "ai-agent",
-        "cursor",
-        "claude",
-        "windsurf"
+        "react-hook-form",
+        "zod",
+        "form",
+        "shadcn",
+        "honeypot",
+        "web3forms",
+        "oriz",
+        "dark"
       ],
-      "version": "1.0.0",
-      "description": "MCP server for centralized secrets management. Exposes tools to generate .env files, manage shared secrets, and sync to GitHub Actions.",
-      "sanitized_name": "secenv-mcp",
+      "version": "0.1.0",
+      "description": "Form helpers: react-hook-form + Zod resolvers + shadcn-style Form wrappers + honeypot + web3forms client. Dark-only.",
+      "sanitized_name": "@chirag127/astro-forms",
       "publisher": {
         "email": "whyiswhen@gmail.com",
         "username": "chirag127"
@@ -1060,17 +1060,17 @@
           "username": "chirag127"
         }
       ],
-      "license": "MIT",
-      "date": "2026-06-06T08:13:23.952Z",
+      "license": "SEE LICENSE IN LICENSE",
+      "date": "2026-06-21T10:26:18.314Z",
       "links": {
-        "homepage": "https://github.com/chirag127/secenv-mcp#readme",
-        "repository": "git+https://github.com/chirag127/secenv-mcp.git",
-        "bugs": "https://github.com/chirag127/secenv-mcp/issues",
-        "npm": "https://www.npmjs.com/package/secenv-mcp"
+        "homepage": "https://github.com/chirag127/astro-forms#readme",
+        "repository": "git+https://github.com/chirag127/astro-forms.git",
+        "bugs": "https://github.com/chirag127/astro-forms/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/astro-forms"
       }
     },
     "score": {
-      "final": 16.317019,
+      "final": 16.475283,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1083,12 +1083,12 @@
   },
   {
     "downloads": {
-      "monthly": 40,
-      "weekly": 11
+      "monthly": 39,
+      "weekly": 9
     },
     "dependents": 0,
-    "updated": "2026-11-24T07:36:24.884Z",
-    "searchScore": 16.313923,
+    "updated": "2026-12-01T07:41:10.401Z",
+    "searchScore": 16.363667,
     "package": {
       "name": "envpact-mcp",
       "keywords": [
@@ -1127,7 +1127,7 @@
       }
     },
     "score": {
-      "final": 16.313923,
+      "final": 16.363667,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1140,27 +1140,27 @@
   },
   {
     "downloads": {
-      "monthly": 32,
-      "weekly": 14
+      "monthly": 34,
+      "weekly": 12
     },
     "dependents": 0,
-    "updated": "2026-11-29T12:26:14.782Z",
-    "searchScore": 16.245903,
+    "updated": "2026-11-28T10:16:07.314Z",
+    "searchScore": 16.238064,
     "package": {
-      "name": "@chirag127/astro-forms",
+      "name": "secenv-mcp",
       "keywords": [
-        "react-hook-form",
-        "zod",
-        "form",
-        "shadcn",
-        "honeypot",
-        "web3forms",
-        "oriz",
-        "dark"
+        "mcp",
+        "secrets",
+        "env",
+        "model-context-protocol",
+        "ai-agent",
+        "cursor",
+        "claude",
+        "windsurf"
       ],
-      "version": "0.1.0",
-      "description": "Form helpers: react-hook-form + Zod resolvers + shadcn-style Form wrappers + honeypot + web3forms client. Dark-only.",
-      "sanitized_name": "@chirag127/astro-forms",
+      "version": "1.0.0",
+      "description": "MCP server for centralized secrets management. Exposes tools to generate .env files, manage shared secrets, and sync to GitHub Actions.",
+      "sanitized_name": "secenv-mcp",
       "publisher": {
         "email": "whyiswhen@gmail.com",
         "username": "chirag127"
@@ -1171,17 +1171,17 @@
           "username": "chirag127"
         }
       ],
-      "license": "SEE LICENSE IN LICENSE",
-      "date": "2026-06-21T10:26:18.314Z",
+      "license": "MIT",
+      "date": "2026-06-06T08:13:23.952Z",
       "links": {
-        "homepage": "https://github.com/chirag127/astro-forms#readme",
-        "repository": "git+https://github.com/chirag127/astro-forms.git",
-        "bugs": "https://github.com/chirag127/astro-forms/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/astro-forms"
+        "homepage": "https://github.com/chirag127/secenv-mcp#readme",
+        "repository": "git+https://github.com/chirag127/secenv-mcp.git",
+        "bugs": "https://github.com/chirag127/secenv-mcp/issues",
+        "npm": "https://www.npmjs.com/package/secenv-mcp"
       }
     },
     "score": {
-      "final": 16.245903,
+      "final": 16.238064,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1199,7 +1199,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-30T08:31:15.058Z",
-    "searchScore": 15.814002,
+    "searchScore": 15.718135,
     "package": {
       "name": "@chirag127/oriz-rate-limit",
       "keywords": [
@@ -1234,7 +1234,7 @@
       }
     },
     "score": {
-      "final": 15.814002,
+      "final": 15.718135,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1252,7 +1252,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-26T23:11:13.403Z",
-    "searchScore": 15.300025,
+    "searchScore": 15.421743,
     "package": {
       "name": "@chirag127/okf-knowledge-mcp",
       "keywords": [
@@ -1284,7 +1284,7 @@
       }
     },
     "score": {
-      "final": 15.300025,
+      "final": 15.421743,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1302,7 +1302,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-27T12:36:12.191Z",
-    "searchScore": 15.258084,
+    "searchScore": 15.342345,
     "package": {
       "name": "envpact-cli",
       "keywords": [
@@ -1340,7 +1340,7 @@
       }
     },
     "score": {
-      "final": 15.258084,
+      "final": 15.342345,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1358,7 +1358,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-29T14:26:09.694Z",
-    "searchScore": 14.371127,
+    "searchScore": 14.338935,
     "package": {
       "name": "@chirag127/auth-cli",
       "keywords": [
@@ -1388,55 +1388,7 @@
       }
     },
     "score": {
-      "final": 14.371127,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 22,
-      "weekly": 7
-    },
-    "dependents": 0,
-    "updated": "2026-11-29T14:56:09.105Z",
-    "searchScore": 14.028046,
-    "package": {
-      "name": "@chirag127/astro-pwa",
-      "keywords": [
-        "chirag127",
-        "oriz"
-      ],
-      "version": "0.1.1",
-      "description": "Locked @vite-pwa/astro defaults for the chirag127 family — manifest from astro-chrome brand, offline shell, <InstallPrompt>, <UpdateToast>.",
-      "sanitized_name": "@chirag127/astro-pwa",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "SEE LICENSE IN LICENSE",
-      "date": "2026-06-21T13:00:49.969Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/astro-pwa-npm-pkg#readme",
-        "repository": "git+https://github.com/chirag127/astro-pwa-npm-pkg.git",
-        "bugs": "https://github.com/chirag127/astro-pwa-npm-pkg/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/astro-pwa"
-      }
-    },
-    "score": {
-      "final": 14.028046,
+      "final": 14.338935,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1454,7 +1406,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-29T14:26:09.480Z",
-    "searchScore": 14.000817,
+    "searchScore": 14.078135,
     "package": {
       "name": "@chirag127/auth-wxt",
       "keywords": [
@@ -1484,7 +1436,7 @@
       }
     },
     "score": {
-      "final": 14.000817,
+      "final": 14.078135,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1502,7 +1454,7 @@
     },
     "dependents": 0,
     "updated": "2026-11-30T08:31:15.314Z",
-    "searchScore": 14.000817,
+    "searchScore": 14.078135,
     "package": {
       "name": "@chirag127/oriz-consent",
       "keywords": [
@@ -1538,7 +1490,7 @@
       }
     },
     "score": {
-      "final": 14.000817,
+      "final": 14.078135,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1551,23 +1503,72 @@
   },
   {
     "downloads": {
-      "monthly": 21,
-      "weekly": 8
+      "monthly": 22,
+      "weekly": 7
     },
     "dependents": 0,
-    "updated": "2026-11-25T20:06:12.428Z",
-    "searchScore": 13.787785,
+    "updated": "2026-11-29T14:56:09.105Z",
+    "searchScore": 13.960167,
     "package": {
-      "name": "@chirag127/md3-tokens",
+      "name": "@chirag127/astro-pwa",
       "keywords": [
-        "material-design-3",
-        "css",
-        "tokens",
-        "dark-theme"
+        "chirag127",
+        "oriz"
       ],
-      "version": "1.0.0",
-      "description": "Material Design 3 CSS custom properties — dark-first theme",
-      "sanitized_name": "@chirag127/md3-tokens",
+      "version": "0.1.1",
+      "description": "Locked @vite-pwa/astro defaults for the chirag127 family — manifest from astro-chrome brand, offline shell, <InstallPrompt>, <UpdateToast>.",
+      "sanitized_name": "@chirag127/astro-pwa",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "SEE LICENSE IN LICENSE",
+      "date": "2026-06-21T13:00:49.969Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/astro-pwa-npm-pkg#readme",
+        "repository": "git+https://github.com/chirag127/astro-pwa-npm-pkg.git",
+        "bugs": "https://github.com/chirag127/astro-pwa-npm-pkg/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/astro-pwa"
+      }
+    },
+    "score": {
+      "final": 13.960167,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 23,
+      "weekly": 7
+    },
+    "dependents": "3",
+    "updated": "2026-11-25T08:51:15.714Z",
+    "searchScore": 13.939295,
+    "package": {
+      "name": "@chirag127/tokens",
+      "keywords": [
+        "design-tokens",
+        "css-variables",
+        "theme",
+        "design-system",
+        "framework-agnostic"
+      ],
+      "version": "0.2.0",
+      "description": "Framework-agnostic design tokens: shared primitives + per-archetype identity palettes (editorial, marketing, dashboard, docs). Pure CSS — works in Astro, Next.js, React, Vue, Svelte, or plain HTML.",
+      "sanitized_name": "@chirag127/tokens",
       "publisher": {
         "email": "whyiswhen@gmail.com",
         "username": "chirag127"
@@ -1579,16 +1580,16 @@
         }
       ],
       "license": "MIT",
-      "date": "2026-07-08T18:29:41.026Z",
+      "date": "2026-08-05T07:31:12.219Z",
       "links": {
-        "homepage": "https://github.com/chirag127/workspace#readme",
-        "repository": "git+https://github.com/chirag127/workspace.git",
-        "bugs": "https://github.com/chirag127/workspace/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/md3-tokens"
+        "homepage": "https://github.com/chirag127/design-system#readme",
+        "repository": "git+https://github.com/chirag127/design-system.git",
+        "bugs": "https://github.com/chirag127/design-system/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/tokens"
       }
     },
     "score": {
-      "final": 13.787785,
+      "final": 13.939295,
       "detail": {
         "popularity": 1,
         "quality": 1,

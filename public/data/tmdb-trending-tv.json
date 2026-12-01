@@ -1,5 +1,23 @@
 [
   {
+    "id": 294607,
+    "tmdb_id": 294607,
+    "type": "tv",
+    "title": "Trinity",
+    "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+    "poster": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+    "rating": 5.6,
+    "votes": 8,
+    "release": "2026-12-01",
+    "genres": [
+      18,
+      10768,
+      80
+    ],
+    "popularity": 9.327
+  },
+  {
     "id": 171802,
     "tmdb_id": 171802,
     "type": "tv",
@@ -7,14 +25,14 @@
     "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
     "poster": "https://image.tmdb.org/t/p/w342/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-    "rating": 6.026,
-    "votes": 96,
+    "rating": 6.158,
+    "votes": 114,
     "release": "2026-11-24",
     "genres": [
       10765,
       18
     ],
-    "popularity": 235.6564
+    "popularity": 220.1782
   },
   {
     "id": 84773,
@@ -24,14 +42,14 @@
     "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
     "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-    "rating": 7.225,
-    "votes": 4173,
+    "rating": 7.226,
+    "votes": 4177,
     "release": "2022-09-01",
     "genres": [
       10759,
       10765
     ],
-    "popularity": 959.7517
+    "popularity": 790.8383
   },
   {
     "id": 326247,
@@ -39,10 +57,10 @@
     "type": "tv",
     "title": "Fool Night",
     "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-    "poster": "https://image.tmdb.org/t/p/w342/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-    "rating": 8.7,
-    "votes": 13,
+    "rating": 8.8,
+    "votes": 16,
     "release": "2026-11-26",
     "genres": [
       16,
@@ -50,42 +68,7 @@
       10765,
       9648
     ],
-    "popularity": 57.7846
-  },
-  {
-    "id": 293607,
-    "tmdb_id": 293607,
-    "type": "tv",
-    "title": "100 Days of Deception",
-    "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
-    "poster": "https://image.tmdb.org/t/p/w342/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-    "rating": 9,
-    "votes": 23,
-    "release": "2026-10-10",
-    "genres": [
-      10759,
-      18
-    ],
-    "popularity": 61.6659
-  },
-  {
-    "id": 259909,
-    "tmdb_id": 259909,
-    "type": "tv",
-    "title": "Dexter: Resurrection",
-    "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-    "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-    "rating": 8.531,
-    "votes": 790,
-    "release": "2025-07-13",
-    "genres": [
-      80,
-      18,
-      9648
-    ],
-    "popularity": 96.4676
+    "popularity": 58.2954
   },
   {
     "id": 244447,
@@ -95,14 +78,14 @@
     "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
     "poster": "https://image.tmdb.org/t/p/w342/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-    "rating": 6.952,
-    "votes": 125,
+    "rating": 6.9,
+    "votes": 129,
     "release": "2025-07-21",
     "genres": [
       18,
       9648
     ],
-    "popularity": 77.0272
+    "popularity": 81.1955
   },
   {
     "id": 291507,
@@ -112,14 +95,49 @@
     "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
     "poster": "https://image.tmdb.org/t/p/w342/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-    "rating": 8.009,
-    "votes": 170,
+    "rating": 8.054,
+    "votes": 177,
     "release": "2026-11-11",
     "genres": [
       9648,
       18
     ],
-    "popularity": 102.2131
+    "popularity": 93.2782
+  },
+  {
+    "id": 259909,
+    "tmdb_id": 259909,
+    "type": "tv",
+    "title": "Dexter: Resurrection",
+    "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+    "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+    "rating": 8.535,
+    "votes": 796,
+    "release": "2025-07-13",
+    "genres": [
+      80,
+      18,
+      9648
+    ],
+    "popularity": 93.2078
+  },
+  {
+    "id": 247718,
+    "tmdb_id": 247718,
+    "type": "tv",
+    "title": "MobLand",
+    "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
+    "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+    "rating": 8.678,
+    "votes": 1336,
+    "release": "2025-03-30",
+    "genres": [
+      80,
+      18
+    ],
+    "popularity": 769.0572
   },
   {
     "id": 213375,
@@ -130,13 +148,47 @@
     "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
     "rating": 8.2,
-    "votes": 609,
+    "votes": 611,
     "release": "2026-10-13",
     "genres": [
       10765,
       18
     ],
-    "popularity": 80.253
+    "popularity": 73.0545
+  },
+  {
+    "id": 293607,
+    "tmdb_id": 293607,
+    "type": "tv",
+    "title": "100 Days of Deception",
+    "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
+    "poster": "https://image.tmdb.org/t/p/w342/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+    "rating": 9.1,
+    "votes": 30,
+    "release": "2026-10-10",
+    "genres": [
+      10759,
+      18
+    ],
+    "popularity": 62.1833
+  },
+  {
+    "id": 224377,
+    "tmdb_id": 224377,
+    "type": "tv",
+    "title": "Harry Potter",
+    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+    "poster": "https://image.tmdb.org/t/p/w342/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4737GKC5SaD0L7hbjxBG1DF7c4R.jpg",
+    "rating": 0,
+    "votes": 0,
+    "release": "2026-12-25",
+    "genres": [
+      10765,
+      10759
+    ],
+    "popularity": 16.7359
   },
   {
     "id": 103540,
@@ -146,8 +198,8 @@
     "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
     "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-    "rating": 7.3,
-    "votes": 892,
+    "rating": 7.273,
+    "votes": 893,
     "release": "2023-12-19",
     "genres": [
       10759,
@@ -155,24 +207,59 @@
       18,
       10751
     ],
-    "popularity": 106.9823
+    "popularity": 98.3474
   },
   {
-    "id": 247718,
-    "tmdb_id": 247718,
+    "id": 275139,
+    "tmdb_id": 275139,
     "type": "tv",
-    "title": "MobLand",
-    "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
-    "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-    "rating": 8.7,
-    "votes": 1332,
-    "release": "2025-03-30",
+    "title": "Phony",
+    "overview": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
+    "poster": "https://image.tmdb.org/t/p/w342/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+    "rating": 7.296,
+    "votes": 27,
+    "release": "2026-10-20",
     "genres": [
-      80,
+      35,
+      18,
+      9648
+    ],
+    "popularity": 13.7286
+  },
+  {
+    "id": 279246,
+    "tmdb_id": 279246,
+    "type": "tv",
+    "title": "The Remarried Empress",
+    "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
+    "poster": "https://image.tmdb.org/t/p/w342/zn3IXZzGavH3qle3o3g1r32eXDy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
+    "rating": 8.814,
+    "votes": 188,
+    "release": "2026-11-03",
+    "genres": [
+      18,
+      10765
+    ],
+    "popularity": 143.6767
+  },
+  {
+    "id": 218347,
+    "tmdb_id": 218347,
+    "type": "tv",
+    "title": "Sweetpea",
+    "overview": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
+    "poster": "https://image.tmdb.org/t/p/w342/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
+    "rating": 7.5,
+    "votes": 328,
+    "release": "2024-10-10",
+    "genres": [
+      35,
       18
     ],
-    "popularity": 975.8942
+    "popularity": 31.6522
   },
   {
     "id": 254630,
@@ -190,145 +277,7 @@
       80,
       18
     ],
-    "popularity": 45.2466
-  },
-  {
-    "id": 279246,
-    "tmdb_id": 279246,
-    "type": "tv",
-    "title": "The Remarried Empress",
-    "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
-    "poster": "https://image.tmdb.org/t/p/w342/zn3IXZzGavH3qle3o3g1r32eXDy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-    "rating": 8.774,
-    "votes": 179,
-    "release": "2026-11-03",
-    "genres": [
-      18,
-      10765
-    ],
-    "popularity": 166.0557
-  },
-  {
-    "id": 85077,
-    "tmdb_id": 85077,
-    "type": "tv",
-    "title": "The Chosen",
-    "overview": "The life of Christ through the eyes of those who encountered him.",
-    "poster": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-    "rating": 8.87,
-    "votes": 1095,
-    "release": "2019-04-21",
-    "genres": [
-      10759,
-      10751,
-      18
-    ],
-    "popularity": 120.2465
-  },
-  {
-    "id": 2190,
-    "tmdb_id": 2190,
-    "type": "tv",
-    "title": "South Park",
-    "overview": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-    "poster": "https://image.tmdb.org/t/p/w342/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
-    "rating": 8.333,
-    "votes": 5304,
-    "release": "1997-08-13",
-    "genres": [
-      35,
-      16
-    ],
-    "popularity": 169.4931
-  },
-  {
-    "id": 310209,
-    "tmdb_id": 310209,
-    "type": "tv",
-    "title": "Nine to Six",
-    "overview": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
-    "poster": "https://image.tmdb.org/t/p/w342/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-    "rating": 6.5,
-    "votes": 2,
-    "release": "2026-11-25",
-    "genres": [
-      18,
-      35
-    ],
-    "popularity": 22.797
-  },
-  {
-    "id": 218347,
-    "tmdb_id": 218347,
-    "type": "tv",
-    "title": "Sweetpea",
-    "overview": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
-    "poster": "https://image.tmdb.org/t/p/w342/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
-    "rating": 7.5,
-    "votes": 327,
-    "release": "2024-10-10",
-    "genres": [
-      35,
-      18
-    ],
-    "popularity": 30.0887
-  },
-  {
-    "id": 300523,
-    "tmdb_id": 300523,
-    "type": "tv",
-    "title": "The Blue Road",
-    "overview": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close.",
-    "poster": "https://image.tmdb.org/t/p/w342/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
-    "rating": 7.7,
-    "votes": 27,
-    "release": "2026-11-20",
-    "genres": [
-      80,
-      9648
-    ],
-    "popularity": 30.2271
-  },
-  {
-    "id": 203483,
-    "tmdb_id": 203483,
-    "type": "tv",
-    "title": "River of No Return",
-    "overview": "In the Ming Dynasty, Crown Prince Zhu Zhanji races 2,200 miles from Nanjing to Beijing in 15 days to save himself and the empire.",
-    "poster": "https://image.tmdb.org/t/p/w342/7fo6B7Wm75WwIlCZP17ohjUjdLd.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
-    "rating": 8.4,
-    "votes": 8,
-    "release": "2026-11-20",
-    "genres": [
-      18,
-      10759
-    ],
-    "popularity": 20.0137
-  },
-  {
-    "id": 290856,
-    "tmdb_id": 290856,
-    "type": "tv",
-    "title": "Marshals",
-    "overview": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
-    "poster": "https://image.tmdb.org/t/p/w342/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-    "rating": 8,
-    "votes": 451,
-    "release": "2026-03-01",
-    "genres": [
-      18,
-      80,
-      10759
-    ],
-    "popularity": 71.4303
+    "popularity": 41.3569
   },
   {
     "id": 37854,
@@ -338,7 +287,7 @@
     "overview": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
     "poster": "https://image.tmdb.org/t/p/w342/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
-    "rating": 8.757,
+    "rating": 8.8,
     "votes": 5675,
     "release": "1999-10-20",
     "genres": [
@@ -346,6 +295,59 @@
       35,
       16
     ],
-    "popularity": 185.1354
+    "popularity": 162.9469
+  },
+  {
+    "id": 2190,
+    "tmdb_id": 2190,
+    "type": "tv",
+    "title": "South Park",
+    "overview": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
+    "poster": "https://image.tmdb.org/t/p/w342/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
+    "rating": 8.332,
+    "votes": 5304,
+    "release": "1997-08-13",
+    "genres": [
+      35,
+      16
+    ],
+    "popularity": 169.703
+  },
+  {
+    "id": 85077,
+    "tmdb_id": 85077,
+    "type": "tv",
+    "title": "The Chosen",
+    "overview": "The life of Christ through the eyes of those who encountered him.",
+    "poster": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+    "rating": 8.9,
+    "votes": 1096,
+    "release": "2019-04-21",
+    "genres": [
+      10759,
+      10751,
+      18
+    ],
+    "popularity": 118.0543
+  },
+  {
+    "id": 153312,
+    "tmdb_id": 153312,
+    "type": "tv",
+    "title": "Tulsa King",
+    "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+    "rating": 8.324,
+    "votes": 2987,
+    "release": "2022-11-13",
+    "genres": [
+      80,
+      18,
+      35
+    ],
+    "popularity": 236.5965
   }
 ]

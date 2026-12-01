@@ -88,6 +88,12 @@
     "link": "https://podcasts.apple.com/us/podcast/darknet-diaries/id1296350485?uo=4",
     "episodes": [
       {
+        "title": "183: S1REN",
+        "date": "Tue, 01 Dec 2026 08:00:00 -0000",
+        "duration": "01:04:46",
+        "url": "https://darknetdiaries.com/episode/183/"
+      },
+      {
         "title": "182: Blackshades",
         "date": "Tue, 03 Nov 2026 08:00:00 -0000",
         "duration": "39:17",
@@ -98,12 +104,6 @@
         "date": "Tue, 20 Oct 2026 07:00:00 -0000",
         "duration": "01:20:15",
         "url": "https://darknetdiaries.com/episode/181/"
-      },
-      {
-        "title": "180: Conti",
-        "date": "Tue, 06 Oct 2026 07:00:00 -0000",
-        "duration": "59:17",
-        "url": "https://darknetdiaries.com/episode/180/"
       }
     ]
   },
@@ -115,6 +115,12 @@
     "link": "https://podcasts.apple.com/us/podcast/software-engineering-daily/id1019576853?uo=4",
     "episodes": [
       {
+        "title": "Uber’s Approach to Running a Software Factory",
+        "date": "Tue, 01 Dec 2026 10:00:00 +0000",
+        "duration": "1:13:43",
+        "url": "https://softwareengineeringdaily.com/podcasts/ubers-approach-to-running-a-software-factory/"
+      },
+      {
         "title": "Temporal and Durable Execution for AI Agents",
         "date": "Thu, 26 Nov 2026 10:00:00 +0000",
         "duration": "47:10",
@@ -125,12 +131,6 @@
         "date": "Tue, 24 Nov 2026 10:00:00 +0000",
         "duration": "1:00:20",
         "url": "https://softwareengineeringdaily.com/podcasts/steve-yegge-on-building-software-factories/"
-      },
-      {
-        "title": "The Rise of the Software Factories",
-        "date": "Thu, 19 Nov 2026 10:00:00 +0000",
-        "duration": "36:19",
-        "url": "https://softwareengineeringdaily.com/podcasts/the-rise-of-the-software-factories/"
       }
     ]
   },
