@@ -111,6 +111,7 @@
   "last_updated": 1790144762,
   "offset": 0,
   "range": "year",
+  "source": "spark",
   "to_ts": 1767225600,
   "total_artist_count": 21,
   "user_id": "chirag127"

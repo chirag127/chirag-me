@@ -7,6 +7,12 @@
     "link": "https://podcasts.apple.com/us/podcast/lex-fridman-podcast/id1434243584?uo=4",
     "episodes": [
       {
+        "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+        "date": "Tue, 01 Dec 2026 22:43:29 +0000",
+        "duration": "3:48:01",
+        "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=daniel-kokotajlo"
+      },
+      {
         "title": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami &#038; Money",
         "date": "Thu, 19 Nov 2026 04:37:34 +0000",
         "duration": "3:26:58",
@@ -17,12 +23,6 @@
         "date": "Tue, 10 Nov 2026 23:52:44 +0000",
         "duration": "3:01:15",
         "url": "https://lexfridman.com/ukraine-war-preston-stewart-michael-kofman/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukraine-war-preston-stewart-michael-kofman"
-      },
-      {
-        "title": "#503 – AI Crisis in Math: Navier-Stokes, Riemann Hypothesis &#038; Complexity Theory",
-        "date": "Mon, 26 Oct 2026 22:52:28 +0000",
-        "duration": "3:42:40",
-        "url": "https://lexfridman.com/math-ai-crisis/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=math-ai-crisis"
       }
     ]
   },
@@ -34,6 +34,12 @@
     "link": "https://podcasts.apple.com/us/podcast/huberman-lab/id1545953110?uo=4",
     "episodes": [
       {
+        "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+        "date": "Thu, 03 Dec 2026 09:00:00 -0000",
+        "duration": "2251",
+        "url": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin"
+      },
+      {
         "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
         "date": "Mon, 30 Nov 2026 09:00:00 -0000",
         "duration": "7629",
@@ -44,12 +50,6 @@
         "date": "Thu, 26 Nov 2026 09:00:00 -0000",
         "duration": "2207",
         "url": "https://www.hubermanlab.com/episode/essentials-how-to-learn-better-and-create-your-best-future-tim-ferriss"
-      },
-      {
-        "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
-        "date": "Mon, 23 Nov 2026 09:00:00 -0000",
-        "duration": "7587",
-        "url": "https://www.hubermanlab.com/episode/access-the-power-of-now-to-experience-life-more-fully-eckhart-tolle"
       }
     ]
   },
@@ -61,6 +61,12 @@
     "link": "https://podcasts.apple.com/us/podcast/the-tim-ferriss-show/id863897795?uo=4",
     "episodes": [
       {
+        "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap",
+        "date": "Thu, 03 Dec 2026 19:00:00 -0000",
+        "duration": "02:04:17",
+        "url": "https://rss.art19.com/episodes/23b6e76c-33bc-45d6-b351-602d303429a2.mp3?rss_browser=BAhJIglub2RlBjoGRVQ%3D--b4c2ce09c7f15789c6d18d17f62b2782e08eb434"
+      },
+      {
         "title": "#891: Zen Master Henry Shukman on Love and Grief, Jhana 101, Ambition, and Poetry as a Shortcut",
         "date": "Wed, 25 Nov 2026 23:30:00 -0000",
         "duration": "02:21:30",
@@ -71,12 +77,6 @@
         "date": "Fri, 20 Nov 2026 17:00:00 -0000",
         "duration": "00:37:00",
         "url": "https://rss.art19.com/episodes/3cdeb162-b02e-40c3-b316-2889180d8294.mp3?rss_browser=BAhJIglub2RlBjoGRVQ%3D--b4c2ce09c7f15789c6d18d17f62b2782e08eb434"
-      },
-      {
-        "title": "#889: Q&A with Tim — How to Get Unstuck, Resilience in Hard Times, Tools for Brain Health, Finding Inner Peace, Optimism as a Learnable Skill, and More",
-        "date": "Wed, 11 Nov 2026 17:30:00 -0000",
-        "duration": "01:14:29",
-        "url": "https://rss.art19.com/episodes/dff9adf5-703f-4763-992b-c45a1cb5152d.mp3?rss_browser=BAhJIglub2RlBjoGRVQ%3D--b4c2ce09c7f15789c6d18d17f62b2782e08eb434"
       }
     ]
   },
@@ -115,6 +115,12 @@
     "link": "https://podcasts.apple.com/us/podcast/software-engineering-daily/id1019576853?uo=4",
     "episodes": [
       {
+        "title": "Mobile App Security in the Age of AI Attacks",
+        "date": "Thu, 03 Dec 2026 10:00:00 +0000",
+        "duration": "38:38",
+        "url": "https://softwareengineeringdaily.com/podcasts/mobile-app-security-in-the-age-of-ai-attacks/"
+      },
+      {
         "title": "Uber’s Approach to Running a Software Factory",
         "date": "Tue, 01 Dec 2026 10:00:00 +0000",
         "duration": "1:13:43",
@@ -125,12 +131,6 @@
         "date": "Thu, 26 Nov 2026 10:00:00 +0000",
         "duration": "47:10",
         "url": "https://softwareengineeringdaily.com/podcasts/temporal-and-durable-execution-for-ai-agents/"
-      },
-      {
-        "title": "Steve Yegge on Building Software Factories",
-        "date": "Tue, 24 Nov 2026 10:00:00 +0000",
-        "duration": "1:00:20",
-        "url": "https://softwareengineeringdaily.com/podcasts/steve-yegge-on-building-software-factories/"
       }
     ]
   },
@@ -142,6 +142,12 @@
     "link": "https://podcasts.apple.com/us/podcast/the-changelog-software-development-open-source/id341623264?uo=4",
     "episodes": [
       {
+        "title": "My wife made me build this (Interview)",
+        "date": "Thu, 03 Dec 2026 20:00:00 +0000",
+        "duration": "2:19:39",
+        "url": "https://changelog.com/podcast/694"
+      },
+      {
         "title": "Warp bets on the software factory (Interview)",
         "date": "Tue, 24 Nov 2026 20:00:00 +0000",
         "duration": "1:48:01",
@@ -152,12 +158,6 @@
         "date": "Fri, 20 Nov 2026 20:00:00 +0000",
         "duration": "1:13:16",
         "url": "https://changelog.com/podcast/692"
-      },
-      {
-        "title": "Orbin' with Amp (Interview)",
-        "date": "Wed, 18 Nov 2026 20:00:00 +0000",
-        "duration": "1:24:22",
-        "url": "https://changelog.com/podcast/691"
       }
     ]
   }

@@ -9,7 +9,7 @@
     "timestamps": {
       "created": "2026-07-07T15:48:14.172Z",
       "loggedin": "2026-07-09T04:46:46.545Z",
-      "updated": "2026-12-01T18:53:24.854Z"
+      "updated": "2026-12-05T10:00:15.812Z"
     },
     "facebook": {},
     "google": {
@@ -131,7 +131,7 @@
     "cardReceived": false,
     "warnedLowHealth": false,
     "initializedUserHistory": true,
-    "thirdPartyTools": "2026-11-30T11:17:43.356Z",
+    "thirdPartyTools": "2026-12-01T18:53:24.854Z",
     "newStuff": true
   },
   "history": {
@@ -428,7 +428,7 @@
     ]
   },
   "_id": "21a9ed08-dfdc-4ef0-aaac-17240c30af63",
-  "_v": 176,
+  "_v": 178,
   "balance": 2.5,
   "_subSignature": "NOT_RUNNING",
   "challenges": [],
