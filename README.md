@@ -77,7 +77,9 @@ npm exec astro build     # build WITHOUT refreshing data (safe)
 npm run test:e2e         # playwright
 ```
 
-> ⚠️ `npm run build` runs `scripts/fetch-data.ts` first — **without API keys it writes empty JSON** over `public/data/*`. CI and Cloudflare run `astro build` **only**; the committed snapshots are the source of truth. `refresh-data.yml` updates them on schedule with secrets present.
+`npm run build` runs `scripts/build-ai-context.mjs` (writes `public/ai/context.json` from `public/data/*.json`), then `astro build`. It does not fetch APIs. `npm run fetch-data` runs `scripts/fetch-data.ts`; without API keys it can write empty JSON over `public/data/*`. The committed snapshots are the source of truth; `refresh-data.yml` refreshes them with secrets present.
+
+Test: `tests/e2e/smoke.spec.ts` checks the home page loads without console errors. CI (`ci.yml`) runs `npm ci`, `npm run build`, Playwright, then `test -s dist/index.html`.
 
 ## Deploy
 
