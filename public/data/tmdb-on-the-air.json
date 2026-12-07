@@ -8,13 +8,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
     "rating": 8.03,
-    "votes": 11222,
+    "votes": 11227,
     "release": "1989-12-17",
     "genres": [
       16,
       35
     ],
-    "popularity": 1138.9366
+    "popularity": 1349.4504
   },
   {
     "id": 22980,
@@ -31,7 +31,7 @@
       10767,
       35
     ],
-    "popularity": 782.0942
+    "popularity": 802.4659
   },
   {
     "id": 81723,
@@ -41,13 +41,13 @@
     "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
     "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-    "rating": 7.73,
-    "votes": 313,
+    "rating": 7.732,
+    "votes": 315,
     "release": "2022-01-24",
     "genres": [
       18
     ],
-    "popularity": 699.4834
+    "popularity": 642.8193
   },
   {
     "id": 33238,
@@ -64,7 +64,7 @@
       35,
       10764
     ],
-    "popularity": 575.3816
+    "popularity": 595.5226
   },
   {
     "id": 65733,
@@ -85,7 +85,7 @@
       10762,
       10751
     ],
-    "popularity": 527.2389
+    "popularity": 519.1675
   },
   {
     "id": 2224,
@@ -102,7 +102,7 @@
       10763,
       35
     ],
-    "popularity": 461.2614
+    "popularity": 488.3193
   },
   {
     "id": 72879,
@@ -120,7 +120,7 @@
       18,
       10766
     ],
-    "popularity": 449.76
+    "popularity": 439.5937
   },
   {
     "id": 61818,
@@ -137,7 +137,7 @@
       10767,
       35
     ],
-    "popularity": 434.5959
+    "popularity": 471.8311
   },
   {
     "id": 11890,
@@ -153,7 +153,7 @@
     "genres": [
       10766
     ],
-    "popularity": 392.1498
+    "popularity": 397.1113
   },
   {
     "id": 206559,
@@ -169,23 +169,7 @@
     "genres": [
       10766
     ],
-    "popularity": 380.2038
-  },
-  {
-    "id": 37678,
-    "tmdb_id": 37678,
-    "type": "tv",
-    "title": "The Voice",
-    "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
-    "poster": "https://image.tmdb.org/t/p/w342/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-    "rating": 5.85,
-    "votes": 237,
-    "release": "2011-04-26",
-    "genres": [
-      10764
-    ],
-    "popularity": 342.0917
+    "popularity": 411.9407
   },
   {
     "id": 2661,
@@ -203,23 +187,23 @@
       10765,
       18
     ],
-    "popularity": 358.6366
+    "popularity": 366.0036
   },
   {
-    "id": 291,
-    "tmdb_id": 291,
+    "id": 37678,
+    "tmdb_id": 37678,
     "type": "tv",
-    "title": "Coronation Street",
-    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg",
-    "rating": 5.289,
-    "votes": 121,
-    "release": "1960-12-09",
+    "title": "The Voice",
+    "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
+    "poster": "https://image.tmdb.org/t/p/w342/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
+    "rating": 5.85,
+    "votes": 237,
+    "release": "2011-04-26",
     "genres": [
-      10766
+      10764
     ],
-    "popularity": 323.7733
+    "popularity": 323.093
   },
   {
     "id": 4614,
@@ -229,15 +213,31 @@
     "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
     "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-    "rating": 7.604,
-    "votes": 2634,
+    "rating": 7.605,
+    "votes": 2636,
     "release": "2003-09-23",
     "genres": [
       80,
       18,
       10759
     ],
-    "popularity": 324.6891
+    "popularity": 348.3569
+  },
+  {
+    "id": 291,
+    "tmdb_id": 291,
+    "type": "tv",
+    "title": "Coronation Street",
+    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
+    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg",
+    "rating": 5.303,
+    "votes": 122,
+    "release": "1960-12-09",
+    "genres": [
+      10766
+    ],
+    "popularity": 329.9758
   },
   {
     "id": 4656,
@@ -253,23 +253,7 @@
     "genres": [
       10764
     ],
-    "popularity": 299.5168
-  },
-  {
-    "id": 65270,
-    "tmdb_id": 65270,
-    "type": "tv",
-    "title": "Radio Star",
-    "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
-    "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg",
-    "rating": 5.3,
-    "votes": 7,
-    "release": "2007-05-30",
-    "genres": [
-      10767
-    ],
-    "popularity": 282.0177
+    "popularity": 314.988
   },
   {
     "id": 57775,
@@ -286,7 +270,23 @@
       16,
       35
     ],
-    "popularity": 282.5148
+    "popularity": 288.5716
+  },
+  {
+    "id": 65270,
+    "tmdb_id": 65270,
+    "type": "tv",
+    "title": "Radio Star",
+    "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
+    "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg",
+    "rating": 5.3,
+    "votes": 7,
+    "release": "2007-05-30",
+    "genres": [
+      10767
+    ],
+    "popularity": 301.7021
   },
   {
     "id": 1871,
@@ -304,7 +304,7 @@
       18,
       80
     ],
-    "popularity": 265.9614
+    "popularity": 275.5292
   },
   {
     "id": 70672,
@@ -321,7 +321,7 @@
       10764,
       35
     ],
-    "popularity": 264.5793
+    "popularity": 268.8262
   },
   {
     "id": 81329,
@@ -337,6 +337,6 @@
     "genres": [
       10766
     ],
-    "popularity": 250.6666
+    "popularity": 263.1322
   }
 ]

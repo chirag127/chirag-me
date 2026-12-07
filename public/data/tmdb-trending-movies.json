@@ -5,7 +5,7 @@
     "type": "movie",
     "title": "Avengers: Doomsday",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "poster": "https://image.tmdb.org/t/p/w342/zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
     "rating": 0,
     "votes": 0,
@@ -15,7 +15,7 @@
       28,
       12
     ],
-    "popularity": 307.1335
+    "popularity": 314.5889
   },
   {
     "id": 1400940,
@@ -24,16 +24,16 @@
     "title": "Clayface",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
-    "rating": 7.596,
-    "votes": 674,
+    "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+    "rating": 7.6,
+    "votes": 745,
     "release": "2026-10-19",
     "genres": [
       27,
       53,
       878
     ],
-    "popularity": 195.3696
+    "popularity": 236.1507
   },
   {
     "id": 1137888,
@@ -43,8 +43,8 @@
     "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
     "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
-    "rating": 6.494,
-    "votes": 181,
+    "rating": 6.561,
+    "votes": 229,
     "release": "2026-12-02",
     "genres": [
       10751,
@@ -52,7 +52,7 @@
       28,
       14
     ],
-    "popularity": 187.8778
+    "popularity": 212.1767
   },
   {
     "id": 1170608,
@@ -61,7 +61,7 @@
     "title": "Dune: Part Three",
     "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
     "rating": 0,
     "votes": 0,
     "release": "2026-12-15",
@@ -69,7 +69,7 @@
       878,
       12
     ],
-    "popularity": 99.6618
+    "popularity": 106.4951
   },
   {
     "id": 1255833,
@@ -79,13 +79,30 @@
     "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
     "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-    "rating": 7.172,
-    "votes": 370,
+    "rating": 7.18,
+    "votes": 405,
     "release": "2026-10-14",
     "genres": [
       53
     ],
-    "popularity": 160.04
+    "popularity": 163.7405
+  },
+  {
+    "id": 1379537,
+    "tmdb_id": 1379537,
+    "type": "movie",
+    "title": "The Gallerist",
+    "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+    "poster": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+    "rating": 6.4,
+    "votes": 61,
+    "release": "2026-12-04",
+    "genres": [
+      35,
+      18
+    ],
+    "popularity": 91.8681
   },
   {
     "id": 969681,
@@ -95,15 +112,15 @@
     "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
     "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-    "rating": 8.44,
-    "votes": 7376,
+    "rating": 8.436,
+    "votes": 7407,
     "release": "2026-07-29",
     "genres": [
       878,
       28,
       12
     ],
-    "popularity": 234.0558
+    "popularity": 237.8799
   },
   {
     "id": 1368337,
@@ -113,49 +130,15 @@
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
-    "rating": 8.038,
-    "votes": 5844,
+    "rating": 8.039,
+    "votes": 5877,
     "release": "2026-07-15",
     "genres": [
       12,
       28,
       14
     ],
-    "popularity": 170.4467
-  },
-  {
-    "id": 1379537,
-    "tmdb_id": 1379537,
-    "type": "movie",
-    "title": "The Gallerist",
-    "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
-    "poster": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
-    "rating": 6.5,
-    "votes": 46,
-    "release": "2026-12-04",
-    "genres": [
-      35,
-      18
-    ],
-    "popularity": 87.7527
-  },
-  {
-    "id": 1153576,
-    "tmdb_id": 1153576,
-    "type": "movie",
-    "title": "Street Fighter",
-    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-    "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-    "rating": 6.441,
-    "votes": 555,
-    "release": "2026-10-13",
-    "genres": [
-      28,
-      14
-    ],
-    "popularity": 163.5891
+    "popularity": 170.2543
   },
   {
     "id": 1300968,
@@ -165,50 +148,49 @@
     "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
     "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "rating": 7.652,
-    "votes": 605,
+    "rating": 7.6,
+    "votes": 623,
     "release": "2026-11-18",
     "genres": [
       878,
       28,
       12
     ],
-    "popularity": 238.8769
+    "popularity": 237.7227
   },
   {
-    "id": 1402181,
-    "tmdb_id": 1402181,
+    "id": 1153576,
+    "tmdb_id": 1153576,
     "type": "movie",
-    "title": "Scene",
-    "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-    "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-    "rating": 7.862,
-    "votes": 29,
-    "release": "2026-11-05",
+    "title": "Street Fighter",
+    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+    "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+    "rating": 6.461,
+    "votes": 583,
+    "release": "2026-10-13",
     "genres": [
-      35,
-      10749,
-      80,
-      28
+      28,
+      14
     ],
-    "popularity": 179.1479
+    "popularity": 157.3736
   },
   {
-    "id": 1765072,
-    "tmdb_id": 1765072,
+    "id": 1078446,
+    "tmdb_id": 1078446,
     "type": "movie",
-    "title": "You Can See Everything",
-    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-    "rating": 8.399,
-    "votes": 411,
-    "release": "2026-10-16",
+    "title": "Violent Night 2",
+    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+    "poster": "https://image.tmdb.org/t/p/w342/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
+    "rating": 6.771,
+    "votes": 48,
+    "release": "2026-12-02",
     "genres": [
-      99
+      28,
+      35
     ],
-    "popularity": 100.4547
+    "popularity": 57.564
   },
   {
     "id": 1588626,
@@ -218,32 +200,50 @@
     "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "poster": "https://image.tmdb.org/t/p/w342/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-    "rating": 6.6,
-    "votes": 59,
+    "rating": 6.454,
+    "votes": 77,
     "release": "2026-12-02",
     "genres": [
       10749,
       35,
       14
     ],
-    "popularity": 56.6554
+    "popularity": 60.6559
   },
   {
-    "id": 1078446,
-    "tmdb_id": 1078446,
+    "id": 1402181,
+    "tmdb_id": 1402181,
     "type": "movie",
-    "title": "Violent Night 2",
-    "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-    "poster": "https://image.tmdb.org/t/p/w342/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-    "rating": 6.8,
-    "votes": 40,
-    "release": "2026-12-02",
+    "title": "Scene",
+    "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+    "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+    "rating": 7.7,
+    "votes": 32,
+    "release": "2026-11-05",
     "genres": [
-      28,
-      35
+      35,
+      10749,
+      80,
+      28
     ],
-    "popularity": 55.2659
+    "popularity": 189.9074
+  },
+  {
+    "id": 1765072,
+    "tmdb_id": 1765072,
+    "type": "movie",
+    "title": "You Can See Everything",
+    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+    "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+    "rating": 8.315,
+    "votes": 434,
+    "release": "2026-10-16",
+    "genres": [
+      99
+    ],
+    "popularity": 101.9801
   },
   {
     "id": 1538497,
@@ -254,7 +254,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
     "rating": 6.5,
-    "votes": 94,
+    "votes": 96,
     "release": "2026-11-25",
     "genres": [
       16,
@@ -263,40 +263,26 @@
       10751,
       35
     ],
-    "popularity": 77.7183
+    "popularity": 75.3239
   },
   {
-    "id": 1458300,
-    "tmdb_id": 1458300,
+    "id": 911916,
+    "tmdb_id": 911916,
     "type": "movie",
-    "title": "The Mosquito Bowl",
-    "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-    "poster": "https://image.tmdb.org/t/p/w342/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-    "rating": 7.5,
-    "votes": 192,
-    "release": "2026-10-29",
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+    "poster": "https://image.tmdb.org/t/p/w342/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7tT2w75p69nll5PvALpWFCYx5dU.jpg",
+    "rating": 0,
+    "votes": 0,
+    "release": "2027-06-16",
     "genres": [
-      10752,
-      18
+      16,
+      28,
+      12,
+      878
     ],
-    "popularity": 53.4903
-  },
-  {
-    "id": 1480665,
-    "tmdb_id": 1480665,
-    "type": "movie",
-    "title": "The Hunchback, Soul of Paris",
-    "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-    "poster": "https://image.tmdb.org/t/p/w342/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-    "rating": 6.679,
-    "votes": 140,
-    "release": "2026-11-27",
-    "genres": [
-      18
-    ],
-    "popularity": 54.268
+    "popularity": 20.5279
   },
   {
     "id": 1058424,
@@ -306,33 +292,15 @@
     "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
     "poster": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-    "rating": 6.957,
-    "votes": 891,
+    "rating": 7,
+    "votes": 914,
     "release": "2026-07-15",
     "genres": [
       878,
       9648,
       28
     ],
-    "popularity": 77.1909
-  },
-  {
-    "id": 1423191,
-    "tmdb_id": 1423191,
-    "type": "movie",
-    "title": "Resident Evil",
-    "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-    "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-    "rating": 7.526,
-    "votes": 2794,
-    "release": "2026-09-16",
-    "genres": [
-      27,
-      878,
-      12
-    ],
-    "popularity": 78.26
+    "popularity": 81.2798
   },
   {
     "id": 1422041,
@@ -342,13 +310,49 @@
     "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
     "poster": "https://image.tmdb.org/t/p/w342/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
-    "rating": 7.8,
-    "votes": 293,
+    "rating": 7.797,
+    "votes": 300,
     "release": "2026-09-25",
     "genres": [
       18,
       10752
     ],
-    "popularity": 42.7407
+    "popularity": 42.7965
+  },
+  {
+    "id": 1519780,
+    "tmdb_id": 1519780,
+    "type": "movie",
+    "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "overview": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+    "poster": "https://image.tmdb.org/t/p/w342/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+    "rating": 6.9,
+    "votes": 9,
+    "release": "2026-12-04",
+    "genres": [
+      16,
+      35,
+      10751
+    ],
+    "popularity": 27.1045
+  },
+  {
+    "id": 1381071,
+    "tmdb_id": 1381071,
+    "type": "movie",
+    "title": "Godzilla Minus Zero",
+    "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+    "poster": "https://image.tmdb.org/t/p/w342/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+    "rating": 7.608,
+    "votes": 347,
+    "release": "2026-11-03",
+    "genres": [
+      878,
+      27,
+      28
+    ],
+    "popularity": 45.1131
   }
 ]
