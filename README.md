@@ -103,7 +103,6 @@ Names + purpose only — never commit real values. `PUBLIC_*` keys ship to the b
 | `LISTENBRAINZ_USERNAME` | ListenBrainz listens (build-time). |
 | `GOODREADS_USER_ID` | Goodreads books (build-time). |
 | `DISCORD_USER_ID` | Discord presence (build-time). |
-
 | `PUBLIC_SITE_URL` | Canonical site URL (default `https://me.oriz.in`). |
 | `PUBLIC_OWNER_*` | Owner name, initials, role, employer, email, GitHub, LinkedIn, X. |
 | `PUBLIC_FAMILY_NAME` / `PUBLIC_FAMILY_URL` | Site family label + link. |
