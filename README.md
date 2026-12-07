@@ -1,15 +1,15 @@
-# oriz-me — an engineer's instrument bench
+# chirag-me — an engineer's instrument bench
 
 > A public, static dashboard for [me.oriz.in](https://me.oriz.in) that aggregates Chirag Singhal's work, open source, media library, live coding activity, and life stats from ~30 public APIs at build time.
 
 - **Live app:** https://me.oriz.in
-- **About / info page:** https://chirag127.github.io/oriz-me/ (published from `gh-info/` via `.github/workflows/gh-pages-info.yml`)
+- **Mirror:** https://mirror.oriz.in (full-site build via `.github/workflows/gh-pages.yml`)
 - **For LLMs:** [llms.txt](https://me.oriz.in/llms.txt) · [llms-full.txt](https://me.oriz.in/llms-full.txt)
-- **Repo:** https://github.com/chirag127/oriz-me
+- **Repo:** https://github.com/chirag127/chirag-me
 
-[![Deploy to Cloudflare Pages](https://github.com/chirag127/oriz-me/actions/workflows/deploy.yml/badge.svg)](https://github.com/chirag127/oriz-me/actions/workflows/deploy.yml)
-[![GitHub stars](https://img.shields.io/github/stars/chirag127/oriz-me?style=flat)](https://github.com/chirag127/oriz-me/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/chirag127/oriz-me)](https://github.com/chirag127/oriz-me/commits/main)
+[![Deploy to Cloudflare Pages](https://github.com/chirag127/chirag-me/actions/workflows/deploy.yml/badge.svg)](https://github.com/chirag127/chirag-me/actions/workflows/deploy.yml)
+[![GitHub stars](https://img.shields.io/github/stars/chirag127/chirag-me?style=flat)](https://github.com/chirag127/chirag-me/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/chirag127/chirag-me)](https://github.com/chirag127/chirag-me/commits/main)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 [![Astro](https://img.shields.io/badge/Astro-6-BC52EE?logo=astro&logoColor=white)](https://astro.build)
 
@@ -27,7 +27,7 @@ flowchart LR
   Fetch --> JSON["public/data/*.json\n(committed snapshots)"]
   JSON --> Astro["Astro static build"]
   Astro --> Site["me.oriz.in\n(Cloudflare Pages)"]
-  OZ["@chirag127/oz-ai\n(client-side g4f)"] -.in-browser.-> Site
+  OZ["@chirag127/oz-ai\n(Ask box, client-side g4f)"] -.in-browser.-> Site
   Cron["refresh-data.yml (scheduled)"] -.refreshes.-> JSON
 ```
 
@@ -43,7 +43,7 @@ flowchart LR
 
 - **Astro** (`output: static`) + **React 19** islands + **Tailwind v4**.
 - **@vite-pwa/astro** — installable PWA; static shell offline, live data network-only.
-- **@chirag127/oz-ai** — g4f client-side AI (digital twin + Ask), runs in-browser, no server key.
+- **@chirag127/oz-ai** — g4f client-side AI for the Ask box (`src/components/AskPortfolio.tsx`), no server key. The digital twin (`TwinChat.tsx`) uses keyword retrieval over `/ai/context.json`, no model.
 - **@clerk/clerk-react** + **Firebase** — optional oriz SSO (gates nothing public).
 - Hosted on **Cloudflare Pages**; a scheduled workflow refreshes data snapshots.
 
@@ -58,11 +58,13 @@ scripts/
   fetch-data.ts        # build-time fetch of ~30 APIs → public/data/*.json
   prepare-networth.mjs
 public/data/*.json     # committed snapshots — source of truth
-gh-info/index.html     # GitHub Pages info page
 .github/workflows/
-  deploy.yml           # astro build + wrangler pages deploy (oriz-me)
+  ci.yml               # npm ci, build, Playwright
+  deploy.yml           # npm run build + wrangler pages deploy (project oriz-me)
+  gh-pages.yml         # full-site mirror at mirror.oriz.in
   refresh-data.yml     # scheduled data refresh (secrets present)
-  gh-pages-info.yml    # publishes gh-info/ to GitHub Pages
+  build-resume-pdf.yml · megalinter.yml · package-android.yml
+  package-windows.yml · prerelease.yml · process-takeout.yml
 astro.config.mjs       # site: https://me.oriz.in
 ```
 
@@ -77,13 +79,13 @@ npm exec astro build     # build WITHOUT refreshing data (safe)
 npm run test:e2e         # playwright
 ```
 
-`npm run build` runs `scripts/build-ai-context.mjs` (writes `public/ai/context.json` from `public/data/*.json`), then `astro build`. It does not fetch APIs. `npm run fetch-data` runs `scripts/fetch-data.ts`; without API keys it can write empty JSON over `public/data/*`. The committed snapshots are the source of truth; `refresh-data.yml` refreshes them with secrets present.
+`npm run build` runs `scripts/build-ai-context.mjs` (writes `public/ai/context.json` from `public/data/*.json`), then `astro build`. It does not fetch APIs. `npm run fetch-data` runs `scripts/fetch-data.ts`; keyed feeds skip when their key is unset, leaving the snapshot untouched; keyless or username-default feeds still fetch and can overwrite their files [LIKELY]. The committed snapshots are the source of truth; `refresh-data.yml` refreshes them with secrets present.
 
 Test: `tests/e2e/smoke.spec.ts` checks the home page loads without console errors. CI (`ci.yml`) runs `npm ci`, `npm run build`, Playwright, then `test -s dist/index.html`.
 
 ## Deploy
 
-Push to `main` → `deploy.yml` runs `astro build` + `wrangler pages deploy dist --project-name=oriz-me` (needs `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`). The info page at [chirag127.github.io/oriz-me](https://chirag127.github.io/oriz-me/) ships from `gh-info/` via `gh-pages-info.yml`.
+Push to `main` → `deploy.yml` runs `npm run build` (AI context + `astro build`) + `wrangler pages deploy dist --project-name=oriz-me` (needs `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`). `gh-pages.yml` publishes a full-site mirror at https://mirror.oriz.in (served from root).
 
 ## Configuration
 
@@ -102,7 +104,26 @@ Names + purpose only — never commit real values. `PUBLIC_*` keys ship to the b
 | `GOODREADS_USER_ID` | Goodreads books (build-time). |
 | `DISCORD_USER_ID` | Discord presence (build-time). |
 
-_Plus additional lifestream feed keys (WakaTime, GitHub, etc.) consumed by `scripts/fetch-data.ts` — names only, no values in the repo._
+| `PUBLIC_SITE_URL` | Canonical site URL (default `https://me.oriz.in`). |
+| `PUBLIC_OWNER_*` | Owner name, initials, role, employer, email, GitHub, LinkedIn, X. |
+| `PUBLIC_FAMILY_NAME` / `PUBLIC_FAMILY_URL` | Site family label + link. |
+| `PUBLIC_ANALYTICS_DOMAIN` | Analytics domain. |
+| `PUBLIC_HIRE_ME` | Hire-me toggle [GUESS]. |
+| `TRAKT_ACCESS_TOKEN` | Trakt auth (build-time). |
+| `ANILIST_USERNAME` | AniList (build-time). |
+| `HARDCOVER_TOKEN` / `HARDCOVER_USERNAME` | Hardcover books. |
+| `OL_USERNAME` / `BGG_USERNAME` | Open Library, BoardGameGeek. |
+| `IGDB_CLIENT_ID` / `IGDB_CLIENT_SECRET` | IGDB games. |
+| `STEAM_API_KEY` / `STEAM_ID` | Steam. |
+| `GH_USERNAME` / `NPM_USERNAME` / `DEVTO_USERNAME` / `HASHNODE_USERNAME` | Dev profiles. |
+| `PRODUCTHUNT_TOKEN` | Product Hunt. |
+| `TMDB_READ_ACCESS_TOKEN` / `MDBLIST_API_KEY` / `TVDB_API_KEY` | Film/TV metadata. |
+| `HABITICA_USER_ID` / `HABITICA_API_TOKEN` | Habitica. |
+| `TOGGL_API_TOKEN` / `WAKATIME_API_KEY` | Time + coding activity. |
+| `PODCASTINDEX_API_KEY` / `PODCASTINDEX_API_SECRET` | Podcasts. |
+| `SPOTIFY_CLIENT_ID` / `SPOTIFY_CLIENT_SECRET` / `SPOTIFY_REFRESH_TOKEN` | Spotify. |
+| `NOTION_TOKEN` / `NOTION_JOURNAL_DB_ID` | Notion journal. |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` / `GOOGLE_REFRESH_TOKEN` | Google APIs. |
 
 ## Screenshots
 
