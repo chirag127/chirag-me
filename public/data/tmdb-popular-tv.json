@@ -8,13 +8,31 @@
     "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
     "rating": 8.03,
-    "votes": 11227,
+    "votes": 11231,
     "release": "1989-12-17",
     "genres": [
       16,
       35
     ],
-    "popularity": 1349.4504
+    "popularity": 1280.5899
+  },
+  {
+    "id": 4057,
+    "tmdb_id": 4057,
+    "type": "tv",
+    "title": "Criminal Minds",
+    "overview": "An elite team of FBI profilers analyze the country's most twisted criminal minds, anticipating their next moves before they strike again. The Behavioral Analysis Unit's most experienced agent is David Rossi, a founding member of the BAU who returns to help the team solve new cases.",
+    "poster": "https://image.tmdb.org/t/p/w342/hWSb4UnIjlTvnvrP98NbFSO60HA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
+    "rating": 8.297,
+    "votes": 4246,
+    "release": "2005-09-22",
+    "genres": [
+      80,
+      18,
+      9648
+    ],
+    "popularity": 903.9337
   },
   {
     "id": 84773,
@@ -24,14 +42,32 @@
     "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
     "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-    "rating": 7.224,
-    "votes": 4202,
+    "rating": 7.2,
+    "votes": 4205,
     "release": "2022-09-01",
     "genres": [
       10759,
       10765
     ],
-    "popularity": 1065.5731
+    "popularity": 939.1073
+  },
+  {
+    "id": 57243,
+    "tmdb_id": 57243,
+    "type": "tv",
+    "title": "Doctor Who",
+    "overview": "The Doctor is a Time Lord: a 900 year old alien with 2 hearts, part of a gifted civilization who mastered time travel. The Doctor saves planets for a living—more of a hobby actually, and the Doctor's very, very good at it.",
+    "poster": "https://image.tmdb.org/t/p/w342/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
+    "rating": 7.637,
+    "votes": 3538,
+    "release": "2005-03-26",
+    "genres": [
+      10759,
+      18,
+      10765
+    ],
+    "popularity": 820.7699
   },
   {
     "id": 79744,
@@ -42,50 +78,14 @@
     "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
     "rating": 8.529,
-    "votes": 3659,
+    "votes": 3661,
     "release": "2018-10-16",
     "genres": [
       80,
       18,
       35
     ],
-    "popularity": 905.0824
-  },
-  {
-    "id": 4057,
-    "tmdb_id": 4057,
-    "type": "tv",
-    "title": "Criminal Minds",
-    "overview": "An elite team of FBI profilers analyze the country's most twisted criminal minds, anticipating their next moves before they strike again. The Behavioral Analysis Unit's most experienced agent is David Rossi, a founding member of the BAU who returns to help the team solve new cases.",
-    "poster": "https://image.tmdb.org/t/p/w342/hWSb4UnIjlTvnvrP98NbFSO60HA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
-    "rating": 8.3,
-    "votes": 4243,
-    "release": "2005-09-22",
-    "genres": [
-      80,
-      18,
-      9648
-    ],
-    "popularity": 964.411
-  },
-  {
-    "id": 57243,
-    "tmdb_id": 57243,
-    "type": "tv",
-    "title": "Doctor Who",
-    "overview": "The Doctor is a Time Lord: a 900 year old alien with 2 hearts, part of a gifted civilization who mastered time travel. The Doctor saves planets for a living—more of a hobby actually, and the Doctor's very, very good at it.",
-    "poster": "https://image.tmdb.org/t/p/w342/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
-    "rating": 7.6,
-    "votes": 3536,
-    "release": "2005-03-26",
-    "genres": [
-      10759,
-      18,
-      10765
-    ],
-    "popularity": 907.9428
+    "popularity": 826.4194
   },
   {
     "id": 1396,
@@ -96,13 +96,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
     "rating": 8.96,
-    "votes": 19269,
+    "votes": 19283,
     "release": "2008-01-20",
     "genres": [
       18,
       80
     ],
-    "popularity": 901.5518
+    "popularity": 1156.2576
   },
   {
     "id": 1416,
@@ -113,80 +113,12 @@
     "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
     "rating": 8.198,
-    "votes": 11161,
+    "votes": 11163,
     "release": "2005-03-27",
     "genres": [
       18
     ],
-    "popularity": 883.9624
-  },
-  {
-    "id": 95480,
-    "tmdb_id": 95480,
-    "type": "tv",
-    "title": "Slow Horses",
-    "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
-    "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
-    "rating": 8.094,
-    "votes": 1177,
-    "release": "2022-04-01",
-    "genres": [
-      80,
-      18,
-      9648
-    ],
-    "popularity": 696.5666
-  },
-  {
-    "id": 1413,
-    "tmdb_id": 1413,
-    "type": "tv",
-    "title": "American Horror Story",
-    "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-    "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
-    "rating": 8.1,
-    "votes": 6333,
-    "release": "2011-10-05",
-    "genres": [
-      18,
-      9648,
-      10765
-    ],
-    "popularity": 793.2303
-  },
-  {
-    "id": 2691,
-    "tmdb_id": 2691,
-    "type": "tv",
-    "title": "Two and a Half Men",
-    "overview": "A hedonistic jingle writer's free-wheeling life comes to an abrupt halt when his brother and 10-year-old nephew move into his beach-front house.",
-    "poster": "https://image.tmdb.org/t/p/w342/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg",
-    "rating": 7.434,
-    "votes": 3881,
-    "release": "2003-09-22",
-    "genres": [
-      35
-    ],
-    "popularity": 795.6535
-  },
-  {
-    "id": 2316,
-    "tmdb_id": 2316,
-    "type": "tv",
-    "title": "The Office",
-    "overview": "The everyday lives of office employees in the Scranton, Pennsylvania branch of the fictional Dunder Mifflin Paper Company.",
-    "poster": "https://image.tmdb.org/t/p/w342/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
-    "rating": 8.6,
-    "votes": 5799,
-    "release": "2005-03-24",
-    "genres": [
-      35
-    ],
-    "popularity": 787.6196
+    "popularity": 805.8729
   },
   {
     "id": 22980,
@@ -203,7 +135,57 @@
       10767,
       35
     ],
-    "popularity": 802.4659
+    "popularity": 853.7949
+  },
+  {
+    "id": 2691,
+    "tmdb_id": 2691,
+    "type": "tv",
+    "title": "Two and a Half Men",
+    "overview": "A hedonistic jingle writer's free-wheeling life comes to an abrupt halt when his brother and 10-year-old nephew move into his beach-front house.",
+    "poster": "https://image.tmdb.org/t/p/w342/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg",
+    "rating": 7.434,
+    "votes": 3883,
+    "release": "2003-09-22",
+    "genres": [
+      35
+    ],
+    "popularity": 718.2169
+  },
+  {
+    "id": 1413,
+    "tmdb_id": 1413,
+    "type": "tv",
+    "title": "American Horror Story",
+    "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
+    "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
+    "rating": 8.072,
+    "votes": 6335,
+    "release": "2011-10-05",
+    "genres": [
+      18,
+      9648,
+      10765
+    ],
+    "popularity": 717.8563
+  },
+  {
+    "id": 2316,
+    "tmdb_id": 2316,
+    "type": "tv",
+    "title": "The Office",
+    "overview": "The everyday lives of office employees in the Scranton, Pennsylvania branch of the fictional Dunder Mifflin Paper Company.",
+    "poster": "https://image.tmdb.org/t/p/w342/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
+    "rating": 8.582,
+    "votes": 5806,
+    "release": "2005-03-24",
+    "genres": [
+      35
+    ],
+    "popularity": 723.268
   },
   {
     "id": 18165,
@@ -220,7 +202,25 @@
       18,
       10765
     ],
-    "popularity": 734.9295
+    "popularity": 656.6881
+  },
+  {
+    "id": 95480,
+    "tmdb_id": 95480,
+    "type": "tv",
+    "title": "Slow Horses",
+    "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
+    "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
+    "rating": 8.096,
+    "votes": 1183,
+    "release": "2022-04-01",
+    "genres": [
+      80,
+      18,
+      9648
+    ],
+    "popularity": 627.7301
   },
   {
     "id": 688,
@@ -230,13 +230,13 @@
     "overview": "The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life.",
     "poster": "https://image.tmdb.org/t/p/w342/yz1qWFZ8kjgQjqB9NX5kWMetX4w.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/67nEeu5DGCflZUFRiNNySISEtV9.jpg",
-    "rating": 8.3,
-    "votes": 644,
+    "rating": 8.264,
+    "votes": 645,
     "release": "1999-09-22",
     "genres": [
       18
     ],
-    "popularity": 674.0096
+    "popularity": 979.0497
   },
   {
     "id": 2710,
@@ -246,29 +246,13 @@
     "overview": "Four egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them to trouble, creating a myriad of uncomfortable situations that usually only get worse before they get better.",
     "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/u2K2hyUSds4KzOegsC8Eon9oNf2.jpg",
-    "rating": 8.245,
-    "votes": 1487,
+    "rating": 8.246,
+    "votes": 1489,
     "release": "2005-08-04",
     "genres": [
       35
     ],
-    "popularity": 654.4916
-  },
-  {
-    "id": 1421,
-    "tmdb_id": 1421,
-    "type": "tv",
-    "title": "Modern Family",
-    "overview": "The Pritchett-Dunphy-Tucker clan is a wonderfully large and blended family. They give us an honest and often hilarious look into the sometimes warm, sometimes twisted, embrace of the modern family.",
-    "poster": "https://image.tmdb.org/t/p/w342/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
-    "rating": 7.9,
-    "votes": 3671,
-    "release": "2009-09-23",
-    "genres": [
-      35
-    ],
-    "popularity": 618.9459
+    "popularity": 585.239
   },
   {
     "id": 81723,
@@ -284,7 +268,56 @@
     "genres": [
       18
     ],
-    "popularity": 642.8193
+    "popularity": 584.175
+  },
+  {
+    "id": 1421,
+    "tmdb_id": 1421,
+    "type": "tv",
+    "title": "Modern Family",
+    "overview": "The Pritchett-Dunphy-Tucker clan is a wonderfully large and blended family. They give us an honest and often hilarious look into the sometimes warm, sometimes twisted, embrace of the modern family.",
+    "poster": "https://image.tmdb.org/t/p/w342/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
+    "rating": 7.912,
+    "votes": 3673,
+    "release": "2009-09-23",
+    "genres": [
+      35
+    ],
+    "popularity": 580.4551
+  },
+  {
+    "id": 2261,
+    "tmdb_id": 2261,
+    "type": "tv",
+    "title": "The Tonight Show Starring Johnny Carson",
+    "overview": "The Tonight Show Starring Johnny Carson is a talk show hosted by Johnny Carson under The Tonight Show franchise from 1962 to 1992. It originally aired during late-night. For its first ten years, Carson's Tonight Show was based in New York City with occasional trips to Burbank, California; in May 1972, the show moved permanently to Burbank, California. In 2002, The Tonight Show Starring Johnny Carson was ranked #12 on TV Guide's 50 Greatest TV Shows of All Time.",
+    "poster": "https://image.tmdb.org/t/p/w342/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
+    "rating": 7.5,
+    "votes": 102,
+    "release": "1962-10-01",
+    "genres": [
+      10767
+    ],
+    "popularity": 610.0929
+  },
+  {
+    "id": 33238,
+    "tmdb_id": 33238,
+    "type": "tv",
+    "title": "Running Man",
+    "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
+    "poster": "https://image.tmdb.org/t/p/w342/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+    "rating": 8.144,
+    "votes": 229,
+    "release": "2010-07-11",
+    "genres": [
+      35,
+      10764
+    ],
+    "popularity": 591.9959
   },
   {
     "id": 1420,
@@ -300,41 +333,6 @@
     "genres": [
       35
     ],
-    "popularity": 595.3753
-  },
-  {
-    "id": 1438,
-    "tmdb_id": 1438,
-    "type": "tv",
-    "title": "The Wire",
-    "overview": "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
-    "poster": "https://image.tmdb.org/t/p/w342/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/aQTtua5pG490fMfeKgtYg5B853e.jpg",
-    "rating": 8.638,
-    "votes": 2947,
-    "release": "2002-06-02",
-    "genres": [
-      80,
-      18
-    ],
-    "popularity": 583.4485
-  },
-  {
-    "id": 60572,
-    "tmdb_id": 60572,
-    "type": "tv",
-    "title": "Pokémon",
-    "overview": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master.",
-    "poster": "https://image.tmdb.org/t/p/w342/lP4zwr0F7hWTbAFltfoFTc2AxRG.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
-    "rating": 7.987,
-    "votes": 2326,
-    "release": "1997-04-01",
-    "genres": [
-      16,
-      10759,
-      10765
-    ],
-    "popularity": 509.9096
+    "popularity": 522.1419
   }
 ]

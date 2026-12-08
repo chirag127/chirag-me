@@ -8,13 +8,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
     "rating": 8.03,
-    "votes": 11227,
+    "votes": 11231,
     "release": "1989-12-17",
     "genres": [
       16,
       35
     ],
-    "popularity": 1349.4504
+    "popularity": 1280.5899
   },
   {
     "id": 22980,
@@ -31,7 +31,7 @@
       10767,
       35
     ],
-    "popularity": 802.4659
+    "popularity": 853.7949
   },
   {
     "id": 81723,
@@ -47,7 +47,7 @@
     "genres": [
       18
     ],
-    "popularity": 642.8193
+    "popularity": 584.175
   },
   {
     "id": 33238,
@@ -64,7 +64,7 @@
       35,
       10764
     ],
-    "popularity": 595.5226
+    "popularity": 591.9959
   },
   {
     "id": 65733,
@@ -85,7 +85,7 @@
       10762,
       10751
     ],
-    "popularity": 519.1675
+    "popularity": 511.1462
   },
   {
     "id": 2224,
@@ -102,7 +102,24 @@
       10763,
       35
     ],
-    "popularity": 488.3193
+    "popularity": 513.0301
+  },
+  {
+    "id": 61818,
+    "tmdb_id": 61818,
+    "type": "tv",
+    "title": "Late Night with Seth Meyers",
+    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
+    "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
+    "rating": 5.092,
+    "votes": 142,
+    "release": "2014-02-25",
+    "genres": [
+      10767,
+      35
+    ],
+    "popularity": 493.2814
   },
   {
     "id": 72879,
@@ -120,40 +137,7 @@
       18,
       10766
     ],
-    "popularity": 439.5937
-  },
-  {
-    "id": 61818,
-    "tmdb_id": 61818,
-    "type": "tv",
-    "title": "Late Night with Seth Meyers",
-    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
-    "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
-    "rating": 5.092,
-    "votes": 142,
-    "release": "2014-02-25",
-    "genres": [
-      10767,
-      35
-    ],
-    "popularity": 471.8311
-  },
-  {
-    "id": 11890,
-    "tmdb_id": 11890,
-    "type": "tv",
-    "title": "Goede Tijden, Slechte Tijden",
-    "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
-    "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
-    "rating": 5.021,
-    "votes": 24,
-    "release": "1990-10-01",
-    "genres": [
-      10766
-    ],
-    "popularity": 397.1113
+    "popularity": 413.0319
   },
   {
     "id": 206559,
@@ -169,7 +153,23 @@
     "genres": [
       10766
     ],
-    "popularity": 411.9407
+    "popularity": 424.2941
+  },
+  {
+    "id": 11890,
+    "tmdb_id": 11890,
+    "type": "tv",
+    "title": "Goede Tijden, Slechte Tijden",
+    "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+    "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
+    "rating": 4.9,
+    "votes": 25,
+    "release": "1990-10-01",
+    "genres": [
+      10766
+    ],
+    "popularity": 401.3828
   },
   {
     "id": 2661,
@@ -187,23 +187,7 @@
       10765,
       18
     ],
-    "popularity": 366.0036
-  },
-  {
-    "id": 37678,
-    "tmdb_id": 37678,
-    "type": "tv",
-    "title": "The Voice",
-    "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
-    "poster": "https://image.tmdb.org/t/p/w342/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-    "rating": 5.85,
-    "votes": 237,
-    "release": "2011-04-26",
-    "genres": [
-      10764
-    ],
-    "popularity": 323.093
+    "popularity": 394.9711
   },
   {
     "id": 4614,
@@ -221,7 +205,7 @@
       18,
       10759
     ],
-    "popularity": 348.3569
+    "popularity": 369.5127
   },
   {
     "id": 291,
@@ -237,7 +221,23 @@
     "genres": [
       10766
     ],
-    "popularity": 329.9758
+    "popularity": 328.6396
+  },
+  {
+    "id": 37678,
+    "tmdb_id": 37678,
+    "type": "tv",
+    "title": "The Voice",
+    "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
+    "poster": "https://image.tmdb.org/t/p/w342/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
+    "rating": 5.85,
+    "votes": 237,
+    "release": "2011-04-26",
+    "genres": [
+      10764
+    ],
+    "popularity": 294.289
   },
   {
     "id": 4656,
@@ -253,24 +253,7 @@
     "genres": [
       10764
     ],
-    "popularity": 314.988
-  },
-  {
-    "id": 57775,
-    "tmdb_id": 57775,
-    "type": "tv",
-    "title": "Chibi Maruko-chan",
-    "overview": "Meet Maruko, a sweet schoolgirl with a hefty dose of curiosity (and occasional laziness!). She sails through life in a cozy town alongside her loving parents, grandparents, and sister. Maruko has a band of loyal friends, including her closest pal, Tama-chan, but her playful and doting grandpa is at the heart of it all. Life is never dull in this charming series.",
-    "poster": "https://image.tmdb.org/t/p/w342/bfn54AAMuh47IFqeoco0jgeVH1a.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vuajwjep1FxphPhMEWKv4bfrCnf.jpg",
-    "rating": 7.704,
-    "votes": 27,
-    "release": "1990-01-07",
-    "genres": [
-      16,
-      35
-    ],
-    "popularity": 288.5716
+    "popularity": 327.2608
   },
   {
     "id": 65270,
@@ -286,7 +269,7 @@
     "genres": [
       10767
     ],
-    "popularity": 301.7021
+    "popularity": 378.1252
   },
   {
     "id": 1871,
@@ -304,7 +287,7 @@
       18,
       80
     ],
-    "popularity": 275.5292
+    "popularity": 276.9866
   },
   {
     "id": 70672,
@@ -321,7 +304,7 @@
       10764,
       35
     ],
-    "popularity": 268.8262
+    "popularity": 317.4418
   },
   {
     "id": 81329,
@@ -337,6 +320,22 @@
     "genres": [
       10766
     ],
-    "popularity": 263.1322
+    "popularity": 300.1173
+  },
+  {
+    "id": 65282,
+    "tmdb_id": 65282,
+    "type": "tv",
+    "title": "Home Alone",
+    "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+    "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
+    "rating": 7.2,
+    "votes": 19,
+    "release": "2013-03-22",
+    "genres": [
+      10764
+    ],
+    "popularity": 253.5949
   }
 ]

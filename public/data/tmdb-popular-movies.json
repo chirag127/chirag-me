@@ -1,12 +1,28 @@
 [
   {
+    "id": 1301248,
+    "tmdb_id": 1301248,
+    "type": "movie",
+    "title": "Between 2 Families",
+    "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+    "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+    "rating": 8,
+    "votes": 5,
+    "release": "2026-12-03",
+    "genres": [
+      35
+    ],
+    "popularity": 470.9302
+  },
+  {
     "id": 1003596,
     "tmdb_id": 1003596,
     "type": "movie",
     "title": "Avengers: Doomsday",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
     "rating": 0,
     "votes": 0,
     "release": "2026-12-16",
@@ -15,41 +31,7 @@
       28,
       12
     ],
-    "popularity": 314.5889
-  },
-  {
-    "id": 1301248,
-    "tmdb_id": 1301248,
-    "type": "movie",
-    "title": "Between 2 Families",
-    "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-    "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
-    "rating": 7.8,
-    "votes": 4,
-    "release": "2026-12-03",
-    "genres": [
-      35
-    ],
-    "popularity": 367.4944
-  },
-  {
-    "id": 1300968,
-    "tmdb_id": 1300968,
-    "type": "movie",
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-    "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "rating": 7.638,
-    "votes": 621,
-    "release": "2026-11-18",
-    "genres": [
-      878,
-      28,
-      12
-    ],
-    "popularity": 237.7227
+    "popularity": 332.1179
   },
   {
     "id": 969681,
@@ -59,15 +41,33 @@
     "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
     "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-    "rating": 8.436,
-    "votes": 7404,
+    "rating": 8.4,
+    "votes": 7430,
     "release": "2026-07-29",
     "genres": [
       878,
       28,
       12
     ],
-    "popularity": 237.8799
+    "popularity": 233.944
+  },
+  {
+    "id": 1300968,
+    "tmdb_id": 1300968,
+    "type": "movie",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+    "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "rating": 7.6,
+    "votes": 636,
+    "release": "2026-11-18",
+    "genres": [
+      878,
+      28,
+      12
+    ],
+    "popularity": 223.78
   },
   {
     "id": 1400940,
@@ -76,16 +76,16 @@
     "title": "Clayface",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-    "rating": 7.611,
-    "votes": 735,
+    "backdrop": "https://image.tmdb.org/t/p/w780/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+    "rating": 7.6,
+    "votes": 795,
     "release": "2026-10-19",
     "genres": [
       27,
       53,
       878
     ],
-    "popularity": 236.1507
+    "popularity": 225.7818
   },
   {
     "id": 1137888,
@@ -94,9 +94,9 @@
     "title": "The Man with the Bag",
     "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
     "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
-    "rating": 6.578,
-    "votes": 225,
+    "backdrop": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "rating": 6.49,
+    "votes": 251,
     "release": "2026-12-02",
     "genres": [
       10751,
@@ -104,7 +104,26 @@
       28,
       14
     ],
-    "popularity": 212.1767
+    "popularity": 203.3343
+  },
+  {
+    "id": 1481600,
+    "tmdb_id": 1481600,
+    "type": "movie",
+    "title": "Operation Kabul",
+    "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+    "poster": "https://image.tmdb.org/t/p/w342/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+    "rating": 6.2,
+    "votes": 8,
+    "release": "2025-11-20",
+    "genres": [
+      28,
+      36,
+      18,
+      10752
+    ],
+    "popularity": 241.1522
   },
   {
     "id": 1402181,
@@ -114,7 +133,7 @@
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-    "rating": 7.688,
+    "rating": 7.7,
     "votes": 32,
     "release": "2026-11-05",
     "genres": [
@@ -123,7 +142,7 @@
       80,
       28
     ],
-    "popularity": 189.9074
+    "popularity": 189.8062
   },
   {
     "id": 1368337,
@@ -132,33 +151,16 @@
     "title": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-    "rating": 8,
-    "votes": 5874,
+    "backdrop": "https://image.tmdb.org/t/p/w780/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+    "rating": 8.042,
+    "votes": 5900,
     "release": "2026-07-15",
     "genres": [
       12,
       28,
       14
     ],
-    "popularity": 170.2543
-  },
-  {
-    "id": 1153576,
-    "tmdb_id": 1153576,
-    "type": "movie",
-    "title": "Street Fighter",
-    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-    "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-    "rating": 6.47,
-    "votes": 582,
-    "release": "2026-10-13",
-    "genres": [
-      28,
-      14
-    ],
-    "popularity": 157.3736
+    "popularity": 419.9387
   },
   {
     "id": 1255833,
@@ -168,32 +170,30 @@
     "overview": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
     "poster": "https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-    "rating": 7.181,
-    "votes": 404,
+    "rating": 7.185,
+    "votes": 414,
     "release": "2026-10-14",
     "genres": [
       53
     ],
-    "popularity": 163.7405
+    "popularity": 137.7754
   },
   {
-    "id": 1481600,
-    "tmdb_id": 1481600,
+    "id": 1153576,
+    "tmdb_id": 1153576,
     "type": "movie",
-    "title": "Operation Kabul",
-    "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
-    "poster": "https://image.tmdb.org/t/p/w342/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/os4TX2ue0YpIcPFmA7z0gsQI7Mq.jpg",
-    "rating": 6.071,
-    "votes": 7,
-    "release": "2025-11-20",
+    "title": "Street Fighter",
+    "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+    "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+    "rating": 6.5,
+    "votes": 602,
+    "release": "2026-10-13",
     "genres": [
       28,
-      36,
-      18,
-      10752
+      14
     ],
-    "popularity": 200.7478
+    "popularity": 131.0365
   },
   {
     "id": 1741617,
@@ -210,7 +210,7 @@
       27,
       14
     ],
-    "popularity": 117.2765
+    "popularity": 105.2004
   },
   {
     "id": 1170608,
@@ -227,23 +227,7 @@
       878,
       12
     ],
-    "popularity": 106.4951
-  },
-  {
-    "id": 1765072,
-    "tmdb_id": 1765072,
-    "type": "movie",
-    "title": "You Can See Everything",
-    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-    "rating": 8.315,
-    "votes": 434,
-    "release": "2026-10-16",
-    "genres": [
-      99
-    ],
-    "popularity": 101.9801
+    "popularity": 110.9755
   },
   {
     "id": 771,
@@ -253,14 +237,30 @@
     "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
     "poster": "https://image.tmdb.org/t/p/w342/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "rating": 7.478,
-    "votes": 13227,
+    "rating": 7.477,
+    "votes": 13240,
     "release": "1990-11-16",
     "genres": [
       35,
       10751
     ],
-    "popularity": 106.8719
+    "popularity": 102.2365
+  },
+  {
+    "id": 1765072,
+    "tmdb_id": 1765072,
+    "type": "movie",
+    "title": "You Can See Everything",
+    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+    "poster": "https://image.tmdb.org/t/p/w342/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+    "rating": 8.299,
+    "votes": 450,
+    "release": "2026-10-16",
+    "genres": [
+      99
+    ],
+    "popularity": 96.8556
   },
   {
     "id": 1379537,
@@ -269,32 +269,15 @@
     "title": "The Gallerist",
     "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
     "poster": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
-    "rating": 6.4,
-    "votes": 59,
+    "backdrop": "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+    "rating": 6.144,
+    "votes": 73,
     "release": "2026-12-04",
     "genres": [
       35,
       18
     ],
-    "popularity": 91.8681
-  },
-  {
-    "id": 1263337,
-    "tmdb_id": 1263337,
-    "type": "movie",
-    "title": "Heart of the Beast",
-    "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
-    "poster": "https://image.tmdb.org/t/p/w342/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-    "rating": 7.925,
-    "votes": 1439,
-    "release": "2026-09-23",
-    "genres": [
-      12,
-      53
-    ],
-    "popularity": 81.9002
+    "popularity": 92.3377
   },
   {
     "id": 755898,
@@ -304,14 +287,49 @@
     "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
     "poster": "https://image.tmdb.org/t/p/w342/yvirUYrva23IudARHn3mMGVxWqM.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
-    "rating": 4,
-    "votes": 1237,
+    "rating": 4.042,
+    "votes": 1238,
     "release": "2025-07-29",
     "genres": [
       878,
       53
     ],
-    "popularity": 84.7036
+    "popularity": 80.3517
+  },
+  {
+    "id": 1263337,
+    "tmdb_id": 1263337,
+    "type": "movie",
+    "title": "Heart of the Beast",
+    "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+    "poster": "https://image.tmdb.org/t/p/w342/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+    "rating": 7.919,
+    "votes": 1457,
+    "release": "2026-09-23",
+    "genres": [
+      12,
+      53
+    ],
+    "popularity": 75.206
+  },
+  {
+    "id": 1058424,
+    "tmdb_id": 1058424,
+    "type": "movie",
+    "title": "Hope",
+    "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+    "poster": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+    "rating": 7,
+    "votes": 938,
+    "release": "2026-07-15",
+    "genres": [
+      878,
+      9648,
+      28
+    ],
+    "popularity": 75.068
   },
   {
     "id": 1423191,
@@ -320,35 +338,15 @@
     "title": "Resident Evil",
     "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
     "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-    "rating": 7.523,
-    "votes": 2816,
+    "backdrop": "https://image.tmdb.org/t/p/w780/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+    "rating": 7.5,
+    "votes": 2830,
     "release": "2026-09-16",
     "genres": [
       27,
       878,
       12
     ],
-    "popularity": 76.7491
-  },
-  {
-    "id": 1538497,
-    "tmdb_id": 1538497,
-    "type": "movie",
-    "title": "Hexed",
-    "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-    "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-    "rating": 6.5,
-    "votes": 96,
-    "release": "2026-11-25",
-    "genres": [
-      16,
-      12,
-      14,
-      10751,
-      35
-    ],
-    "popularity": 75.3239
+    "popularity": 72.8781
   }
 ]
