@@ -28,7 +28,7 @@
   ],
   "count": 5,
   "from_ts": 1793491200,
-  "last_updated": 1796728635,
+  "last_updated": 1796819368,
   "offset": 0,
   "range": "month",
   "source": "spark",
