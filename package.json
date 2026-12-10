@@ -3,13 +3,12 @@
   "version": "2.0.0",
   "description": "me.oriz.in — Chirag Singhal · engineer's instrument bench",
   "type": "module",
-  "packageManager": "pnpm@10.34.3",
+  "packageManager": "npm@11.20.0",
   "engines": {
     "node": ">=22.12.0"
   },
   "scripts": {
     "dev": "astro dev",
-    "prebuild": "node --import=tsx/esm scripts/fetch-data.ts && node scripts/prepare-networth.mjs",
     "build": "node scripts/build-ai-context.mjs && astro build",
     "preview": "astro preview",
     "fetch-data": "node --import=tsx/esm scripts/fetch-data.ts",

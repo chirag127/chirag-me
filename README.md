@@ -130,9 +130,7 @@ _Placeholder — add a capture of the Work / Library / Me instrument bench._
 
 ## Part of the oriz family
 
-One of ~80 sites in the **oriz** family. See how the fleet is built at [blog.oriz.in](https://blog.oriz.in).
-
-- **Cost:** $0 on the Cloudflare free tier.
+Part of the [oriz.in](https://oriz.in) family. Cost: $0 on the Cloudflare free tier.
 
 ## Security
 

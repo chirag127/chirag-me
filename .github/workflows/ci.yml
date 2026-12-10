@@ -27,8 +27,14 @@ jobs:
 
       - run: npm ci
 
-      - name: Build without refreshing data
-        run: npm exec astro build
+      - name: Build from committed snapshots
+        run: npm run build
+
+      - name: Install browser
+        run: npx playwright install --with-deps chromium
+
+      - name: Browser smoke tests
+        run: npm run test:e2e
 
       - name: Validate build artifact
         shell: bash

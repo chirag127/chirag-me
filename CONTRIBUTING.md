@@ -3,26 +3,26 @@
 ## Setup
 
 ```bash
-pnpm install
+npm ci
 ```
 
 ## Develop
 
 ```bash
-pnpm dev          # Astro dev server (hot-reload)
-pnpm exec astro build   # build without refreshing data (safe, no API keys needed)
+npm run dev        # Astro dev server (hot-reload)
+npm run build      # build from snapshots; no feed credentials needed
 ```
 
-`pnpm build` also runs the data-fetch prebuild — skip it during local dev
-unless you have all API keys from `.env.example`.
+Data refresh is explicit: run `npm run fetch-data` only with the required API
+credentials. Ordinary builds preserve `public/data/` snapshots.
 
 ## Tests
 
 ```bash
-pnpm run test:e2e   # Playwright end-to-end suite
+npm run test:e2e   # Playwright end-to-end suite (build first)
 ```
 
-Run `pnpm exec playwright install --with-deps` once before the first test run.
+Run `npx playwright install chromium` once before the first test run.
 
 ## Branch / PR conventions
 

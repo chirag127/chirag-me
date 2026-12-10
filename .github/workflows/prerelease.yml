@@ -27,8 +27,7 @@ jobs:
 
       - run: npm ci
 
-      # astro build ONLY — never `npm run build` (prebuild wipes committed data).
-      - run: npm exec astro build
+      - run: npm run build
 
       - name: Compute deterministic tag
         id: tag

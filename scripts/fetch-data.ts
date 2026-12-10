@@ -485,7 +485,8 @@ async function fetchHabitica() {
     safeFetch(`${base}/tasks/user?type=todos`, h),
   ])
 
-  save('habitica-user.json',    (user as any)?.data ?? {})
+  const hu = (user as any)?.data ?? {}
+  save('habitica-user.json', { stats: hu.stats, profile: { name: hu.profile?.name }, achievements: hu.achievements, auth: { local: { username: hu.auth?.local?.username } } })
   save('habitica-habits.json',  (habits as any)?.data ?? [])
   save('habitica-dailies.json', (dailies as any)?.data ?? [])
   save('habitica-todos.json',   (todos as any)?.data ?? [])

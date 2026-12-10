@@ -24,9 +24,7 @@ jobs:
 
       - run: npm ci
 
-      # astro build ONLY — never `npm run build` (its prebuild hook overwrites the
-      # committed public/data/*.json with empty files when API keys are absent).
-      - run: npm exec astro build
+      - run: npm run build
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v4
