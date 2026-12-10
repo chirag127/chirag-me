@@ -1,5 +1,22 @@
 [
   {
+    "id": 270596,
+    "tmdb_id": 270596,
+    "type": "tv",
+    "title": "The Murder of JonBenét Ramsey",
+    "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+    "poster": "https://image.tmdb.org/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+    "rating": 10,
+    "votes": 1,
+    "release": "2026-12-10",
+    "genres": [
+      18,
+      80
+    ],
+    "popularity": 9.6862
+  },
+  {
     "id": 64840,
     "tmdb_id": 64840,
     "type": "tv",
@@ -7,8 +24,8 @@
     "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
     "poster": "https://image.tmdb.org/t/p/w342/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-    "rating": 8.1,
-    "votes": 214,
+    "rating": 8.148,
+    "votes": 216,
     "release": "2016-01-22",
     "genres": [
       80,
@@ -16,145 +33,7 @@
       10765,
       18
     ],
-    "popularity": 59.0346
-  },
-  {
-    "id": 294607,
-    "tmdb_id": 294607,
-    "type": "tv",
-    "title": "Trinity",
-    "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-    "poster": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/abMj0IapWQkwcmIEN8EVAZkqNYJ.jpg",
-    "rating": 6.1,
-    "votes": 62,
-    "release": "2026-12-01",
-    "genres": [
-      10768,
-      18,
-      80
-    ],
-    "popularity": 78.1299
-  },
-  {
-    "id": 258862,
-    "tmdb_id": 258862,
-    "type": "tv",
-    "title": "Sacred Jewel",
-    "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
-    "poster": "https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-    "rating": 5.7,
-    "votes": 6,
-    "release": "2026-12-05",
-    "genres": [
-      18,
-      10759
-    ],
-    "popularity": 51.2679
-  },
-  {
-    "id": 130853,
-    "tmdb_id": 130853,
-    "type": "tv",
-    "title": "Bad Monkey",
-    "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-    "poster": "https://image.tmdb.org/t/p/w342/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
-    "rating": 7.2,
-    "votes": 252,
-    "release": "2024-08-13",
-    "genres": [
-      35,
-      80
-    ],
-    "popularity": 87.1409
-  },
-  {
-    "id": 171802,
-    "tmdb_id": 171802,
-    "type": "tv",
-    "title": "Blade Runner 2099",
-    "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-    "poster": "https://image.tmdb.org/t/p/w342/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-    "rating": 6.277,
-    "votes": 166,
-    "release": "2026-11-24",
-    "genres": [
-      10765,
-      18
-    ],
-    "popularity": 81.3317
-  },
-  {
-    "id": 288672,
-    "tmdb_id": 288672,
-    "type": "tv",
-    "title": "Pride and Prejudice",
-    "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-    "poster": "https://image.tmdb.org/t/p/w342/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-    "rating": 5.53,
-    "votes": 33,
-    "release": "2026-12-03",
-    "genres": [
-      18
-    ],
-    "popularity": 53.9428
-  },
-  {
-    "id": 107113,
-    "tmdb_id": 107113,
-    "type": "tv",
-    "title": "Only Murders in the Building",
-    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-    "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-    "rating": 8.4,
-    "votes": 2369,
-    "release": "2021-08-31",
-    "genres": [
-      35,
-      9648,
-      80
-    ],
-    "popularity": 129.7681
-  },
-  {
-    "id": 259909,
-    "tmdb_id": 259909,
-    "type": "tv",
-    "title": "Dexter: Resurrection",
-    "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-    "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-    "rating": 8.5,
-    "votes": 811,
-    "release": "2025-07-13",
-    "genres": [
-      80,
-      18,
-      9648
-    ],
-    "popularity": 91.8891
-  },
-  {
-    "id": 291507,
-    "tmdb_id": 291507,
-    "type": "tv",
-    "title": "The Body",
-    "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-    "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-    "rating": 8,
-    "votes": 214,
-    "release": "2026-11-11",
-    "genres": [
-      9648,
-      18
-    ],
-    "popularity": 70.2886
+    "popularity": 52.9604
   },
   {
     "id": 250670,
@@ -165,65 +44,82 @@
     "poster": "https://image.tmdb.org/t/p/w342/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
     "rating": 8.3,
-    "votes": 693,
+    "votes": 695,
     "release": "2024-05-09",
     "genres": [
       18
     ],
-    "popularity": 20.7567
+    "popularity": 53.5616
   },
   {
-    "id": 157061,
-    "tmdb_id": 157061,
+    "id": 259909,
+    "tmdb_id": 259909,
     "type": "tv",
-    "title": "The Devil's Hour",
-    "overview": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
-    "poster": "https://image.tmdb.org/t/p/w342/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
-    "rating": 7.2,
-    "votes": 357,
-    "release": "2022-10-28",
+    "title": "Dexter: Resurrection",
+    "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+    "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+    "rating": 8.544,
+    "votes": 812,
+    "release": "2025-07-13",
     "genres": [
-      9648,
       80,
-      18
+      18,
+      9648
     ],
-    "popularity": 41.7452
+    "popularity": 85.2609
   },
   {
-    "id": 37854,
-    "tmdb_id": 37854,
+    "id": 107113,
+    "tmdb_id": 107113,
     "type": "tv",
-    "title": "One Piece",
-    "overview": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
-    "poster": "https://image.tmdb.org/t/p/w342/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
-    "rating": 8.8,
-    "votes": 5685,
-    "release": "1999-10-20",
+    "title": "Only Murders in the Building",
+    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+    "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+    "rating": 8.4,
+    "votes": 2370,
+    "release": "2021-08-31",
     "genres": [
-      10759,
       35,
-      16
+      9648,
+      80
     ],
-    "popularity": 163.1805
+    "popularity": 132.0627
   },
   {
-    "id": 84773,
-    "tmdb_id": 84773,
+    "id": 258862,
+    "tmdb_id": 258862,
     "type": "tv",
-    "title": "The Lord of the Rings: The Rings of Power",
-    "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-    "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-    "rating": 7.223,
-    "votes": 4214,
-    "release": "2022-09-01",
+    "title": "Sacred Jewel",
+    "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+    "poster": "https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+    "rating": 6.3,
+    "votes": 7,
+    "release": "2026-12-05",
     "genres": [
-      10759,
-      10765
+      18,
+      10759
     ],
-    "popularity": 754.0394
+    "popularity": 48.6381
+  },
+  {
+    "id": 336108,
+    "tmdb_id": 336108,
+    "type": "tv",
+    "title": "Grifters",
+    "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+    "poster": "https://image.tmdb.org/t/p/w342/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+    "rating": 2,
+    "votes": 3,
+    "release": "2026-12-09",
+    "genres": [
+      18,
+      80
+    ],
+    "popularity": 22.5924
   },
   {
     "id": 224377,
@@ -240,91 +136,59 @@
       10765,
       10759
     ],
-    "popularity": 27.4918
+    "popularity": 33.7167
   },
   {
-    "id": 302987,
-    "tmdb_id": 302987,
+    "id": 171802,
+    "tmdb_id": 171802,
     "type": "tv",
-    "title": "Gift",
-    "overview": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
-    "poster": "https://image.tmdb.org/t/p/w342/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
-    "rating": 2,
-    "votes": 1,
-    "release": "2026-12-05",
+    "title": "Blade Runner 2099",
+    "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+    "poster": "https://image.tmdb.org/t/p/w342/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+    "rating": 6.327,
+    "votes": 171,
+    "release": "2026-11-24",
     "genres": [
+      10765,
       18
     ],
-    "popularity": 19.7547
+    "popularity": 74.6854
   },
   {
-    "id": 310818,
-    "tmdb_id": 310818,
+    "id": 294607,
+    "tmdb_id": 294607,
     "type": "tv",
-    "title": "Yunchu's Vengeance",
-    "overview": "After being betrayed and killed in her first life, noblewoman Yun Chu is given a second chance and returns with a cold, calculated resolve. Using wit and subtle manipulation, she moves through the treacherous royal court to exact revenge on those who ruined her, while fighting to seize control of her own destiny in a world ruled by power and betrayal.",
-    "poster": "https://image.tmdb.org/t/p/w342/w7ESXIZRr53e09X9uJ6QugUk6it.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/mNff4Cv49lmJRBqZNAOpWbPUjCw.jpg",
-    "rating": 7,
-    "votes": 3,
-    "release": "2026-12-09",
+    "title": "Trinity",
+    "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+    "poster": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+    "rating": 6.092,
+    "votes": 65,
+    "release": "2026-12-01",
     "genres": [
-      18
+      10768,
+      18,
+      80
     ],
-    "popularity": 5.3597
+    "popularity": 64.0751
   },
   {
-    "id": 30984,
-    "tmdb_id": 30984,
+    "id": 291507,
+    "tmdb_id": 291507,
     "type": "tv",
-    "title": "Bleach",
-    "overview": "For as long as he can remember, Ichigo Kurosaki has been able to see ghosts. But when he meets Rukia, a Soul Reaper who battles evil spirits known as Hollows, he finds his life is changed forever. Now, with a newfound wealth of spiritual energy, Ichigo discovers his true calling: to protect the living and the dead from evil.",
-    "poster": "https://image.tmdb.org/t/p/w342/2EewmxXe72ogD0EaWM8gqa0ccIw.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
-    "rating": 8.3,
-    "votes": 2357,
-    "release": "2004-10-05",
-    "genres": [
-      10759,
-      16,
-      10765
-    ],
-    "popularity": 215.8943
-  },
-  {
-    "id": 247718,
-    "tmdb_id": 247718,
-    "type": "tv",
-    "title": "MobLand",
-    "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
-    "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-    "rating": 8.7,
-    "votes": 1370,
-    "release": "2025-03-30",
-    "genres": [
-      80,
-      18
-    ],
-    "popularity": 199.9744
-  },
-  {
-    "id": 300451,
-    "tmdb_id": 300451,
-    "type": "tv",
-    "title": "Clandestine Mission",
-    "overview": "After faking his death to escape an overseas security organization, a telecommunications sales representative is recruited to help national security authorities investigate the \"Qingwu Plan.\"",
-    "poster": "https://image.tmdb.org/t/p/w342/a0ABnUtcrpT0KGFQWCj3lFotNvl.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
-    "rating": 6.3,
-    "votes": 3,
-    "release": "2026-12-04",
+    "title": "The Body",
+    "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+    "poster": "https://image.tmdb.org/t/p/w342/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+    "rating": 8,
+    "votes": 216,
+    "release": "2026-11-11",
     "genres": [
       9648,
       18
     ],
-    "popularity": 17.595
+    "popularity": 67.6336
   },
   {
     "id": 72748,
@@ -335,13 +199,148 @@
     "poster": "https://image.tmdb.org/t/p/w342/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
     "rating": 7.2,
-    "votes": 295,
+    "votes": 296,
     "release": "2017-08-27",
     "genres": [
       80,
       18,
       9648
     ],
-    "popularity": 52.8098
+    "popularity": 50.4418
+  },
+  {
+    "id": 295778,
+    "tmdb_id": 295778,
+    "type": "tv",
+    "title": "Scrubs",
+    "overview": "J.D. & Turk scrub in together for the first time in a long time–medicine has changed, interns have changed, but their bromance has stood the test of time. Characters new and old navigate the waters of Sacred Heart with laughter, heart and some surprises along the way.",
+    "poster": "https://image.tmdb.org/t/p/w342/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
+    "rating": 7.682,
+    "votes": 143,
+    "release": "2026-02-25",
+    "genres": [
+      35
+    ],
+    "popularity": 36.2033
+  },
+  {
+    "id": 84773,
+    "tmdb_id": 84773,
+    "type": "tv",
+    "title": "The Lord of the Rings: The Rings of Power",
+    "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+    "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+    "rating": 7.225,
+    "votes": 4218,
+    "release": "2022-09-01",
+    "genres": [
+      10759,
+      10765
+    ],
+    "popularity": 461.9365
+  },
+  {
+    "id": 338215,
+    "tmdb_id": 338215,
+    "type": "tv",
+    "title": "The Riot",
+    "overview": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+    "poster": "https://image.tmdb.org/t/p/w342/iVDjQgaZIvwUAHcUUoEvn5OUloU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+    "rating": 6.3,
+    "votes": 7,
+    "release": "2026-12-09",
+    "genres": [
+      18
+    ],
+    "popularity": 20.2779
+  },
+  {
+    "id": 130853,
+    "tmdb_id": 130853,
+    "type": "tv",
+    "title": "Bad Monkey",
+    "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+    "poster": "https://image.tmdb.org/t/p/w342/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+    "rating": 7.2,
+    "votes": 253,
+    "release": "2024-08-13",
+    "genres": [
+      35,
+      80
+    ],
+    "popularity": 91.3313
+  },
+  {
+    "id": 157061,
+    "tmdb_id": 157061,
+    "type": "tv",
+    "title": "The Devil's Hour",
+    "overview": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+    "poster": "https://image.tmdb.org/t/p/w342/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+    "rating": 7.232,
+    "votes": 358,
+    "release": "2022-10-28",
+    "genres": [
+      9648,
+      80,
+      18
+    ],
+    "popularity": 38.5193
+  },
+  {
+    "id": 73223,
+    "tmdb_id": 73223,
+    "type": "tv",
+    "title": "Black Clover",
+    "overview": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their goal, they’ll each find their own path to greatness—with or without magic.",
+    "poster": "https://image.tmdb.org/t/p/w342/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+    "rating": 8.5,
+    "votes": 2349,
+    "release": "2017-10-03",
+    "genres": [
+      16,
+      10759,
+      10765
+    ],
+    "popularity": 46.715
+  },
+  {
+    "id": 288672,
+    "tmdb_id": 288672,
+    "type": "tv",
+    "title": "Pride and Prejudice",
+    "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+    "poster": "https://image.tmdb.org/t/p/w342/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+    "rating": 5.6,
+    "votes": 38,
+    "release": "2026-12-03",
+    "genres": [
+      18
+    ],
+    "popularity": 51.811
+  },
+  {
+    "id": 331480,
+    "tmdb_id": 331480,
+    "type": "tv",
+    "title": "Who the Hell Is Hamish?",
+    "overview": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+    "poster": "https://image.tmdb.org/t/p/w342/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+    "rating": 0,
+    "votes": 0,
+    "release": "2026-12-10",
+    "genres": [
+      18,
+      80
+    ],
+    "popularity": 2.4713
   }
 ]

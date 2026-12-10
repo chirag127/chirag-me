@@ -1,5 +1,2980 @@
 [
   {
+    "inserted_at": 1796891157,
+    "listened_at": 1796888924,
+    "recording_msid": "004e829c-94d9-4d1e-bcd8-34a25fd79386",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lana Del Rey",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "b7539c32-53e7-4908-bda3-81449c367da6"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lana Del Rey",
+            "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 11547633135,
+        "caa_release_mbid": "3c506edb-a0fd-4a6e-9111-743dce63e4d0",
+        "recording_mbid": "8c712e50-1822-4caf-9eb1-6d9cf6f8556f",
+        "recording_name": "Summertime Sadness",
+        "release_group_mbid": "4b16a1bc-8644-48ae-9b3e-8ae36aa30cfc",
+        "release_mbid": "b8861fc7-75ed-415a-bd52-c6d8e10662ae",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/64v8oO6RE2MQ3i83lAhudS"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.youtube.com/watch?v=fRQg_9ulGuI"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/2135230267"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=fRQg_9ulGuI"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/274871679"
+          }
+        ]
+      },
+      "track_name": "Summertime Sadness"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796891157,
+    "listened_at": 1796888685,
+    "recording_msid": "64882cdc-03db-4d98-bdde-12070b0f426d",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lana Del Rey",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "b7539c32-53e7-4908-bda3-81449c367da6"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lana Del Rey",
+            "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 28044870740,
+        "caa_release_mbid": "1207a042-69d8-4d9a-b246-59a7f616b648",
+        "recording_mbid": "aa9cdaf8-b8f4-42ad-92a3-d0c3d66bfcb1",
+        "recording_name": "Young and Beautiful",
+        "release_group_mbid": "f88a8087-1c93-42a5-8dd7-c1734a286948",
+        "release_mbid": "ee9aef91-ab9c-45db-b198-6e651b3fef26",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471172"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4rIYRGNGgcIzKlKECOKvn5"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4GZiCx1acAHMflQ2f8WZKH"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270470822"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/3UkI6o173vJkFbFeKirD3t"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471752"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=mjcX-5lKdeg"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242052"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91364749"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242067"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91076843"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91364749"
+          }
+        ]
+      },
+      "track_name": "Young and Beautiful"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796880862,
+    "recording_msid": "64882cdc-03db-4d98-bdde-12070b0f426d",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lana Del Rey",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "b7539c32-53e7-4908-bda3-81449c367da6"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lana Del Rey",
+            "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 28044870740,
+        "caa_release_mbid": "1207a042-69d8-4d9a-b246-59a7f616b648",
+        "recording_mbid": "aa9cdaf8-b8f4-42ad-92a3-d0c3d66bfcb1",
+        "recording_name": "Young and Beautiful",
+        "release_group_mbid": "f88a8087-1c93-42a5-8dd7-c1734a286948",
+        "release_mbid": "ee9aef91-ab9c-45db-b198-6e651b3fef26",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471172"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4rIYRGNGgcIzKlKECOKvn5"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4GZiCx1acAHMflQ2f8WZKH"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270470822"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/3UkI6o173vJkFbFeKirD3t"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471752"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=mjcX-5lKdeg"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242052"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91364749"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242067"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91076843"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91364749"
+          }
+        ]
+      },
+      "track_name": "Young and Beautiful"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796880679,
+    "recording_msid": "004e829c-94d9-4d1e-bcd8-34a25fd79386",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lana Del Rey",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "b7539c32-53e7-4908-bda3-81449c367da6"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lana Del Rey",
+            "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 11547633135,
+        "caa_release_mbid": "3c506edb-a0fd-4a6e-9111-743dce63e4d0",
+        "recording_mbid": "8c712e50-1822-4caf-9eb1-6d9cf6f8556f",
+        "recording_name": "Summertime Sadness",
+        "release_group_mbid": "4b16a1bc-8644-48ae-9b3e-8ae36aa30cfc",
+        "release_mbid": "b8861fc7-75ed-415a-bd52-c6d8e10662ae",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/64v8oO6RE2MQ3i83lAhudS"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.youtube.com/watch?v=fRQg_9ulGuI"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/2135230267"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=fRQg_9ulGuI"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/274871679"
+          }
+        ]
+      },
+      "track_name": "Summertime Sadness"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796880439,
+    "recording_msid": "64882cdc-03db-4d98-bdde-12070b0f426d",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lana Del Rey",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "b7539c32-53e7-4908-bda3-81449c367da6"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lana Del Rey",
+            "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 28044870740,
+        "caa_release_mbid": "1207a042-69d8-4d9a-b246-59a7f616b648",
+        "recording_mbid": "aa9cdaf8-b8f4-42ad-92a3-d0c3d66bfcb1",
+        "recording_name": "Young and Beautiful",
+        "release_group_mbid": "f88a8087-1c93-42a5-8dd7-c1734a286948",
+        "release_mbid": "ee9aef91-ab9c-45db-b198-6e651b3fef26",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471172"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4rIYRGNGgcIzKlKECOKvn5"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4GZiCx1acAHMflQ2f8WZKH"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270470822"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/3UkI6o173vJkFbFeKirD3t"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471752"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=mjcX-5lKdeg"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242052"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91364749"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242067"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91076843"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91364749"
+          }
+        ]
+      },
+      "track_name": "Young and Beautiful"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796879153,
+    "recording_msid": "1863d56c-0803-41b7-8e57-ab884f6224dd",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "P!nk",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "f4d5cc07-3bc9-4836-9b15-88a08359bc63",
+          "a049a513-f794-4b8d-8c3a-f106cfd22841"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "P!nk",
+            "artist_mbid": "f4d5cc07-3bc9-4836-9b15-88a08359bc63",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Nate Ruess",
+            "artist_mbid": "a049a513-f794-4b8d-8c3a-f106cfd22841",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 34176982517,
+        "caa_release_mbid": "be85344d-785a-49ed-b91e-e9cccc269673",
+        "recording_mbid": "f15b87b4-3735-403d-b146-5f761e3be69b",
+        "recording_name": "Just Give Me a Reason",
+        "release_group_mbid": "74a65aea-6e59-477a-b48c-5e4d9c53dfb2",
+        "release_mbid": "743972ad-fd14-4588-9acc-d4660410c9b9",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/us/song/633431899"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/17061802"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/60200391"
+          }
+        ]
+      },
+      "track_name": "Just Give Me A Reason  ft. Nate Ruess"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796877916,
+    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "JP Saxe",
+            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 29782540506,
+        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
+        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
+        "recording_name": "If the World Was Ending",
+        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
+        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
+      },
+      "track_name": "If The World Was Ending  ft. Julia Michaels"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796877681,
+    "recording_msid": "3378bb8e-d44c-45fd-9fd3-b02b294809f9",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Justin Bieber",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "e0140a67-e4d1-4f13-8a01-364355bee46e"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Justin Bieber",
+            "artist_mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 45547696701,
+        "caa_release_mbid": "006391a6-3f99-4d38-9185-50633c43fe38",
+        "recording_mbid": "cc3f3c3d-aa63-4bad-9f4e-adfc1127d7fd",
+        "recording_name": "Love Yourself",
+        "release_group_mbid": "2660de3c-56db-4bd1-bf99-e162c68e5712",
+        "release_mbid": "006391a6-3f99-4d38-9185-50633c43fe38",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/182111359"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=p-IXgwqhfmg"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1JmCURvhcWKdYF01zG6Ec0"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/1229101252"
+          }
+        ]
+      },
+      "track_name": "Love Yourself"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796877397,
+    "recording_msid": "ef1c3b24-01f3-463d-a723-5ebd80bcae0d",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Harry Styles",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "7eb1ce54-a355-41f9-8d68-e018b096d427"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Harry Styles",
+            "artist_mbid": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 17978285230,
+        "caa_release_mbid": "e2563efe-1122-4f16-8d7b-ecd6911df09d",
+        "recording_mbid": "cc33dcc9-427a-42fd-abf3-15a1b4714151",
+        "recording_name": "Girl Crush",
+        "release_group_mbid": "26f37bbf-7e2c-4124-bf84-3131f4314981",
+        "release_mbid": "e2563efe-1122-4f16-8d7b-ecd6911df09d"
+      },
+      "track_name": "Girl Crush (At The BBC)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796877221,
+    "recording_msid": "4250c5e4-6298-4970-83d0-0885e996423e",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Alessia vs. Tobe",
+      "track_name": "Dancing With A Stranger"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796876779,
+    "recording_msid": "df48ce20-7668-42a8-983b-216a99cd76df",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_track_mbid": "af67c81b-23ad-435b-9821-e8abd3eec514",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Ruth B.",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "fa44d136-fa40-4187-b522-8e262b41ac7a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Ruth B.",
+            "artist_mbid": "fa44d136-fa40-4187-b522-8e262b41ac7a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 23743264497,
+        "caa_release_mbid": "59cb2c9a-7817-489d-a6a2-d2d63332c538",
+        "recording_mbid": "00698595-281c-4bec-a1e2-cf6d3c9fc780",
+        "recording_name": "Dandelions",
+        "release_group_mbid": "f3df0985-42c6-4144-bada-edaad2c5ce09",
+        "release_mbid": "59cb2c9a-7817-489d-a6a2-d2d63332c538",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/353004634"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/7jceoahNKxJTJsoLPC27UZ"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/2717936512"
+          }
+        ]
+      },
+      "track_name": "Dandelions"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796876563,
+    "recording_msid": "abe5fa6b-42b7-4d06-a7e5-a5ce92b7590c",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lady Gaga, Bradley Cooper",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "650e7db6-b795-4eb5-a702-5ea2fc46c848"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lady Gaga",
+            "artist_mbid": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 41903733425,
+        "caa_release_mbid": "d8636242-3427-420d-9b0d-a4133003fcbd",
+        "recording_mbid": "d927187d-4566-49c5-a01f-a18e5f997669",
+        "recording_name": "Shallow",
+        "release_group_mbid": "13de6a0b-43c9-4fe8-9bd4-a668601d205a",
+        "release_mbid": "d8636242-3427-420d-9b0d-a4133003fcbd"
+      },
+      "track_name": "Shallow (From A Star Is Born)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796876313,
+    "recording_msid": "3068e933-29df-4f9f-9e12-f95eb55e9979",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Sam Smith - Fire On Fire (From",
+      "track_name": "Watership Down"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796876104,
+    "recording_msid": "196c426e-8d6a-46b0-b481-e23fe7bd6e35",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Selena Gomez",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Selena Gomez",
+            "artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 25892630194,
+        "caa_release_mbid": "10750aef-88e3-47fd-a2e3-468ae1fbfca9",
+        "recording_mbid": "87370e5e-be85-4708-94dd-389a2b471ada",
+        "recording_name": "Lose You to Love Me",
+        "release_group_mbid": "c4bb9940-e53e-4d5c-a19c-dab81e0f9687",
+        "release_mbid": "fc76e070-a438-454b-9f16-6d8bc21af03b",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4PjJG9YVs3aqHHS7hzkBJp"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/182111343"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/121151329"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/us/song/1566452392"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/2IHWcqr3ew9J8erWpoVhod"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://deezer.com/track/1365974852"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/1229101122"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/121151329"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/183287817"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WlA99PPNTik"
+          }
+        ]
+      },
+      "track_name": "Lose You to Love Me"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796875868,
+    "recording_msid": "18fb55de-fd15-4f42-b20d-b0c4d03503b6",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "c7020c6d-cae9-4db3-92a7-e5c561cbad50",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Keane",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "c7020c6d-cae9-4db3-92a7-e5c561cbad50"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Keane",
+            "artist_mbid": "c7020c6d-cae9-4db3-92a7-e5c561cbad50",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 24986662142,
+        "caa_release_mbid": "33f7f220-0397-4e19-aac6-dc75399b82b0",
+        "recording_mbid": "0868857f-740f-47c1-a2c7-b6323c185c63",
+        "recording_name": "Somewhere Only We Know",
+        "release_group_mbid": "b74d25cf-dcb5-3d19-992c-964fc0c72ba7",
+        "release_mbid": "33f7f220-0397-4e19-aac6-dc75399b82b0",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=q5sVys7jk2I"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.youtube.com/watch?v=xFGE8BuOn0g"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/2780955791"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1mZim3jV9mFvTlf52pnM5H"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1SKPmfSYaPsETbRHaiA18G"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/361036774"
+          }
+        ]
+      },
+      "track_name": "Somewhere Only We Know"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796875581,
+    "recording_msid": "1b8aa871-1cff-45cf-9497-e8bd626f92c9",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+        "lastfm_track_mbid": "06a31853-6f05-4c90-93de-7d6e8d996080",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Astrid S",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "be389638-e74f-46a9-83d2-91ee3ce1fb0c"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Astrid S",
+            "artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 27527467684,
+        "caa_release_mbid": "c9a9e508-2977-4d9d-aa15-f421d26e63fd",
+        "recording_mbid": "43a21737-0462-423d-9105-c5f63d67b5b0",
+        "recording_name": "Hurts So Good",
+        "release_group_mbid": "da437794-9776-4b5e-9acf-cf7fe71110f4",
+        "release_mbid": "7623dfbb-24d0-4886-ad70-25b7dec2090d",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WidBsj7ztc4"
+          }
+        ]
+      },
+      "track_name": "Hurts So Good"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796875369,
+    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "JP Saxe",
+            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 29782540506,
+        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
+        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
+        "recording_name": "If the World Was Ending",
+        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
+        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
+      },
+      "track_name": "If The World Was Ending  ft. Julia Michaels"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796875130,
+    "recording_msid": "64882cdc-03db-4d98-bdde-12070b0f426d",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lana Del Rey",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "b7539c32-53e7-4908-bda3-81449c367da6"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lana Del Rey",
+            "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 28044870740,
+        "caa_release_mbid": "1207a042-69d8-4d9a-b246-59a7f616b648",
+        "recording_mbid": "aa9cdaf8-b8f4-42ad-92a3-d0c3d66bfcb1",
+        "recording_name": "Young and Beautiful",
+        "release_group_mbid": "f88a8087-1c93-42a5-8dd7-c1734a286948",
+        "release_mbid": "ee9aef91-ab9c-45db-b198-6e651b3fef26",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471172"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4rIYRGNGgcIzKlKECOKvn5"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4GZiCx1acAHMflQ2f8WZKH"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270470822"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/3UkI6o173vJkFbFeKirD3t"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471752"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=mjcX-5lKdeg"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242052"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91364749"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242067"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91076843"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91364749"
+          }
+        ]
+      },
+      "track_name": "Young and Beautiful"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796874810,
+    "recording_msid": "82267827-f611-4c52-9b5f-14ea27357705",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "6aed0a74-92a7-47e6-97d1-7b6a72afec4b",
+        "lastfm_track_mbid": "df1a1712-b597-4af1-86cb-ce2938737f94",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Faouzia",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "6aed0a74-92a7-47e6-97d1-7b6a72afec4b"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Faouzia",
+            "artist_mbid": "6aed0a74-92a7-47e6-97d1-7b6a72afec4b",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 26926435313,
+        "caa_release_mbid": "e274440c-5df4-4c11-92b5-30f0e7047ecd",
+        "recording_mbid": "df1a1712-b597-4af1-86cb-ce2938737f94",
+        "recording_name": "Tears of Gold",
+        "release_group_mbid": "061927de-9a4d-44b7-9ea7-52fbbd133e10",
+        "release_mbid": "e274440c-5df4-4c11-92b5-30f0e7047ecd",
+        "url_rels": [
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/81007735"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/us/song/1486169235"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/121580797"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/81007735"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/2YyLNljkMy2viVcXoFGTDY"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/810726922"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://music.apple.com/us/song/1486169235"
+          }
+        ]
+      },
+      "track_name": "Tears of Gold"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796874564,
+    "recording_msid": "0194979e-b261-4d34-9f4f-37cf4b83b770",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Intro & Wonder (Live On The Tonight Show Starring Jimmy Fallon",
+      "track_name": "The Wonder Residency Pt I / 2020)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796874302,
+    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "JP Saxe",
+            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 29782540506,
+        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
+        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
+        "recording_name": "If the World Was Ending",
+        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
+        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
+      },
+      "track_name": "If The World Was Ending  ft. Julia Michaels"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796881872,
+    "listened_at": 1796874009,
+    "recording_msid": "64882cdc-03db-4d98-bdde-12070b0f426d",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lana Del Rey",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "b7539c32-53e7-4908-bda3-81449c367da6"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lana Del Rey",
+            "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 28044870740,
+        "caa_release_mbid": "1207a042-69d8-4d9a-b246-59a7f616b648",
+        "recording_mbid": "aa9cdaf8-b8f4-42ad-92a3-d0c3d66bfcb1",
+        "recording_name": "Young and Beautiful",
+        "release_group_mbid": "f88a8087-1c93-42a5-8dd7-c1734a286948",
+        "release_mbid": "ee9aef91-ab9c-45db-b198-6e651b3fef26",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471172"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4rIYRGNGgcIzKlKECOKvn5"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4GZiCx1acAHMflQ2f8WZKH"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270470822"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91408556"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/3UkI6o173vJkFbFeKirD3t"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/4270471752"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=mjcX-5lKdeg"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242052"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/91364749"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91242067"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/91076843"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/91364749"
+          }
+        ]
+      },
+      "track_name": "Young and Beautiful"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796870985,
+    "listened_at": 1796836439,
+    "recording_msid": "1b8aa871-1cff-45cf-9497-e8bd626f92c9",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+        "lastfm_track_mbid": "06a31853-6f05-4c90-93de-7d6e8d996080",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Astrid S",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "be389638-e74f-46a9-83d2-91ee3ce1fb0c"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Astrid S",
+            "artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 27527467684,
+        "caa_release_mbid": "c9a9e508-2977-4d9d-aa15-f421d26e63fd",
+        "recording_mbid": "43a21737-0462-423d-9105-c5f63d67b5b0",
+        "recording_name": "Hurts So Good",
+        "release_group_mbid": "da437794-9776-4b5e-9acf-cf7fe71110f4",
+        "release_mbid": "7623dfbb-24d0-4886-ad70-25b7dec2090d",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WidBsj7ztc4"
+          }
+        ]
+      },
+      "track_name": "Hurts So Good"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796870985,
+    "listened_at": 1796836231,
+    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "JP Saxe",
+            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 29782540506,
+        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
+        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
+        "recording_name": "If the World Was Ending",
+        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
+        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
+      },
+      "track_name": "If The World Was Ending  ft. Julia Michaels"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796834467,
+    "recording_msid": "499bbc4d-3230-45ff-8a4c-e593812b72a7",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Julia Michaels",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 44983869393,
+        "caa_release_mbid": "22fe888d-9bca-481f-a84d-a7aa76df16a0",
+        "recording_mbid": "040e5dc9-9d6c-4d24-9f6f-29e13cd0bcb0",
+        "recording_name": "Issues",
+        "release_group_mbid": "50c6d142-6c63-4259-acff-19b43edab564",
+        "release_mbid": "df6cb196-4dad-4696-b45e-3345026dd922",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/6D0b04NJIKfEMg040WioJQ"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/421055572"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/80349821"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.youtube.com/watch?v=9Ke4480MicU"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=EFWmcBHQ8UU"
+          }
+        ]
+      },
+      "track_name": "Issues"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796834220,
+    "recording_msid": "2eef961b-9090-4252-929a-33267681e6f5",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Zayn, Taylor Swift",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "985f7e6f-0a7e-4de7-b9ec-a5dac63cb2f7",
+          "20244d07-534f-4eff-b4d4-930878889970"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "ZAYN",
+            "artist_mbid": "985f7e6f-0a7e-4de7-b9ec-a5dac63cb2f7",
+            "join_phrase": " | "
+          },
+          {
+            "artist_credit_name": "Taylor Swift",
+            "artist_mbid": "20244d07-534f-4eff-b4d4-930878889970",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 30421047407,
+        "caa_release_mbid": "0e01b6ca-8b7e-4dc6-b79b-15b906230844",
+        "recording_mbid": "338ab9a3-5347-4e2d-acbd-6cda8e050734",
+        "recording_name": "I Don’t Wanna Live Forever (Fifty Shades Darker)",
+        "release_group_mbid": "0510cede-f1a3-4e90-9e1f-f2212224cfc8",
+        "release_mbid": "a44c8345-4a46-430a-80d3-3058afcf41fe",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/3NdDpSvN911VPGivFlV5d0"
+          }
+        ]
+      },
+      "track_name": "I Don’t Wanna Live Forever (Fifty Shades Darker)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796833969,
+    "recording_msid": "3068e933-29df-4f9f-9e12-f95eb55e9979",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Sam Smith - Fire On Fire (From",
+      "track_name": "Watership Down"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796833733,
+    "recording_msid": "18fb55de-fd15-4f42-b20d-b0c4d03503b6",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "c7020c6d-cae9-4db3-92a7-e5c561cbad50",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Keane",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "c7020c6d-cae9-4db3-92a7-e5c561cbad50"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Keane",
+            "artist_mbid": "c7020c6d-cae9-4db3-92a7-e5c561cbad50",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 24986662142,
+        "caa_release_mbid": "33f7f220-0397-4e19-aac6-dc75399b82b0",
+        "recording_mbid": "0868857f-740f-47c1-a2c7-b6323c185c63",
+        "recording_name": "Somewhere Only We Know",
+        "release_group_mbid": "b74d25cf-dcb5-3d19-992c-964fc0c72ba7",
+        "release_mbid": "33f7f220-0397-4e19-aac6-dc75399b82b0",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=q5sVys7jk2I"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.youtube.com/watch?v=xFGE8BuOn0g"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/2780955791"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1mZim3jV9mFvTlf52pnM5H"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1SKPmfSYaPsETbRHaiA18G"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/361036774"
+          }
+        ]
+      },
+      "track_name": "Somewhere Only We Know"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796833489,
+    "recording_msid": "1863d56c-0803-41b7-8e57-ab884f6224dd",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "P!nk",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "f4d5cc07-3bc9-4836-9b15-88a08359bc63",
+          "a049a513-f794-4b8d-8c3a-f106cfd22841"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "P!nk",
+            "artist_mbid": "f4d5cc07-3bc9-4836-9b15-88a08359bc63",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Nate Ruess",
+            "artist_mbid": "a049a513-f794-4b8d-8c3a-f106cfd22841",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 34176982517,
+        "caa_release_mbid": "be85344d-785a-49ed-b91e-e9cccc269673",
+        "recording_mbid": "f15b87b4-3735-403d-b146-5f761e3be69b",
+        "recording_name": "Just Give Me a Reason",
+        "release_group_mbid": "74a65aea-6e59-477a-b48c-5e4d9c53dfb2",
+        "release_mbid": "743972ad-fd14-4588-9acc-d4660410c9b9",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/us/song/633431899"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/17061802"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/60200391"
+          }
+        ]
+      },
+      "track_name": "Just Give Me A Reason  ft. Nate Ruess"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796833247,
+    "recording_msid": "2a84c90c-ecdb-4228-8b6f-18985c6e7101",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "5a85c140-dcf9-4dd2-b2c8-aff0471549f3",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Sam Smith",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5a85c140-dcf9-4dd2-b2c8-aff0471549f3"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Sam Smith",
+            "artist_mbid": "5a85c140-dcf9-4dd2-b2c8-aff0471549f3",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 7737127305,
+        "caa_release_mbid": "62b21290-3097-4931-94cf-f3b5d4e09c78",
+        "recording_mbid": "02aef9de-df3c-4224-a53e-eb8c97e7f4c2",
+        "recording_name": "I’m Not the Only One",
+        "release_group_mbid": "c8d660d1-4181-4a5b-9507-346970dffe96",
+        "release_mbid": "003b2d0a-2c85-43f2-bc69-c5587daef8d3",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/29583013"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/7795WJLVKJoAyVoOtCWqXN"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://music.apple.com/gb/song/1440837905"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://www.beatport.com/track/im-not-the-only-one/21792953"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/gb/song/1440837905"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=O-D0nXOanQY"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/78282333"
+          }
+        ]
+      },
+      "track_name": "I'm Not the Only One"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796833015,
+    "recording_msid": "df48ce20-7668-42a8-983b-216a99cd76df",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_track_mbid": "af67c81b-23ad-435b-9821-e8abd3eec514",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Ruth B.",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "fa44d136-fa40-4187-b522-8e262b41ac7a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Ruth B.",
+            "artist_mbid": "fa44d136-fa40-4187-b522-8e262b41ac7a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 23743264497,
+        "caa_release_mbid": "59cb2c9a-7817-489d-a6a2-d2d63332c538",
+        "recording_mbid": "00698595-281c-4bec-a1e2-cf6d3c9fc780",
+        "recording_name": "Dandelions",
+        "release_group_mbid": "f3df0985-42c6-4144-bada-edaad2c5ce09",
+        "release_mbid": "59cb2c9a-7817-489d-a6a2-d2d63332c538",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/353004634"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/7jceoahNKxJTJsoLPC27UZ"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/2717936512"
+          }
+        ]
+      },
+      "track_name": "Dandelions"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796832807,
+    "recording_msid": "196c426e-8d6a-46b0-b481-e23fe7bd6e35",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Selena Gomez",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Selena Gomez",
+            "artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 25892630194,
+        "caa_release_mbid": "10750aef-88e3-47fd-a2e3-468ae1fbfca9",
+        "recording_mbid": "87370e5e-be85-4708-94dd-389a2b471ada",
+        "recording_name": "Lose You to Love Me",
+        "release_group_mbid": "c4bb9940-e53e-4d5c-a19c-dab81e0f9687",
+        "release_mbid": "fc76e070-a438-454b-9f16-6d8bc21af03b",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4PjJG9YVs3aqHHS7hzkBJp"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/182111343"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/121151329"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/us/song/1566452392"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/2IHWcqr3ew9J8erWpoVhod"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://deezer.com/track/1365974852"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/1229101122"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/121151329"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/183287817"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WlA99PPNTik"
+          }
+        ]
+      },
+      "track_name": "Lose You to Love Me"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796832518,
+    "recording_msid": "1b8aa871-1cff-45cf-9497-e8bd626f92c9",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+        "lastfm_track_mbid": "06a31853-6f05-4c90-93de-7d6e8d996080",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Astrid S",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "be389638-e74f-46a9-83d2-91ee3ce1fb0c"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Astrid S",
+            "artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 27527467684,
+        "caa_release_mbid": "c9a9e508-2977-4d9d-aa15-f421d26e63fd",
+        "recording_mbid": "43a21737-0462-423d-9105-c5f63d67b5b0",
+        "recording_name": "Hurts So Good",
+        "release_group_mbid": "da437794-9776-4b5e-9acf-cf7fe71110f4",
+        "release_mbid": "7623dfbb-24d0-4886-ad70-25b7dec2090d",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WidBsj7ztc4"
+          }
+        ]
+      },
+      "track_name": "Hurts So Good"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796832377,
+    "recording_msid": "16df360f-fcf4-4f95-a54b-ed0d09db7124",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe & Julia Michaels",
+      "track_name": "If The World Was Ending (VMA Performance)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796832155,
+    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "JP Saxe",
+            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 29782540506,
+        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
+        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
+        "recording_name": "If the World Was Ending",
+        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
+        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
+      },
+      "track_name": "If The World Was Ending  ft. Julia Michaels"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796828364,
+    "recording_msid": "16df360f-fcf4-4f95-a54b-ed0d09db7124",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe & Julia Michaels",
+      "track_name": "If The World Was Ending (VMA Performance)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796828152,
+    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "JP Saxe",
+            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 29782540506,
+        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
+        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
+        "recording_name": "If the World Was Ending",
+        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
+        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
+      },
+      "track_name": "If The World Was Ending  ft. Julia Michaels"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796827254,
+    "recording_msid": "3068e933-29df-4f9f-9e12-f95eb55e9979",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Sam Smith - Fire On Fire (From",
+      "track_name": "Watership Down"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796827045,
+    "recording_msid": "196c426e-8d6a-46b0-b481-e23fe7bd6e35",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Selena Gomez",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Selena Gomez",
+            "artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 25892630194,
+        "caa_release_mbid": "10750aef-88e3-47fd-a2e3-468ae1fbfca9",
+        "recording_mbid": "87370e5e-be85-4708-94dd-389a2b471ada",
+        "recording_name": "Lose You to Love Me",
+        "release_group_mbid": "c4bb9940-e53e-4d5c-a19c-dab81e0f9687",
+        "release_mbid": "fc76e070-a438-454b-9f16-6d8bc21af03b",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4PjJG9YVs3aqHHS7hzkBJp"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/182111343"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/121151329"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/us/song/1566452392"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/2IHWcqr3ew9J8erWpoVhod"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://deezer.com/track/1365974852"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/1229101122"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/121151329"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/183287817"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WlA99PPNTik"
+          }
+        ]
+      },
+      "track_name": "Lose You to Love Me"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796826757,
+    "recording_msid": "1b8aa871-1cff-45cf-9497-e8bd626f92c9",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+        "lastfm_track_mbid": "06a31853-6f05-4c90-93de-7d6e8d996080",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Astrid S",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "be389638-e74f-46a9-83d2-91ee3ce1fb0c"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Astrid S",
+            "artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 27527467684,
+        "caa_release_mbid": "c9a9e508-2977-4d9d-aa15-f421d26e63fd",
+        "recording_mbid": "43a21737-0462-423d-9105-c5f63d67b5b0",
+        "recording_name": "Hurts So Good",
+        "release_group_mbid": "da437794-9776-4b5e-9acf-cf7fe71110f4",
+        "release_mbid": "7623dfbb-24d0-4886-ad70-25b7dec2090d",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WidBsj7ztc4"
+          }
+        ]
+      },
+      "track_name": "Hurts So Good"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796826381,
+    "recording_msid": "081bdcec-c637-4748-aae8-9b0c5557f3df",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "7c158ea8-c0aa-410e-bdc1-20bba9759577",
+        "lastfm_track_mbid": "013b757c-a811-3d5f-bd2c-ace958306ec1",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "The Cinematic Orchestra",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "7c158ea8-c0aa-410e-bdc1-20bba9759577"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "The Cinematic Orchestra",
+            "artist_mbid": "7c158ea8-c0aa-410e-bdc1-20bba9759577",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 15740284371,
+        "caa_release_mbid": "2e2918b1-8a14-36cc-95a8-fd663e45035f",
+        "recording_mbid": "17f99dee-938e-4afd-bd13-e279339cdb08",
+        "recording_name": "To Build a Home",
+        "release_group_mbid": "31097baf-d4d2-3d2a-b332-8c2718b615fd",
+        "release_mbid": "a713e741-3996-45f2-b2d0-04dedf4312f2",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://www.youtube.com/watch?v=oUFJJNQGwhk"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/54KFQB6N4pn926IUUYZGzK"
+          }
+        ]
+      },
+      "track_name": "To Build a Home"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796826159,
+    "recording_msid": "efce0780-2b6e-4bce-9cda-f5f86ff523d0",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "6aed0a74-92a7-47e6-97d1-7b6a72afec4b",
+        "lastfm_track_mbid": "2544b649-6cfc-47dc-a312-c7e5751501a0",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Faouzia",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "6aed0a74-92a7-47e6-97d1-7b6a72afec4b"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Faouzia",
+            "artist_mbid": "6aed0a74-92a7-47e6-97d1-7b6a72afec4b",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 43492254249,
+        "caa_release_mbid": "29d2c420-270a-4ca1-95aa-0021e5c145f1",
+        "recording_mbid": "da84ab89-e3b8-4d57-897a-3a6ecfe61568",
+        "recording_name": "UNETHICAL",
+        "release_group_mbid": "02a60c85-265e-4ac5-afe7-1f75539c9775",
+        "release_mbid": "29d2c420-270a-4ca1-95aa-0021e5c145f1",
+        "url_rels": [
+          {
+            "type": "purchase for download",
+            "url": "https://music.apple.com/de/song/1826530261"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/de/song/1826530261"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/346450413"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/346450413"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/447925423"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/3458894481"
+          }
+        ]
+      },
+      "track_name": "Unethical"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796822031,
+    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "JP Saxe",
+            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 29782540506,
+        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
+        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
+        "recording_name": "If the World Was Ending",
+        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
+        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
+      },
+      "track_name": "If The World Was Ending  ft. Julia Michaels"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796821873,
+    "recording_msid": "1b8aa871-1cff-45cf-9497-e8bd626f92c9",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+        "lastfm_track_mbid": "06a31853-6f05-4c90-93de-7d6e8d996080",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Astrid S",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "be389638-e74f-46a9-83d2-91ee3ce1fb0c"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Astrid S",
+            "artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 27527467684,
+        "caa_release_mbid": "c9a9e508-2977-4d9d-aa15-f421d26e63fd",
+        "recording_mbid": "43a21737-0462-423d-9105-c5f63d67b5b0",
+        "recording_name": "Hurts So Good",
+        "release_group_mbid": "da437794-9776-4b5e-9acf-cf7fe71110f4",
+        "release_mbid": "7623dfbb-24d0-4886-ad70-25b7dec2090d",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WidBsj7ztc4"
+          }
+        ]
+      },
+      "track_name": "Hurts So Good"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796821667,
+    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "JP Saxe",
+            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 29782540506,
+        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
+        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
+        "recording_name": "If the World Was Ending",
+        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
+        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
+      },
+      "track_name": "If The World Was Ending  ft. Julia Michaels"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796821465,
+    "recording_msid": "93c3b268-32d6-4adb-9f5f-ca62d0166169",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Anne-Marie & James Arthur",
+      "track_name": "Rewrite The Stars"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796821219,
+    "recording_msid": "1388a5df-87c3-4c71-8fed-539cbd28fd8e",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Liam Payne, Rita Ora",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "93ae8651-24ee-406c-b927-eb7cd773ae38",
+          "c9dd033c-0270-463c-b3ec-f4b7712486fe"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Liam Payne",
+            "artist_mbid": "93ae8651-24ee-406c-b927-eb7cd773ae38",
+            "join_phrase": " & "
+          },
+          {
+            "artist_credit_name": "Rita Ora",
+            "artist_mbid": "c9dd033c-0270-463c-b3ec-f4b7712486fe",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 21749210920,
+        "caa_release_mbid": "cd6b59f7-da1b-4bf6-8142-274659cf58ad",
+        "recording_mbid": "c59c4f72-b44f-4a8c-ba4e-452548e28776",
+        "recording_name": "For You (Fifty Shades Freed)",
+        "release_group_mbid": "b886641f-4acd-4db5-97f1-873eea8d9d41",
+        "release_mbid": "7c2046fa-e9de-440e-bab2-df2a1cea9149",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/66xn6tB8s3l8uhj02OGneE"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/us/song/1440899491"
+          }
+        ]
+      },
+      "track_name": "For You (Fifty Shades Freed)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796820975,
+    "recording_msid": "1863d56c-0803-41b7-8e57-ab884f6224dd",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "P!nk",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "f4d5cc07-3bc9-4836-9b15-88a08359bc63",
+          "a049a513-f794-4b8d-8c3a-f106cfd22841"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "P!nk",
+            "artist_mbid": "f4d5cc07-3bc9-4836-9b15-88a08359bc63",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Nate Ruess",
+            "artist_mbid": "a049a513-f794-4b8d-8c3a-f106cfd22841",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 34176982517,
+        "caa_release_mbid": "be85344d-785a-49ed-b91e-e9cccc269673",
+        "recording_mbid": "f15b87b4-3735-403d-b146-5f761e3be69b",
+        "recording_name": "Just Give Me a Reason",
+        "release_group_mbid": "74a65aea-6e59-477a-b48c-5e4d9c53dfb2",
+        "release_mbid": "743972ad-fd14-4588-9acc-d4660410c9b9",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/us/song/633431899"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/17061802"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/60200391"
+          }
+        ]
+      },
+      "track_name": "Just Give Me A Reason  ft. Nate Ruess"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796820734,
+    "recording_msid": "2a84c90c-ecdb-4228-8b6f-18985c6e7101",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "5a85c140-dcf9-4dd2-b2c8-aff0471549f3",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Sam Smith",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5a85c140-dcf9-4dd2-b2c8-aff0471549f3"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Sam Smith",
+            "artist_mbid": "5a85c140-dcf9-4dd2-b2c8-aff0471549f3",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 7737127305,
+        "caa_release_mbid": "62b21290-3097-4931-94cf-f3b5d4e09c78",
+        "recording_mbid": "02aef9de-df3c-4224-a53e-eb8c97e7f4c2",
+        "recording_name": "I’m Not the Only One",
+        "release_group_mbid": "c8d660d1-4181-4a5b-9507-346970dffe96",
+        "release_mbid": "003b2d0a-2c85-43f2-bc69-c5587daef8d3",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/29583013"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/7795WJLVKJoAyVoOtCWqXN"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://music.apple.com/gb/song/1440837905"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://www.beatport.com/track/im-not-the-only-one/21792953"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/gb/song/1440837905"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=O-D0nXOanQY"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/78282333"
+          }
+        ]
+      },
+      "track_name": "I'm Not the Only One"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796820507,
+    "recording_msid": "5122e510-c3b1-477a-a7b5-fa334216bfe5",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+        "lastfm_track_mbid": "b954fae4-e690-4d76-9c71-2d96a2c557c7",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Olivia Rodrigo",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Olivia Rodrigo",
+            "artist_mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 45375084984,
+        "caa_release_mbid": "01127828-0a50-47ff-b7a5-208bc6610ac8",
+        "recording_mbid": "b954fae4-e690-4d76-9c71-2d96a2c557c7",
+        "recording_name": "honeybee",
+        "release_group_mbid": "4c4eee61-da1e-4115-8eb9-07e5b671fefe",
+        "release_mbid": "89072e5f-a8c3-41e2-946c-e80806183290"
+      },
+      "track_name": "honeybee"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796820301,
+    "recording_msid": "5d8359ba-e9b1-4d77-8f61-c708df57f152",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Gracie Abrams",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "f7441bc7-d7de-4813-a2fc-31a4033d396d"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Gracie Abrams",
+            "artist_mbid": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 40667430743,
+        "caa_release_mbid": "00bcc2c0-8171-47f7-80f9-03a2952e2dd2",
+        "recording_mbid": "6ef0f3f0-dacd-4134-a335-853ac2ac0b5a",
+        "recording_name": "I Love You, I'm Sorry",
+        "release_group_mbid": "b6923fdb-2f07-49f0-9adc-3dc2275af0da",
+        "release_mbid": "62ed2f68-9ce0-495f-84e0-f40714e49d18"
+      },
+      "track_name": "I Love You, I'm Sorry (Live)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796819964,
+    "recording_msid": "cda91a06-57ac-45df-bbb2-a24fbd0fc07f",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+        "lastfm_track_mbid": "03296d3a-6bee-4bcb-84dc-72d8307b1f4a",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Harry Styles",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "7eb1ce54-a355-41f9-8d68-e018b096d427"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Harry Styles",
+            "artist_mbid": "7eb1ce54-a355-41f9-8d68-e018b096d427",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 28181618751,
+        "caa_release_mbid": "e5de98cf-044d-4722-9230-85936cbd7807",
+        "recording_mbid": "3125b023-6a45-4a68-98ec-a88634866983",
+        "recording_name": "Sign of the Times",
+        "release_group_mbid": "05e6b686-b590-472a-9924-e623b223cb6d",
+        "release_mbid": "25f543aa-8547-4238-826e-1ccb35e03170",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/5ELRkzdzz0HvGpMDlfZHkV"
+          }
+        ]
+      },
+      "track_name": "Sign of the Times"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796819742,
+    "recording_msid": "b0df0c40-b796-4318-9636-42612e2b11ab",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "New West",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "7f359346-c820-4ae7-9bea-9f25801789d1"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "New West",
+            "artist_mbid": "7f359346-c820-4ae7-9bea-9f25801789d1",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 37138717534,
+        "caa_release_mbid": "e09a84fc-900e-485d-8e5d-8a6dff0c18bc",
+        "recording_mbid": "40d3628b-ab12-4eba-8397-973df2f554e1",
+        "recording_name": "Those Eyes",
+        "release_group_mbid": "d8ae30c8-dc4f-4f32-91a3-b2b26df10c0b",
+        "release_mbid": "e09a84fc-900e-485d-8e5d-8a6dff0c18bc",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=YPeHGoGhHxg"
+          }
+        ]
+      },
+      "track_name": "Those Eyes (Chapter 1)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796819505,
+    "recording_msid": "18fb55de-fd15-4f42-b20d-b0c4d03503b6",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "c7020c6d-cae9-4db3-92a7-e5c561cbad50",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Keane",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "c7020c6d-cae9-4db3-92a7-e5c561cbad50"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Keane",
+            "artist_mbid": "c7020c6d-cae9-4db3-92a7-e5c561cbad50",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 24986662142,
+        "caa_release_mbid": "33f7f220-0397-4e19-aac6-dc75399b82b0",
+        "recording_mbid": "0868857f-740f-47c1-a2c7-b6323c185c63",
+        "recording_name": "Somewhere Only We Know",
+        "release_group_mbid": "b74d25cf-dcb5-3d19-992c-964fc0c72ba7",
+        "release_mbid": "33f7f220-0397-4e19-aac6-dc75399b82b0",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=q5sVys7jk2I"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.youtube.com/watch?v=xFGE8BuOn0g"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/2780955791"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1mZim3jV9mFvTlf52pnM5H"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/1SKPmfSYaPsETbRHaiA18G"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/361036774"
+          }
+        ]
+      },
+      "track_name": "Somewhere Only We Know"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796819291,
+    "recording_msid": "abe5fa6b-42b7-4d06-a7e5-a5ce92b7590c",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lady Gaga, Bradley Cooper",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "650e7db6-b795-4eb5-a702-5ea2fc46c848"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lady Gaga",
+            "artist_mbid": "650e7db6-b795-4eb5-a702-5ea2fc46c848",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 41903733425,
+        "caa_release_mbid": "d8636242-3427-420d-9b0d-a4133003fcbd",
+        "recording_mbid": "d927187d-4566-49c5-a01f-a18e5f997669",
+        "recording_name": "Shallow",
+        "release_group_mbid": "13de6a0b-43c9-4fe8-9bd4-a668601d205a",
+        "release_mbid": "d8636242-3427-420d-9b0d-a4133003fcbd"
+      },
+      "track_name": "Shallow (From A Star Is Born)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796819071,
+    "recording_msid": "4387d8e5-2e8b-4a4f-ac1b-bba150e6a14f",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "852c198a-75ee-4e2b-9aba-4453c52260b2",
+        "lastfm_track_mbid": "03d36fd1-fc62-4a51-8c47-883b7548d482",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Damiano David",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "852c198a-75ee-4e2b-9aba-4453c52260b2"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Damiano David",
+            "artist_mbid": "852c198a-75ee-4e2b-9aba-4453c52260b2",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 42374699047,
+        "caa_release_mbid": "b06ecef6-5b1c-4332-a600-56812e4f4088",
+        "recording_mbid": "03d36fd1-fc62-4a51-8c47-883b7548d482",
+        "recording_name": "Nothing Breaks Like a Heart - Spotify Singles",
+        "release_group_mbid": "d6014e2f-5a42-446e-861e-21c5b9d3298a",
+        "release_mbid": "2478de4e-6003-48af-ae8f-cbfde197f7cb",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4KkfmElK8XxmimNWjDZP4E"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/5szvpZOIMuzCrwNrRwnB9B"
+          }
+        ]
+      },
+      "track_name": "Nothing Breaks Like a Heart - Spotify Singles"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796818841,
+    "recording_msid": "df48ce20-7668-42a8-983b-216a99cd76df",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_track_mbid": "af67c81b-23ad-435b-9821-e8abd3eec514",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Ruth B.",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "fa44d136-fa40-4187-b522-8e262b41ac7a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Ruth B.",
+            "artist_mbid": "fa44d136-fa40-4187-b522-8e262b41ac7a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 23743264497,
+        "caa_release_mbid": "59cb2c9a-7817-489d-a6a2-d2d63332c538",
+        "recording_mbid": "00698595-281c-4bec-a1e2-cf6d3c9fc780",
+        "recording_name": "Dandelions",
+        "release_group_mbid": "f3df0985-42c6-4144-bada-edaad2c5ce09",
+        "release_mbid": "59cb2c9a-7817-489d-a6a2-d2d63332c538",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/353004634"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/7jceoahNKxJTJsoLPC27UZ"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/2717936512"
+          }
+        ]
+      },
+      "track_name": "Dandelions"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796818633,
+    "recording_msid": "196c426e-8d6a-46b0-b481-e23fe7bd6e35",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Selena Gomez",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Selena Gomez",
+            "artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 25892630194,
+        "caa_release_mbid": "10750aef-88e3-47fd-a2e3-468ae1fbfca9",
+        "recording_mbid": "87370e5e-be85-4708-94dd-389a2b471ada",
+        "recording_name": "Lose You to Love Me",
+        "release_group_mbid": "c4bb9940-e53e-4d5c-a19c-dab81e0f9687",
+        "release_mbid": "fc76e070-a438-454b-9f16-6d8bc21af03b",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/4PjJG9YVs3aqHHS7hzkBJp"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/182111343"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/121151329"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/us/song/1566452392"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/2IHWcqr3ew9J8erWpoVhod"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://deezer.com/track/1365974852"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/1229101122"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/121151329"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/183287817"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WlA99PPNTik"
+          }
+        ]
+      },
+      "track_name": "Lose You to Love Me"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796818365,
+    "recording_msid": "004e829c-94d9-4d1e-bcd8-34a25fd79386",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Lana Del Rey",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "b7539c32-53e7-4908-bda3-81449c367da6"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Lana Del Rey",
+            "artist_mbid": "b7539c32-53e7-4908-bda3-81449c367da6",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 11547633135,
+        "caa_release_mbid": "3c506edb-a0fd-4a6e-9111-743dce63e4d0",
+        "recording_mbid": "8c712e50-1822-4caf-9eb1-6d9cf6f8556f",
+        "recording_name": "Summertime Sadness",
+        "release_group_mbid": "4b16a1bc-8644-48ae-9b3e-8ae36aa30cfc",
+        "release_mbid": "b8861fc7-75ed-415a-bd52-c6d8e10662ae",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/64v8oO6RE2MQ3i83lAhudS"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.youtube.com/watch?v=fRQg_9ulGuI"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/2135230267"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=fRQg_9ulGuI"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/274871679"
+          }
+        ]
+      },
+      "track_name": "Summertime Sadness"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796818075,
+    "recording_msid": "1b8aa871-1cff-45cf-9497-e8bd626f92c9",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+        "lastfm_track_mbid": "06a31853-6f05-4c90-93de-7d6e8d996080",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Astrid S",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "be389638-e74f-46a9-83d2-91ee3ce1fb0c"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Astrid S",
+            "artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 27527467684,
+        "caa_release_mbid": "c9a9e508-2977-4d9d-aa15-f421d26e63fd",
+        "recording_mbid": "43a21737-0462-423d-9105-c5f63d67b5b0",
+        "recording_name": "Hurts So Good",
+        "release_group_mbid": "da437794-9776-4b5e-9acf-cf7fe71110f4",
+        "release_mbid": "7623dfbb-24d0-4886-ad70-25b7dec2090d",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://music.youtube.com/watch?v=WidBsj7ztc4"
+          }
+        ]
+      },
+      "track_name": "Hurts So Good"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796817874,
+    "recording_msid": "cef6f41f-2491-4447-9808-af63832fd432",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Gracie Abrams",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "f7441bc7-d7de-4813-a2fc-31a4033d396d"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Gracie Abrams",
+            "artist_mbid": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 40667430743,
+        "caa_release_mbid": "00bcc2c0-8171-47f7-80f9-03a2952e2dd2",
+        "recording_mbid": "a6ff57e9-5ba8-4a32-8ac3-e5e8c42796dc",
+        "recording_name": "That’s So True",
+        "release_group_mbid": "b6923fdb-2f07-49f0-9adc-3dc2275af0da",
+        "release_mbid": "3f82a087-2dac-4aa6-904a-67a3e68921f5",
+        "url_rels": [
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/393536993"
+          }
+        ]
+      },
+      "track_name": "That’s So True (Apple Music Live 2025)"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796817623,
+    "recording_msid": "3068e933-29df-4f9f-9e12-f95eb55e9979",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Sam Smith - Fire On Fire (From",
+      "track_name": "Watership Down"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796817250,
+    "recording_msid": "081bdcec-c637-4748-aae8-9b0c5557f3df",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "7c158ea8-c0aa-410e-bdc1-20bba9759577",
+        "lastfm_track_mbid": "013b757c-a811-3d5f-bd2c-ace958306ec1",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "The Cinematic Orchestra",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "7c158ea8-c0aa-410e-bdc1-20bba9759577"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "The Cinematic Orchestra",
+            "artist_mbid": "7c158ea8-c0aa-410e-bdc1-20bba9759577",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 15740284371,
+        "caa_release_mbid": "2e2918b1-8a14-36cc-95a8-fd663e45035f",
+        "recording_mbid": "17f99dee-938e-4afd-bd13-e279339cdb08",
+        "recording_name": "To Build a Home",
+        "release_group_mbid": "31097baf-d4d2-3d2a-b332-8c2718b615fd",
+        "release_mbid": "a713e741-3996-45f2-b2d0-04dedf4312f2",
+        "url_rels": [
+          {
+            "type": "free streaming",
+            "url": "https://www.youtube.com/watch?v=oUFJJNQGwhk"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/54KFQB6N4pn926IUUYZGzK"
+          }
+        ]
+      },
+      "track_name": "To Build a Home"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796817028,
+    "recording_msid": "efce0780-2b6e-4bce-9cda-f5f86ff523d0",
+    "track_metadata": {
+      "additional_info": {
+        "lastfm_artist_mbid": "6aed0a74-92a7-47e6-97d1-7b6a72afec4b",
+        "lastfm_track_mbid": "2544b649-6cfc-47dc-a312-c7e5751501a0",
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "Faouzia",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "6aed0a74-92a7-47e6-97d1-7b6a72afec4b"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "Faouzia",
+            "artist_mbid": "6aed0a74-92a7-47e6-97d1-7b6a72afec4b",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 43492254249,
+        "caa_release_mbid": "29d2c420-270a-4ca1-95aa-0021e5c145f1",
+        "recording_mbid": "da84ab89-e3b8-4d57-897a-3a6ecfe61568",
+        "recording_name": "UNETHICAL",
+        "release_group_mbid": "02a60c85-265e-4ac5-afe7-1f75539c9775",
+        "release_mbid": "29d2c420-270a-4ca1-95aa-0021e5c145f1",
+        "url_rels": [
+          {
+            "type": "purchase for download",
+            "url": "https://music.apple.com/de/song/1826530261"
+          },
+          {
+            "type": "streaming",
+            "url": "https://music.apple.com/de/song/1826530261"
+          },
+          {
+            "type": "streaming",
+            "url": "https://open.qobuz.com/track/346450413"
+          },
+          {
+            "type": "purchase for download",
+            "url": "https://open.qobuz.com/track/346450413"
+          },
+          {
+            "type": "streaming",
+            "url": "https://tidal.com/track/447925423"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs"
+          },
+          {
+            "type": "free streaming",
+            "url": "https://www.deezer.com/track/3458894481"
+          }
+        ]
+      },
+      "track_name": "Unethical"
+    },
+    "user_name": "chirag127"
+  },
+  {
+    "inserted_at": 1796835391,
+    "listened_at": 1796816789,
+    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
+    "track_metadata": {
+      "additional_info": {
+        "submission_client": "ListenBrainz lastfm importer v2"
+      },
+      "artist_name": "JP Saxe",
+      "mbid_mapping": {
+        "artist_mbids": [
+          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+          "4757df70-6c3e-46b8-99c0-a68644595c9a"
+        ],
+        "artists": [
+          {
+            "artist_credit_name": "JP Saxe",
+            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
+            "join_phrase": " feat. "
+          },
+          {
+            "artist_credit_name": "Julia Michaels",
+            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
+            "join_phrase": ""
+          }
+        ],
+        "caa_id": 29782540506,
+        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
+        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
+        "recording_name": "If the World Was Ending",
+        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
+        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
+      },
+      "track_name": "If The World Was Ending  ft. Julia Michaels"
+    },
+    "user_name": "chirag127"
+  },
+  {
     "inserted_at": 1796816568,
     "listened_at": 1796816289,
     "recording_msid": "6fe442cb-834b-4491-a02e-8feb5937ceb7",
@@ -1587,2244 +4562,6 @@
         ]
       },
       "track_name": "Constellations"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796804752,
-    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-          "4757df70-6c3e-46b8-99c0-a68644595c9a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": " feat. "
-          },
-          {
-            "artist_credit_name": "Julia Michaels",
-            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
-        "recording_name": "If the World Was Ending",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "If The World Was Ending  ft. Julia Michaels"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796804548,
-    "recording_msid": "2326649e-9387-434c-bb8a-c25ed168610d",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Ariana Grande",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Ariana Grande",
-            "artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 38238639635,
-        "caa_release_mbid": "b698a00e-bcef-4a1d-a243-c6d7940890b1",
-        "recording_mbid": "b6587011-5a7c-4664-82ad-7a6368f4bd99",
-        "recording_name": "we can’t be friends (wait for your love)",
-        "release_group_mbid": "fb992c06-9807-4ffd-90d8-115db5d513f6",
-        "release_mbid": "25fbbcd9-09f2-4e8f-be96-7eb154ada19d",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/us/song/1806193874"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/us/song/1806193874"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/427822363"
-          }
-        ]
-      },
-      "track_name": "we can’t be friends (wait for your love)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796802617,
-    "recording_msid": "07cbcc13-2ada-4d00-ab94-acab2f3be279",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "526aab94-697f-44a9-b630-41d1c0505953",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Lewis Capaldi",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "526aab94-697f-44a9-b630-41d1c0505953"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Lewis Capaldi",
-            "artist_mbid": "526aab94-697f-44a9-b630-41d1c0505953",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 43139610019,
-        "caa_release_mbid": "ed8f2af5-2355-4fe8-a5d3-d4b6f63e23b2",
-        "recording_mbid": "cc95aec7-4a2e-4b66-bf41-e60f3bff1378",
-        "recording_name": "Someone You Loved",
-        "release_group_mbid": "f1849099-2dfa-42b8-a3fc-a8248938578f",
-        "release_mbid": "178ff579-c9b8-4688-b434-d0c90ef4edf0",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/1229101402"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=pRIZohFFOMo"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/5HqCqTiI4cRN96yAo8GKc3"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/3cw1VoPVHSUAwwnhiUr4pK"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/122558468"
-          }
-        ]
-      },
-      "track_name": "Someone You Loved"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796801611,
-    "recording_msid": "9858e089-91a7-4fb2-a22b-c54f9ba1da5a",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Best Bank For Current Account",
-      "track_name": "Best Current Account"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796801411,
-    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-          "4757df70-6c3e-46b8-99c0-a68644595c9a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": " feat. "
-          },
-          {
-            "artist_credit_name": "Julia Michaels",
-            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
-        "recording_name": "If the World Was Ending",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "If The World Was Ending  ft. Julia Michaels"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796800023,
-    "recording_msid": "8712185f-640f-4c80-a080-2ee2d3b47c71",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "RBI's new bank bonds? Rules, risks and eligibility",
-      "track_name": "Ankit Agrawal Study IQ"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796799660,
-    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-          "4757df70-6c3e-46b8-99c0-a68644595c9a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": " feat. "
-          },
-          {
-            "artist_credit_name": "Julia Michaels",
-            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
-        "recording_name": "If the World Was Ending",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "If The World Was Ending  ft. Julia Michaels"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796799236,
-    "recording_msid": "8a4d1544-bf9a-4d11-b5dd-863db6611e8e",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "A Great Big World, Christina Aguilera",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "6958e806-1e14-4844-a0a7-07a27756aa0f",
-          "b202beb7-99bd-47e7-8b72-195c8d72ebdd"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "A Great Big World",
-            "artist_mbid": "6958e806-1e14-4844-a0a7-07a27756aa0f",
-            "join_phrase": " & "
-          },
-          {
-            "artist_credit_name": "Christina Aguilera",
-            "artist_mbid": "b202beb7-99bd-47e7-8b72-195c8d72ebdd",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 12353102350,
-        "caa_release_mbid": "5e82cd92-11c8-47bb-a793-f12273eed7f9",
-        "recording_mbid": "c362ddbb-fc98-413b-b2d4-985099c2e497",
-        "recording_name": "Say Something",
-        "release_group_mbid": "63f697ae-126b-4776-8ac9-0e550e996f5f",
-        "release_mbid": "ac04d3f9-567e-4804-99b5-aaab5d1052d6"
-      },
-      "track_name": "Say Something"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796799021,
-    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-          "4757df70-6c3e-46b8-99c0-a68644595c9a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": " feat. "
-          },
-          {
-            "artist_credit_name": "Julia Michaels",
-            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
-        "recording_name": "If the World Was Ending",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "If The World Was Ending  ft. Julia Michaels"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796798348,
-    "recording_msid": "fa4859a9-5cab-4fc9-92e6-e5215337636c",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Shawn Mendes",
-      "track_name": "If The World Was Ending (JP Saxe and Julia Michaels Cover)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796798216,
-    "recording_msid": "cef6f41f-2491-4447-9808-af63832fd432",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Gracie Abrams",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "f7441bc7-d7de-4813-a2fc-31a4033d396d"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Gracie Abrams",
-            "artist_mbid": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 40667430743,
-        "caa_release_mbid": "00bcc2c0-8171-47f7-80f9-03a2952e2dd2",
-        "recording_mbid": "a6ff57e9-5ba8-4a32-8ac3-e5e8c42796dc",
-        "recording_name": "That’s So True",
-        "release_group_mbid": "b6923fdb-2f07-49f0-9adc-3dc2275af0da",
-        "release_mbid": "3f82a087-2dac-4aa6-904a-67a3e68921f5",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/393536993"
-          }
-        ]
-      },
-      "track_name": "That’s So True (Apple Music Live 2025)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796797929,
-    "recording_msid": "1b8aa871-1cff-45cf-9497-e8bd626f92c9",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
-        "lastfm_track_mbid": "06a31853-6f05-4c90-93de-7d6e8d996080",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Astrid S",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "be389638-e74f-46a9-83d2-91ee3ce1fb0c"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Astrid S",
-            "artist_mbid": "be389638-e74f-46a9-83d2-91ee3ce1fb0c",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 27527467684,
-        "caa_release_mbid": "c9a9e508-2977-4d9d-aa15-f421d26e63fd",
-        "recording_mbid": "43a21737-0462-423d-9105-c5f63d67b5b0",
-        "recording_name": "Hurts So Good",
-        "release_group_mbid": "da437794-9776-4b5e-9acf-cf7fe71110f4",
-        "release_mbid": "7623dfbb-24d0-4886-ad70-25b7dec2090d",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=WidBsj7ztc4"
-          }
-        ]
-      },
-      "track_name": "Hurts So Good"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796797694,
-    "recording_msid": "efce0780-2b6e-4bce-9cda-f5f86ff523d0",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "6aed0a74-92a7-47e6-97d1-7b6a72afec4b",
-        "lastfm_track_mbid": "2544b649-6cfc-47dc-a312-c7e5751501a0",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Faouzia",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "6aed0a74-92a7-47e6-97d1-7b6a72afec4b"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Faouzia",
-            "artist_mbid": "6aed0a74-92a7-47e6-97d1-7b6a72afec4b",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 43492254249,
-        "caa_release_mbid": "29d2c420-270a-4ca1-95aa-0021e5c145f1",
-        "recording_mbid": "da84ab89-e3b8-4d57-897a-3a6ecfe61568",
-        "recording_name": "UNETHICAL",
-        "release_group_mbid": "02a60c85-265e-4ac5-afe7-1f75539c9775",
-        "release_mbid": "29d2c420-270a-4ca1-95aa-0021e5c145f1",
-        "url_rels": [
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/de/song/1826530261"
-          },
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/de/song/1826530261"
-          },
-          {
-            "type": "streaming",
-            "url": "https://open.qobuz.com/track/346450413"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://open.qobuz.com/track/346450413"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/447925423"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/6QKpHmO41jkd9pTp0FfmHs"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/3458894481"
-          }
-        ]
-      },
-      "track_name": "Unethical"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796797122,
-    "recording_msid": "3068e933-29df-4f9f-9e12-f95eb55e9979",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Sam Smith - Fire On Fire (From",
-      "track_name": "Watership Down"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796796891,
-    "recording_msid": "8a4d1544-bf9a-4d11-b5dd-863db6611e8e",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "A Great Big World, Christina Aguilera",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "6958e806-1e14-4844-a0a7-07a27756aa0f",
-          "b202beb7-99bd-47e7-8b72-195c8d72ebdd"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "A Great Big World",
-            "artist_mbid": "6958e806-1e14-4844-a0a7-07a27756aa0f",
-            "join_phrase": " & "
-          },
-          {
-            "artist_credit_name": "Christina Aguilera",
-            "artist_mbid": "b202beb7-99bd-47e7-8b72-195c8d72ebdd",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 12353102350,
-        "caa_release_mbid": "5e82cd92-11c8-47bb-a793-f12273eed7f9",
-        "recording_mbid": "c362ddbb-fc98-413b-b2d4-985099c2e497",
-        "recording_name": "Say Something",
-        "release_group_mbid": "63f697ae-126b-4776-8ac9-0e550e996f5f",
-        "release_mbid": "ac04d3f9-567e-4804-99b5-aaab5d1052d6"
-      },
-      "track_name": "Say Something"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796796709,
-    "recording_msid": "07cbcc13-2ada-4d00-ab94-acab2f3be279",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "526aab94-697f-44a9-b630-41d1c0505953",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Lewis Capaldi",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "526aab94-697f-44a9-b630-41d1c0505953"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Lewis Capaldi",
-            "artist_mbid": "526aab94-697f-44a9-b630-41d1c0505953",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 43139610019,
-        "caa_release_mbid": "ed8f2af5-2355-4fe8-a5d3-d4b6f63e23b2",
-        "recording_mbid": "cc95aec7-4a2e-4b66-bf41-e60f3bff1378",
-        "recording_name": "Someone You Loved",
-        "release_group_mbid": "f1849099-2dfa-42b8-a3fc-a8248938578f",
-        "release_mbid": "178ff579-c9b8-4688-b434-d0c90ef4edf0",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/1229101402"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=pRIZohFFOMo"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/5HqCqTiI4cRN96yAo8GKc3"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/3cw1VoPVHSUAwwnhiUr4pK"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/122558468"
-          }
-        ]
-      },
-      "track_name": "Someone You Loved"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796796503,
-    "recording_msid": "2326649e-9387-434c-bb8a-c25ed168610d",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Ariana Grande",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Ariana Grande",
-            "artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 38238639635,
-        "caa_release_mbid": "b698a00e-bcef-4a1d-a243-c6d7940890b1",
-        "recording_mbid": "b6587011-5a7c-4664-82ad-7a6368f4bd99",
-        "recording_name": "we can’t be friends (wait for your love)",
-        "release_group_mbid": "fb992c06-9807-4ffd-90d8-115db5d513f6",
-        "release_mbid": "25fbbcd9-09f2-4e8f-be96-7eb154ada19d",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/us/song/1806193874"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/us/song/1806193874"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/427822363"
-          }
-        ]
-      },
-      "track_name": "we can’t be friends (wait for your love)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796795497,
-    "recording_msid": "fa4859a9-5cab-4fc9-92e6-e5215337636c",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Shawn Mendes",
-      "track_name": "If The World Was Ending (JP Saxe and Julia Michaels Cover)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796806021,
-    "listened_at": 1796794962,
-    "recording_msid": "8712185f-640f-4c80-a080-2ee2d3b47c71",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "RBI's new bank bonds? Rules, risks and eligibility",
-      "track_name": "Ankit Agrawal Study IQ"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796781958,
-    "listened_at": 1796767744,
-    "recording_msid": "8a4d1544-bf9a-4d11-b5dd-863db6611e8e",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "A Great Big World, Christina Aguilera",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "6958e806-1e14-4844-a0a7-07a27756aa0f",
-          "b202beb7-99bd-47e7-8b72-195c8d72ebdd"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "A Great Big World",
-            "artist_mbid": "6958e806-1e14-4844-a0a7-07a27756aa0f",
-            "join_phrase": " & "
-          },
-          {
-            "artist_credit_name": "Christina Aguilera",
-            "artist_mbid": "b202beb7-99bd-47e7-8b72-195c8d72ebdd",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 12353102350,
-        "caa_release_mbid": "5e82cd92-11c8-47bb-a793-f12273eed7f9",
-        "recording_mbid": "c362ddbb-fc98-413b-b2d4-985099c2e497",
-        "recording_name": "Say Something",
-        "release_group_mbid": "63f697ae-126b-4776-8ac9-0e550e996f5f",
-        "release_mbid": "ac04d3f9-567e-4804-99b5-aaab5d1052d6"
-      },
-      "track_name": "Say Something"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796781958,
-    "listened_at": 1796767528,
-    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-          "4757df70-6c3e-46b8-99c0-a68644595c9a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": " feat. "
-          },
-          {
-            "artist_credit_name": "Julia Michaels",
-            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
-        "recording_name": "If the World Was Ending",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "If The World Was Ending  ft. Julia Michaels"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796781958,
-    "listened_at": 1796767101,
-    "recording_msid": "16df360f-fcf4-4f95-a54b-ed0d09db7124",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe & Julia Michaels",
-      "track_name": "If The World Was Ending (VMA Performance)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796781958,
-    "listened_at": 1796766713,
-    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-          "4757df70-6c3e-46b8-99c0-a68644595c9a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": " feat. "
-          },
-          {
-            "artist_credit_name": "Julia Michaels",
-            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
-        "recording_name": "If the World Was Ending",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "If The World Was Ending  ft. Julia Michaels"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796781958,
-    "listened_at": 1796766465,
-    "recording_msid": "62264285-3799-4993-8292-68993a5082af",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "5a85c140-dcf9-4dd2-b2c8-aff0471549f3",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Sam Smith",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5a85c140-dcf9-4dd2-b2c8-aff0471549f3"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Sam Smith",
-            "artist_mbid": "5a85c140-dcf9-4dd2-b2c8-aff0471549f3",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 7737127305,
-        "caa_release_mbid": "62b21290-3097-4931-94cf-f3b5d4e09c78",
-        "recording_mbid": "e4c0494d-5ab6-479a-a527-cfdc41f7c595",
-        "recording_name": "Stay With Me",
-        "release_group_mbid": "c8d660d1-4181-4a5b-9507-346970dffe96",
-        "release_mbid": "003b2d0a-2c85-43f2-bc69-c5587daef8d3",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/78282330"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=cN5cEcXRUkM"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/29583011"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/5Nm9ERjJZ5oyfXZTECKmRt"
-          },
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/gb/song/1440837890"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/gb/song/1440837890"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://www.beatport.com/track/stay-with-me/21792951"
-          }
-        ]
-      },
-      "track_name": "Stay with Me"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796766231,
-    "recording_msid": "d7d574ef-a101-4950-988f-24399d565a18",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-        "lastfm_track_mbid": "171dd20c-4b67-4ed3-8233-dbe8130fa30e",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "55a6afc2-42bb-448b-af59-4ac5852af811",
-        "recording_name": "A Little Bit Yours",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "A Little Bit Yours"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796765867,
-    "recording_msid": "07cbcc13-2ada-4d00-ab94-acab2f3be279",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "526aab94-697f-44a9-b630-41d1c0505953",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Lewis Capaldi",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "526aab94-697f-44a9-b630-41d1c0505953"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Lewis Capaldi",
-            "artist_mbid": "526aab94-697f-44a9-b630-41d1c0505953",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 43139610019,
-        "caa_release_mbid": "ed8f2af5-2355-4fe8-a5d3-d4b6f63e23b2",
-        "recording_mbid": "cc95aec7-4a2e-4b66-bf41-e60f3bff1378",
-        "recording_name": "Someone You Loved",
-        "release_group_mbid": "f1849099-2dfa-42b8-a3fc-a8248938578f",
-        "release_mbid": "178ff579-c9b8-4688-b434-d0c90ef4edf0",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/1229101402"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=pRIZohFFOMo"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/5HqCqTiI4cRN96yAo8GKc3"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/3cw1VoPVHSUAwwnhiUr4pK"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/122558468"
-          }
-        ]
-      },
-      "track_name": "Someone You Loved"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796765612,
-    "recording_msid": "df48ce20-7668-42a8-983b-216a99cd76df",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_track_mbid": "af67c81b-23ad-435b-9821-e8abd3eec514",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Ruth B.",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "fa44d136-fa40-4187-b522-8e262b41ac7a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Ruth B.",
-            "artist_mbid": "fa44d136-fa40-4187-b522-8e262b41ac7a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 23743264497,
-        "caa_release_mbid": "59cb2c9a-7817-489d-a6a2-d2d63332c538",
-        "recording_mbid": "00698595-281c-4bec-a1e2-cf6d3c9fc780",
-        "recording_name": "Dandelions",
-        "release_group_mbid": "f3df0985-42c6-4144-bada-edaad2c5ce09",
-        "release_mbid": "59cb2c9a-7817-489d-a6a2-d2d63332c538",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/353004634"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/7jceoahNKxJTJsoLPC27UZ"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/2717936512"
-          }
-        ]
-      },
-      "track_name": "Dandelions"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796765306,
-    "recording_msid": "6344cb9b-af76-469d-9699-260fc530e234",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "c0ef2ba5-a7b7-40ea-bd27-30acccfcac11",
-        "lastfm_track_mbid": "a087c4ea-09bf-45f4-8989-15aaef1c7709",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Lauv",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "c0ef2ba5-a7b7-40ea-bd27-30acccfcac11"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Lauv",
-            "artist_mbid": "c0ef2ba5-a7b7-40ea-bd27-30acccfcac11",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 16962764382,
-        "caa_release_mbid": "dfcb9b3f-d4bd-47d0-80fa-7e73a1a2e51f",
-        "recording_mbid": "e57b8f59-89f2-457d-9000-90b6da176b54",
-        "recording_name": "Breathe",
-        "release_group_mbid": "65e12ae1-48ee-427d-b183-669dcd0dfeb2",
-        "release_mbid": "dfcb9b3f-d4bd-47d0-80fa-7e73a1a2e51f"
-      },
-      "track_name": "Breathe"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796765090,
-    "recording_msid": "196c426e-8d6a-46b0-b481-e23fe7bd6e35",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Selena Gomez",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Selena Gomez",
-            "artist_mbid": "e4bc69e2-a064-4f93-ada1-f7f209cc1cc3",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 25892630194,
-        "caa_release_mbid": "10750aef-88e3-47fd-a2e3-468ae1fbfca9",
-        "recording_mbid": "87370e5e-be85-4708-94dd-389a2b471ada",
-        "recording_name": "Lose You to Love Me",
-        "release_group_mbid": "c4bb9940-e53e-4d5c-a19c-dab81e0f9687",
-        "release_mbid": "fc76e070-a438-454b-9f16-6d8bc21af03b",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/4PjJG9YVs3aqHHS7hzkBJp"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/182111343"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://open.qobuz.com/track/121151329"
-          },
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/us/song/1566452392"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/2IHWcqr3ew9J8erWpoVhod"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://deezer.com/track/1365974852"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/1229101122"
-          },
-          {
-            "type": "streaming",
-            "url": "https://open.qobuz.com/track/121151329"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/183287817"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=WlA99PPNTik"
-          }
-        ]
-      },
-      "track_name": "Lose You to Love Me"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796764902,
-    "recording_msid": "11a0e60a-09fc-4c08-aba5-0da8648a47ed",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
-        "lastfm_track_mbid": "ba7a88da-f864-4ead-9a63-36f92d10de46",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Billie Eilish",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "f4abc0b5-3f7a-4eff-8f78-ac078dbce533"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Billie Eilish",
-            "artist_mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 22215152113,
-        "caa_release_mbid": "84ad6fdf-491a-4c33-9fba-b684c9063e37",
-        "recording_mbid": "ba7a88da-f864-4ead-9a63-36f92d10de46",
-        "recording_name": "when the party’s over",
-        "release_group_mbid": "72375978-a9a1-4254-b957-85565c716b7e",
-        "release_mbid": "c784f470-f998-4806-b9b7-36b54c2d0003"
-      },
-      "track_name": "when the party's over"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796764627,
-    "recording_msid": "7c752be7-f5a3-45ae-a38a-0690265c37e5",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_track_mbid": "61c04242-df00-499d-bf55-503ecc5e631f",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Aurora",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "484a4e90-6899-4e4b-a948-a2255d365340"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "AURORA",
-            "artist_mbid": "484a4e90-6899-4e4b-a948-a2255d365340",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 34037137343,
-        "caa_release_mbid": "b786bc27-0767-476b-a5da-6e24c8423c69",
-        "recording_mbid": "61c04242-df00-499d-bf55-503ecc5e631f",
-        "recording_name": "Runaway",
-        "release_group_mbid": "59f6afa7-b6c7-4120-b16e-f0a7d6360da9",
-        "release_mbid": "488b34a0-648e-49c1-80e9-c39a07996338",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/77618391"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/6HdcHpxliVwAemhWbURlNb"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/64147323"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/77618365"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/jp/song/1440827193"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/4rXsapBjwYiYffFPW7G4zr"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/130892874"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=BRpS93I8_Jk"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/gb/song/1443162461"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/57745849"
-          },
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/jp/song/1440827193"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/1v1oIWf2Xgh54kIWuKsDf6"
-          }
-        ]
-      },
-      "track_name": "Runaway"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796763955,
-    "recording_msid": "383718ad-7ead-4808-b773-4ac1c836a7dc",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
-        "lastfm_track_mbid": "e11eefce-4eca-4e0c-b1b7-f9cf65263194",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Olivia Rodrigo",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Olivia Rodrigo",
-            "artist_mbid": "6925db17-f35e-42f3-a4eb-84ee6bf5d4b0",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 32201040812,
-        "caa_release_mbid": "6dd75bce-0194-4737-810c-d389689b4759",
-        "recording_mbid": "b5f3c969-1a8b-4bd4-ae48-ab5ebfb13774",
-        "recording_name": "deja vu",
-        "release_group_mbid": "2ae2e504-7116-4b4f-b632-9748bb18ccd2",
-        "release_mbid": "4d91d37f-54dd-4f87-aeb9-891213e60fb8",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=pHw5jgsE_pY"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/us/song/1560735548"
-          },
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/us/song/1560735548"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/6HU7h9RYOaPRFeh0R3UeAr"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/1378342612"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/184786873"
-          }
-        ]
-      },
-      "track_name": "deja vu"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796763586,
-    "recording_msid": "081bdcec-c637-4748-aae8-9b0c5557f3df",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "7c158ea8-c0aa-410e-bdc1-20bba9759577",
-        "lastfm_track_mbid": "013b757c-a811-3d5f-bd2c-ace958306ec1",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "The Cinematic Orchestra",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "7c158ea8-c0aa-410e-bdc1-20bba9759577"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "The Cinematic Orchestra",
-            "artist_mbid": "7c158ea8-c0aa-410e-bdc1-20bba9759577",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 15740284371,
-        "caa_release_mbid": "2e2918b1-8a14-36cc-95a8-fd663e45035f",
-        "recording_mbid": "17f99dee-938e-4afd-bd13-e279339cdb08",
-        "recording_name": "To Build a Home",
-        "release_group_mbid": "31097baf-d4d2-3d2a-b332-8c2718b615fd",
-        "release_mbid": "a713e741-3996-45f2-b2d0-04dedf4312f2",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://www.youtube.com/watch?v=oUFJJNQGwhk"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/54KFQB6N4pn926IUUYZGzK"
-          }
-        ]
-      },
-      "track_name": "To Build a Home"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796763375,
-    "recording_msid": "b42e0dec-1897-4a63-83ea-5f17bd144750",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "39b67b8b-d237-4df9-b1a6-7cf4cf749b36",
-        "lastfm_track_mbid": "613647d8-b51f-4ad1-af69-94a7d70b9c0f",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "David Kushner",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "684e2403-8dc3-468c-8d4f-c1ee01fb6cd6"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "David Kushner",
-            "artist_mbid": "684e2403-8dc3-468c-8d4f-c1ee01fb6cd6",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 39314674590,
-        "caa_release_mbid": "8e44a175-2ee7-4edb-9eea-e7623f70bb14",
-        "recording_mbid": "613647d8-b51f-4ad1-af69-94a7d70b9c0f",
-        "recording_name": "Daylight",
-        "release_group_mbid": "1e51fb61-7092-4f75-96eb-a18b3a86c9b0",
-        "release_mbid": "418cc22a-561e-485b-b4d2-2d1aa5b1c400",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/us/song/1796004433"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/3231101751"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/us/song/1796004433"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/417594671"
-          }
-        ]
-      },
-      "track_name": "Daylight"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796763039,
-    "recording_msid": "34d83f3f-9242-43ce-8493-773fe44d1655",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "51c76d97-0635-433c-b26d-66beb81657f8",
-        "lastfm_track_mbid": "20b0cbf8-12bd-4b69-a089-de2994b5a6d5",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Lord Huron",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "51c76d97-0635-433c-b26d-66beb81657f8"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Lord Huron",
-            "artist_mbid": "51c76d97-0635-433c-b26d-66beb81657f8",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 42580275735,
-        "caa_release_mbid": "05bbbba9-1ddf-401b-a41c-3d0a8dc805bd",
-        "recording_mbid": "3d3342ea-8c03-4fb9-976f-eb151bd68365",
-        "recording_name": "The Night We Met",
-        "release_group_mbid": "7c4e9b88-1f66-4805-bf75-0300d2d3549d",
-        "release_mbid": "a70595b9-af62-4a3e-b309-9e123170f9da"
-      },
-      "track_name": "The Night We Met"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796762808,
-    "recording_msid": "8a4d1544-bf9a-4d11-b5dd-863db6611e8e",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "A Great Big World, Christina Aguilera",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "6958e806-1e14-4844-a0a7-07a27756aa0f",
-          "b202beb7-99bd-47e7-8b72-195c8d72ebdd"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "A Great Big World",
-            "artist_mbid": "6958e806-1e14-4844-a0a7-07a27756aa0f",
-            "join_phrase": " & "
-          },
-          {
-            "artist_credit_name": "Christina Aguilera",
-            "artist_mbid": "b202beb7-99bd-47e7-8b72-195c8d72ebdd",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 12353102350,
-        "caa_release_mbid": "5e82cd92-11c8-47bb-a793-f12273eed7f9",
-        "recording_mbid": "c362ddbb-fc98-413b-b2d4-985099c2e497",
-        "recording_name": "Say Something",
-        "release_group_mbid": "63f697ae-126b-4776-8ac9-0e550e996f5f",
-        "release_mbid": "ac04d3f9-567e-4804-99b5-aaab5d1052d6"
-      },
-      "track_name": "Say Something"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796762548,
-    "recording_msid": "3149ef67-0f88-47bb-951d-5a7deb1f4310",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "6a997121-0919-482b-a91b-c6fe1b55a4b9",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "James Bay",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "6a997121-0919-482b-a91b-c6fe1b55a4b9"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "James Bay",
-            "artist_mbid": "6a997121-0919-482b-a91b-c6fe1b55a4b9",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 32923393386,
-        "caa_release_mbid": "e4f285d8-6320-448e-8a4e-67db0e79938d",
-        "recording_mbid": "824c5bc7-3fd5-4452-91e8-fdc2f1e73a1a",
-        "recording_name": "Let It Go",
-        "release_group_mbid": "0c9ba25a-cffa-4042-bb34-44bda3b08d1d",
-        "release_mbid": "d7e18ab3-97a2-4c71-9955-2b0370235b3e",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=PbRhlzlDz3o"
-          },
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/gb/song/1440841927"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/1229101652"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/182111401"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/280426271"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/2179352727"
-          },
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/us/song/1440840292"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/1v9g6sd6ku9HdP1gULbSp1"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/001I1PVhXtm9XDIOQ4fRTD"
-          }
-        ]
-      },
-      "track_name": "Let It Go"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796762369,
-    "recording_msid": "2bb7a387-eb9a-4010-b9d2-4fa8fc2c9268",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "e1d30dc5-9096-4706-95dc-486b2ab52a89",
-        "lastfm_track_mbid": "15940f64-769a-4d85-84d6-52ae37569d37",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Chord Overstreet",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "e1d30dc5-9096-4706-95dc-486b2ab52a89"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Chord Overstreet",
-            "artist_mbid": "e1d30dc5-9096-4706-95dc-486b2ab52a89",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 37926739800,
-        "caa_release_mbid": "c61e99e1-8309-4f06-aaf1-77a5652ae78e",
-        "recording_mbid": "76917913-23bc-479f-8c29-6f7aa5160f18",
-        "recording_name": "Hold On (acoustic)",
-        "release_group_mbid": "542182c0-d470-4f87-a0ce-1705afa25514",
-        "release_mbid": "c61e99e1-8309-4f06-aaf1-77a5652ae78e"
-      },
-      "track_name": "Hold On (acoustic)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796762157,
-    "recording_msid": "285540d0-a011-43f7-a3cc-8f9c44bd7907",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "68fdc9cc-1094-48bb-942f-66492343e41c",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Calum Scott",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "68fdc9cc-1094-48bb-942f-66492343e41c"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Calum Scott",
-            "artist_mbid": "68fdc9cc-1094-48bb-942f-66492343e41c",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 21276683444,
-        "caa_release_mbid": "a3e5950f-6c1d-4838-aa33-50e64bc2ee14",
-        "recording_mbid": "1291edb5-97d4-4893-8baa-da7c4c542377",
-        "recording_name": "Dancing on My Own",
-        "release_group_mbid": "59c1aed6-65be-4d95-8d9e-bdfc14f3903c",
-        "release_mbid": "c34d0c8b-330f-4a16-84a7-41d87a931cf1",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/1229101202"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=pZs86eJOICg"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/182111352"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://www.youtube.com/watch?v=q31tGyBJhRY"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/2BOqDYLOJBiMOXShCV1neZ"
-          }
-        ]
-      },
-      "track_name": "Dancing on My Own"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796762015,
-    "recording_msid": "16df360f-fcf4-4f95-a54b-ed0d09db7124",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe & Julia Michaels",
-      "track_name": "If The World Was Ending (VMA Performance)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796761803,
-    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-          "4757df70-6c3e-46b8-99c0-a68644595c9a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": " feat. "
-          },
-          {
-            "artist_credit_name": "Julia Michaels",
-            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
-        "recording_name": "If the World Was Ending",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "If The World Was Ending  ft. Julia Michaels"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796761153,
-    "recording_msid": "3068e933-29df-4f9f-9e12-f95eb55e9979",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Sam Smith - Fire On Fire (From",
-      "track_name": "Watership Down"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796760950,
-    "recording_msid": "5a232aaa-1c3a-49d2-bde6-4b66976ec3f1",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "e1d30dc5-9096-4706-95dc-486b2ab52a89",
-        "lastfm_track_mbid": "211e1c75-9025-491e-be8e-f8037a80d525",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Chord Overstreet",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "e1d30dc5-9096-4706-95dc-486b2ab52a89"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Chord Overstreet",
-            "artist_mbid": "e1d30dc5-9096-4706-95dc-486b2ab52a89",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 15853364751,
-        "caa_release_mbid": "ca1e72bf-01bd-4345-a555-8bc23abc9868",
-        "recording_mbid": "cfefd1ec-ea03-428a-809b-983335ff19a4",
-        "recording_name": "Hold On",
-        "release_group_mbid": "8463f922-5e95-42ae-bab9-7b00d9f07e7f",
-        "release_mbid": "ca1e72bf-01bd-4345-a555-8bc23abc9868",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=6XRZF7bvs9U"
-          }
-        ]
-      },
-      "track_name": "Hold On"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796760719,
-    "recording_msid": "8a4d1544-bf9a-4d11-b5dd-863db6611e8e",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "A Great Big World, Christina Aguilera",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "6958e806-1e14-4844-a0a7-07a27756aa0f",
-          "b202beb7-99bd-47e7-8b72-195c8d72ebdd"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "A Great Big World",
-            "artist_mbid": "6958e806-1e14-4844-a0a7-07a27756aa0f",
-            "join_phrase": " & "
-          },
-          {
-            "artist_credit_name": "Christina Aguilera",
-            "artist_mbid": "b202beb7-99bd-47e7-8b72-195c8d72ebdd",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 12353102350,
-        "caa_release_mbid": "5e82cd92-11c8-47bb-a793-f12273eed7f9",
-        "recording_mbid": "c362ddbb-fc98-413b-b2d4-985099c2e497",
-        "recording_name": "Say Something",
-        "release_group_mbid": "63f697ae-126b-4776-8ac9-0e550e996f5f",
-        "release_mbid": "ac04d3f9-567e-4804-99b5-aaab5d1052d6"
-      },
-      "track_name": "Say Something"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796760350,
-    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-          "4757df70-6c3e-46b8-99c0-a68644595c9a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": " feat. "
-          },
-          {
-            "artist_credit_name": "Julia Michaels",
-            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
-        "recording_name": "If the World Was Ending",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "If The World Was Ending  ft. Julia Michaels"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796759035,
-    "recording_msid": "a0da452a-239c-4528-b7d3-ef156300b77e",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Business Playbook That Worked Yesterday Will Fail Tomorrow",
-      "track_name": "Varun Jha"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796758647,
-    "recording_msid": "07cbcc13-2ada-4d00-ab94-acab2f3be279",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "526aab94-697f-44a9-b630-41d1c0505953",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Lewis Capaldi",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "526aab94-697f-44a9-b630-41d1c0505953"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Lewis Capaldi",
-            "artist_mbid": "526aab94-697f-44a9-b630-41d1c0505953",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 43139610019,
-        "caa_release_mbid": "ed8f2af5-2355-4fe8-a5d3-d4b6f63e23b2",
-        "recording_mbid": "cc95aec7-4a2e-4b66-bf41-e60f3bff1378",
-        "recording_name": "Someone You Loved",
-        "release_group_mbid": "f1849099-2dfa-42b8-a3fc-a8248938578f",
-        "release_mbid": "178ff579-c9b8-4688-b434-d0c90ef4edf0",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://www.deezer.com/track/1229101402"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=pRIZohFFOMo"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/5HqCqTiI4cRN96yAo8GKc3"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/3cw1VoPVHSUAwwnhiUr4pK"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/122558468"
-          }
-        ]
-      },
-      "track_name": "Someone You Loved"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796758397,
-    "recording_msid": "3068e933-29df-4f9f-9e12-f95eb55e9979",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Sam Smith - Fire On Fire (From",
-      "track_name": "Watership Down"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796758205,
-    "recording_msid": "cef6f41f-2491-4447-9808-af63832fd432",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Gracie Abrams",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "f7441bc7-d7de-4813-a2fc-31a4033d396d"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Gracie Abrams",
-            "artist_mbid": "f7441bc7-d7de-4813-a2fc-31a4033d396d",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 40667430743,
-        "caa_release_mbid": "00bcc2c0-8171-47f7-80f9-03a2952e2dd2",
-        "recording_mbid": "a6ff57e9-5ba8-4a32-8ac3-e5e8c42796dc",
-        "recording_name": "That’s So True",
-        "release_group_mbid": "b6923fdb-2f07-49f0-9adc-3dc2275af0da",
-        "release_mbid": "3f82a087-2dac-4aa6-904a-67a3e68921f5",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/393536993"
-          }
-        ]
-      },
-      "track_name": "That’s So True (Apple Music Live 2025)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796757974,
-    "recording_msid": "088a04da-3dbc-4d2b-9885-16bcd933b657",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "b7d92248-97e3-4450-8057-6fe06738f735",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Shawn Mendes",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "b7d92248-97e3-4450-8057-6fe06738f735"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Shawn Mendes",
-            "artist_mbid": "b7d92248-97e3-4450-8057-6fe06738f735",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 14789013576,
-        "caa_release_mbid": "e22e7a3e-a5b3-4c03-9a83-74139bbe6403",
-        "recording_mbid": "2445f788-914f-4893-9a6d-5de91d7db4f9",
-        "recording_name": "Treat You Better",
-        "release_group_mbid": "3d59017f-bb26-4095-8a78-c9d372cc64f4",
-        "release_mbid": "ef33a00d-356d-4ac0-8237-29ffac02a2a1",
-        "url_rels": [
-          {
-            "type": "free streaming",
-            "url": "https://music.youtube.com/watch?v=qSay_8xzijg"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/4bpQqWyEPdWJu2qmYGpXs4"
-          }
-        ]
-      },
-      "track_name": "Treat You Better"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796757763,
-    "recording_msid": "052f259d-2fdc-4e1c-a594-ff71e28bbd91",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "JP Saxe",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-          "4757df70-6c3e-46b8-99c0-a68644595c9a"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "JP Saxe",
-            "artist_mbid": "5d27a55a-5731-4ef5-a3ad-d5b44251db0f",
-            "join_phrase": " feat. "
-          },
-          {
-            "artist_credit_name": "Julia Michaels",
-            "artist_mbid": "4757df70-6c3e-46b8-99c0-a68644595c9a",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 29782540506,
-        "caa_release_mbid": "3e5292bd-feff-4e0f-904b-80a04fe26c2b",
-        "recording_mbid": "e1dfe4f5-3769-4f1a-95c9-60d0bcbc7ae3",
-        "recording_name": "If the World Was Ending",
-        "release_group_mbid": "62019476-1791-4da4-8c40-c8659e70849e",
-        "release_mbid": "ab03c444-17d4-4ba0-8735-81300f8c83f9"
-      },
-      "track_name": "If The World Was Ending  ft. Julia Michaels"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796757006,
-    "recording_msid": "9242a44e-cfc9-4b6b-8226-0b165af53d63",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Slander",
-      "track_name": "LOVE IS GONE FT. DYLAN MATTHEW (ACOUSTIC)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796756776,
-    "recording_msid": "8a4d1544-bf9a-4d11-b5dd-863db6611e8e",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "A Great Big World, Christina Aguilera",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "6958e806-1e14-4844-a0a7-07a27756aa0f",
-          "b202beb7-99bd-47e7-8b72-195c8d72ebdd"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "A Great Big World",
-            "artist_mbid": "6958e806-1e14-4844-a0a7-07a27756aa0f",
-            "join_phrase": " & "
-          },
-          {
-            "artist_credit_name": "Christina Aguilera",
-            "artist_mbid": "b202beb7-99bd-47e7-8b72-195c8d72ebdd",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 12353102350,
-        "caa_release_mbid": "5e82cd92-11c8-47bb-a793-f12273eed7f9",
-        "recording_mbid": "c362ddbb-fc98-413b-b2d4-985099c2e497",
-        "recording_name": "Say Something",
-        "release_group_mbid": "63f697ae-126b-4776-8ac9-0e550e996f5f",
-        "release_mbid": "ac04d3f9-567e-4804-99b5-aaab5d1052d6"
-      },
-      "track_name": "Say Something"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796756530,
-    "recording_msid": "0194979e-b261-4d34-9f4f-37cf4b83b770",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Intro & Wonder (Live On The Tonight Show Starring Jimmy Fallon",
-      "track_name": "The Wonder Residency Pt I / 2020)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796756311,
-    "recording_msid": "fa4859a9-5cab-4fc9-92e6-e5215337636c",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Shawn Mendes",
-      "track_name": "If The World Was Ending (JP Saxe and Julia Michaels Cover)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796756110,
-    "recording_msid": "2326649e-9387-434c-bb8a-c25ed168610d",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Ariana Grande",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Ariana Grande",
-            "artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 38238639635,
-        "caa_release_mbid": "b698a00e-bcef-4a1d-a243-c6d7940890b1",
-        "recording_mbid": "b6587011-5a7c-4664-82ad-7a6368f4bd99",
-        "recording_name": "we can’t be friends (wait for your love)",
-        "release_group_mbid": "fb992c06-9807-4ffd-90d8-115db5d513f6",
-        "release_mbid": "25fbbcd9-09f2-4e8f-be96-7eb154ada19d",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/us/song/1806193874"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/us/song/1806193874"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/427822363"
-          }
-        ]
-      },
-      "track_name": "we can’t be friends (wait for your love)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796755759,
-    "recording_msid": "fa4859a9-5cab-4fc9-92e6-e5215337636c",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Shawn Mendes",
-      "track_name": "If The World Was Ending (JP Saxe and Julia Michaels Cover)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796754773,
-    "recording_msid": "fa4859a9-5cab-4fc9-92e6-e5215337636c",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Shawn Mendes",
-      "track_name": "If The World Was Ending (JP Saxe and Julia Michaels Cover)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796749491,
-    "recording_msid": "fa4859a9-5cab-4fc9-92e6-e5215337636c",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Shawn Mendes",
-      "track_name": "If The World Was Ending (JP Saxe and Julia Michaels Cover)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796748394,
-    "recording_msid": "7a3b6831-3f07-4cf6-bb59-8c80ee752c98",
-    "track_metadata": {
-      "additional_info": {
-        "lastfm_artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
-        "lastfm_track_mbid": "dbcd4e85-8bff-4eb8-b370-208d3eb161d4",
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Ariana Grande",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Ariana Grande",
-            "artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 44987904469,
-        "caa_release_mbid": "66d00f88-eb27-4e0f-bf33-fd8fa4a3d459",
-        "recording_mbid": "ac849ae0-384b-4f6d-bbd1-cc1fdf42f6e7",
-        "recording_name": "hate that i made you love me",
-        "release_group_mbid": "2b8f453f-ffd6-4860-8742-7cff1c2feae3",
-        "release_mbid": "75089e5c-9055-431f-8eea-0f0b336b14f0",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/547190887"
-          },
-          {
-            "type": "streaming",
-            "url": "https://open.qobuz.com/track/440099030"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://open.qobuz.com/track/440099030"
-          },
-          {
-            "type": "free streaming",
-            "url": "https://open.spotify.com/track/3iy2QuCtCzpWnR6tia39AB"
-          }
-        ]
-      },
-      "track_name": "hate that i made you love me"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796748187,
-    "recording_msid": "2326649e-9387-434c-bb8a-c25ed168610d",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Ariana Grande",
-      "mbid_mapping": {
-        "artist_mbids": [
-          "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387"
-        ],
-        "artists": [
-          {
-            "artist_credit_name": "Ariana Grande",
-            "artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
-            "join_phrase": ""
-          }
-        ],
-        "caa_id": 38238639635,
-        "caa_release_mbid": "b698a00e-bcef-4a1d-a243-c6d7940890b1",
-        "recording_mbid": "b6587011-5a7c-4664-82ad-7a6368f4bd99",
-        "recording_name": "we can’t be friends (wait for your love)",
-        "release_group_mbid": "fb992c06-9807-4ffd-90d8-115db5d513f6",
-        "release_mbid": "25fbbcd9-09f2-4e8f-be96-7eb154ada19d",
-        "url_rels": [
-          {
-            "type": "streaming",
-            "url": "https://music.apple.com/us/song/1806193874"
-          },
-          {
-            "type": "purchase for download",
-            "url": "https://music.apple.com/us/song/1806193874"
-          },
-          {
-            "type": "streaming",
-            "url": "https://tidal.com/track/427822363"
-          }
-        ]
-      },
-      "track_name": "we can’t be friends (wait for your love)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796747968,
-    "recording_msid": "fa4859a9-5cab-4fc9-92e6-e5215337636c",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Shawn Mendes",
-      "track_name": "If The World Was Ending (JP Saxe and Julia Michaels Cover)"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796738003,
-    "recording_msid": "08396ca4-7417-4404-9caa-8cc8ce6898a1",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "How & When to Harvest Peanuts",
-      "track_name": "Using Peanut Plants for Soil Nutrients"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796737636,
-    "recording_msid": "e051b30c-bd7b-4143-9f0b-a4ad8702877a",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Brilliant idea",
-      "track_name": "How to Grow Peanuts at Home"
-    },
-    "user_name": "chirag127"
-  },
-  {
-    "inserted_at": 1796766434,
-    "listened_at": 1796737237,
-    "recording_msid": "8d728955-3352-4ec4-9352-c66df565c5de",
-    "track_metadata": {
-      "additional_info": {
-        "submission_client": "ListenBrainz lastfm importer v2"
-      },
-      "artist_name": "Planting & Growing Peanuts",
-      "track_name": "Easy How To"
     },
     "user_name": "chirag127"
   }

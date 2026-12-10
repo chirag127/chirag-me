@@ -1,22 +1,5 @@
 [
   {
-    "id": 456,
-    "tmdb_id": 456,
-    "type": "tv",
-    "title": "The Simpsons",
-    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-    "rating": 8,
-    "votes": 11234,
-    "release": "1989-12-17",
-    "genres": [
-      16,
-      35
-    ],
-    "popularity": 1052.0121
-  },
-  {
     "id": 22980,
     "tmdb_id": 22980,
     "type": "tv",
@@ -31,24 +14,24 @@
       10767,
       35
     ],
-    "popularity": 928.9752
+    "popularity": 906.8013
   },
   {
-    "id": 2224,
-    "tmdb_id": 2224,
+    "id": 456,
+    "tmdb_id": 456,
     "type": "tv",
-    "title": "The Daily Show",
-    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
-    "rating": 6.428,
-    "votes": 686,
-    "release": "1996-07-22",
+    "title": "The Simpsons",
+    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+    "rating": 8,
+    "votes": 11236,
+    "release": "1989-12-17",
     "genres": [
-      10763,
+      16,
       35
     ],
-    "popularity": 596.5499
+    "popularity": 880.2984
   },
   {
     "id": 33238,
@@ -65,23 +48,24 @@
       35,
       10764
     ],
-    "popularity": 668.6046
+    "popularity": 752.4467
   },
   {
-    "id": 81723,
-    "tmdb_id": 81723,
+    "id": 2224,
+    "tmdb_id": 2224,
     "type": "tv",
-    "title": "The Gilded Age",
-    "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
-    "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-    "rating": 7.7,
-    "votes": 315,
-    "release": "2022-01-24",
+    "title": "The Daily Show",
+    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
+    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+    "rating": 6.428,
+    "votes": 686,
+    "release": "1996-07-22",
     "genres": [
-      18
+      10763,
+      35
     ],
-    "popularity": 450.6383
+    "popularity": 592.1083
   },
   {
     "id": 65733,
@@ -102,7 +86,7 @@
       10762,
       10751
     ],
-    "popularity": 587.7315
+    "popularity": 574.4076
   },
   {
     "id": 61818,
@@ -119,7 +103,7 @@
       10767,
       35
     ],
-    "popularity": 589.72
+    "popularity": 554.3144
   },
   {
     "id": 206559,
@@ -135,25 +119,7 @@
     "genres": [
       10766
     ],
-    "popularity": 476.574
-  },
-  {
-    "id": 72879,
-    "tmdb_id": 72879,
-    "type": "tv",
-    "title": "Tomorrow Is Ours",
-    "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
-    "poster": "https://image.tmdb.org/t/p/w342/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
-    "rating": 6.2,
-    "votes": 77,
-    "release": "2017-07-17",
-    "genres": [
-      80,
-      18,
-      10766
-    ],
-    "popularity": 405.0281
+    "popularity": 492.7574
   },
   {
     "id": 11890,
@@ -169,7 +135,23 @@
     "genres": [
       10766
     ],
-    "popularity": 461.6298
+    "popularity": 462.5905
+  },
+  {
+    "id": 291,
+    "tmdb_id": 291,
+    "type": "tv",
+    "title": "Coronation Street",
+    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
+    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg",
+    "rating": 5.3,
+    "votes": 122,
+    "release": "1960-12-09",
+    "genres": [
+      10766
+    ],
+    "popularity": 388.3137
   },
   {
     "id": 2661,
@@ -187,39 +169,25 @@
       10765,
       18
     ],
-    "popularity": 400.4909
+    "popularity": 377.3629
   },
   {
-    "id": 65270,
-    "tmdb_id": 65270,
+    "id": 72879,
+    "tmdb_id": 72879,
     "type": "tv",
-    "title": "Radio Star",
-    "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
-    "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg",
-    "rating": 5.3,
-    "votes": 7,
-    "release": "2007-05-30",
+    "title": "Tomorrow Is Ours",
+    "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
+    "poster": "https://image.tmdb.org/t/p/w342/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
+    "rating": 6.2,
+    "votes": 77,
+    "release": "2017-07-17",
     "genres": [
-      10767
-    ],
-    "popularity": 355.7427
-  },
-  {
-    "id": 291,
-    "tmdb_id": 291,
-    "type": "tv",
-    "title": "Coronation Street",
-    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg",
-    "rating": 5.3,
-    "votes": 122,
-    "release": "1960-12-09",
-    "genres": [
+      80,
+      18,
       10766
     ],
-    "popularity": 374.6534
+    "popularity": 373.284
   },
   {
     "id": 4656,
@@ -235,24 +203,7 @@
     "genres": [
       10764
     ],
-    "popularity": 380.7146
-  },
-  {
-    "id": 70672,
-    "tmdb_id": 70672,
-    "type": "tv",
-    "title": "Men on a Mission",
-    "overview": "Male celebs play make-believe as high schoolers, welcoming star transfer students every week and engaging in battles of witty humor and slapstick.",
-    "poster": "https://image.tmdb.org/t/p/w342/2jIi55JtYKJTL1km8qHMuUilOWo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/a8a8z4aJr40zYgRMfmSESppX2eO.jpg",
-    "rating": 7.295,
-    "votes": 44,
-    "release": "2015-12-05",
-    "genres": [
-      10764,
-      35
-    ],
-    "popularity": 352.0052
+    "popularity": 368.782
   },
   {
     "id": 81329,
@@ -268,23 +219,24 @@
     "genres": [
       10766
     ],
-    "popularity": 340.7591
+    "popularity": 331.584
   },
   {
-    "id": 37678,
-    "tmdb_id": 37678,
+    "id": 57775,
+    "tmdb_id": 57775,
     "type": "tv",
-    "title": "The Voice",
-    "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
-    "poster": "https://image.tmdb.org/t/p/w342/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-    "rating": 5.85,
-    "votes": 237,
-    "release": "2011-04-26",
+    "title": "Chibi Maruko-chan",
+    "overview": "Meet Maruko, a sweet schoolgirl with a hefty dose of curiosity (and occasional laziness!). She sails through life in a cozy town alongside her loving parents, grandparents, and sister. Maruko has a band of loyal friends, including her closest pal, Tama-chan, but her playful and doting grandpa is at the heart of it all. Life is never dull in this charming series.",
+    "poster": "https://image.tmdb.org/t/p/w342/bfn54AAMuh47IFqeoco0jgeVH1a.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vuajwjep1FxphPhMEWKv4bfrCnf.jpg",
+    "rating": 7.704,
+    "votes": 27,
+    "release": "1990-01-07",
     "genres": [
-      10764
+      16,
+      35
     ],
-    "popularity": 262.9424
+    "popularity": 331.458
   },
   {
     "id": 1871,
@@ -302,7 +254,56 @@
       18,
       80
     ],
-    "popularity": 323.576
+    "popularity": 322.4777
+  },
+  {
+    "id": 65270,
+    "tmdb_id": 65270,
+    "type": "tv",
+    "title": "Radio Star",
+    "overview": "“Radio Star” is a South Korean music talk show where the guests and hosts talk openly and intimately about their lives, their pasts and their work. It is part of Munhwa Broadcasting Corporation's \"Golden Fishery\" programming block.",
+    "poster": "https://image.tmdb.org/t/p/w342/uRUZDsvUfIP3JUEgOC8ReBlQQUU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kCd0rmnNwCd3sgupO9DqSi9aHa0.jpg",
+    "rating": 5.3,
+    "votes": 7,
+    "release": "2007-05-30",
+    "genres": [
+      10767
+    ],
+    "popularity": 314.5446
+  },
+  {
+    "id": 70672,
+    "tmdb_id": 70672,
+    "type": "tv",
+    "title": "Men on a Mission",
+    "overview": "Male celebs play make-believe as high schoolers, welcoming star transfer students every week and engaging in battles of witty humor and slapstick.",
+    "poster": "https://image.tmdb.org/t/p/w342/2jIi55JtYKJTL1km8qHMuUilOWo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/a8a8z4aJr40zYgRMfmSESppX2eO.jpg",
+    "rating": 7.3,
+    "votes": 44,
+    "release": "2015-12-05",
+    "genres": [
+      10764,
+      35
+    ],
+    "popularity": 309.371
+  },
+  {
+    "id": 2221,
+    "tmdb_id": 2221,
+    "type": "tv",
+    "title": "The View",
+    "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are all part of The View.",
+    "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
+    "rating": 4.275,
+    "votes": 120,
+    "release": "1997-08-11",
+    "genres": [
+      10767
+    ],
+    "popularity": 277.8142
   },
   {
     "id": 2912,
@@ -319,22 +320,23 @@
       10764,
       10751
     ],
-    "popularity": 282.1756
+    "popularity": 274.0044
   },
   {
-    "id": 65282,
-    "tmdb_id": 65282,
+    "id": 112470,
+    "tmdb_id": 112470,
     "type": "tv",
-    "title": "Home Alone",
-    "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
-    "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
-    "rating": 7.2,
-    "votes": 19,
-    "release": "2013-03-22",
+    "title": "Ici tout commence",
+    "overview": "This television drama series is centered around the prestigious culinary school of renowned chef Auguste Armand. The show follows the lives of students and staff as they navigate the challenges and pressures of the culinary world—delving into their personal and professional lives, revealing secrets, rivalries, and complex relationships.",
+    "poster": "https://image.tmdb.org/t/p/w342/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg",
+    "rating": 6.8,
+    "votes": 93,
+    "release": "2020-11-02",
     "genres": [
-      10764
+      10766,
+      18
     ],
-    "popularity": 256.0092
+    "popularity": 267.6661
   }
 ]
