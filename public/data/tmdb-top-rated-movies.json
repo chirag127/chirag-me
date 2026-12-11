@@ -8,7 +8,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/360qdtu2hLnqMu8SVHMywn420w1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
     "rating": 9.1,
-    "votes": 527,
+    "votes": 529,
     "release": "2026-08-25",
     "genres": [
       16,
@@ -16,7 +16,7 @@
       12,
       18
     ],
-    "popularity": 22.0279
+    "popularity": 23.3158
   },
   {
     "id": 980431,
@@ -26,8 +26,8 @@
     "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
     "poster": "https://image.tmdb.org/t/p/w342/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-    "rating": 8.923,
-    "votes": 1510,
+    "rating": 8.9,
+    "votes": 1511,
     "release": "2026-07-24",
     "genres": [
       16,
@@ -35,7 +35,7 @@
       14,
       28
     ],
-    "popularity": 35.9787
+    "popularity": 34.3115
   },
   {
     "id": 1007757,
@@ -45,8 +45,8 @@
     "overview": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
     "poster": "https://image.tmdb.org/t/p/w342/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
-    "rating": 8.811,
-    "votes": 2346,
+    "rating": 8.8,
+    "votes": 2347,
     "release": "2026-05-01",
     "genres": [
       12,
@@ -54,7 +54,7 @@
       10751,
       14
     ],
-    "popularity": 24.2046
+    "popularity": 24.4198
   },
   {
     "id": 1311031,
@@ -64,15 +64,15 @@
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "poster": "https://image.tmdb.org/t/p/w342/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-    "rating": 8.793,
-    "votes": 2427,
+    "rating": 8.789,
+    "votes": 2428,
     "release": "2025-07-18",
     "genres": [
       16,
       28,
       14
     ],
-    "popularity": 28.0952
+    "popularity": 29.0909
   },
   {
     "id": 1632181,
@@ -89,7 +89,7 @@
       35,
       10749
     ],
-    "popularity": 9.9765
+    "popularity": 9.8625
   },
   {
     "id": 278,
@@ -100,13 +100,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
     "rating": 8.736,
-    "votes": 32059,
+    "votes": 32076,
     "release": "1994-09-23",
     "genres": [
       18,
       80
     ],
-    "popularity": 58.3641
+    "popularity": 61.6243
   },
   {
     "id": 1621552,
@@ -124,7 +124,7 @@
       28,
       53
     ],
-    "popularity": 13.2507
+    "popularity": 13.9982
   },
   {
     "id": 238,
@@ -135,13 +135,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
     "rating": 8.691,
-    "votes": 24144,
+    "votes": 24155,
     "release": "1972-03-14",
     "genres": [
       18,
       80
     ],
-    "popularity": 53.7794
+    "popularity": 55.325
   },
   {
     "id": 687163,
@@ -150,15 +150,15 @@
     "title": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "poster": "https://image.tmdb.org/t/p/w342/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-    "rating": 8.606,
-    "votes": 9216,
+    "backdrop": "https://image.tmdb.org/t/p/w780/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "rating": 8.604,
+    "votes": 9229,
     "release": "2026-03-15",
     "genres": [
       878,
       12
     ],
-    "popularity": 72.4275
+    "popularity": 71.7763
   },
   {
     "id": 389,
@@ -168,13 +168,13 @@
     "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
     "poster": "https://image.tmdb.org/t/p/w342/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
-    "rating": 8.58,
-    "votes": 10698,
+    "rating": 8.581,
+    "votes": 10705,
     "release": "1957-04-10",
     "genres": [
       18
     ],
-    "popularity": 26.9371
+    "popularity": 26.9915
   },
   {
     "id": 240,
@@ -184,14 +184,14 @@
     "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
     "poster": "https://image.tmdb.org/t/p/w342/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
-    "rating": 8.574,
-    "votes": 14725,
+    "rating": 8.575,
+    "votes": 14732,
     "release": "1974-12-20",
     "genres": [
       18,
       80
     ],
-    "popularity": 30.5471
+    "popularity": 29.6974
   },
   {
     "id": 424,
@@ -201,15 +201,15 @@
     "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
     "poster": "https://image.tmdb.org/t/p/w342/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
-    "rating": 8.571,
-    "votes": 18306,
+    "rating": 8.6,
+    "votes": 18314,
     "release": "1993-12-15",
     "genres": [
       18,
       36,
       10752
     ],
-    "popularity": 30.7358
+    "popularity": 29.8943
   },
   {
     "id": 1232449,
@@ -226,7 +226,24 @@
       18,
       10749
     ],
-    "popularity": 13.9036
+    "popularity": 13.3395
+  },
+  {
+    "id": 936075,
+    "tmdb_id": 936075,
+    "type": "movie",
+    "title": "Michael",
+    "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+    "poster": "https://image.tmdb.org/t/p/w342/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+    "rating": 8.547,
+    "votes": 4870,
+    "release": "2026-04-22",
+    "genres": [
+      10402,
+      18
+    ],
+    "popularity": 30.1242
   },
   {
     "id": 1218925,
@@ -237,7 +254,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/jRCu8F0nypHTj9O2ofVZ42FcPER.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
     "rating": 8.552,
-    "votes": 1361,
+    "votes": 1364,
     "release": "2025-09-19",
     "genres": [
       16,
@@ -245,24 +262,7 @@
       10749,
       14
     ],
-    "popularity": 28.6414
-  },
-  {
-    "id": 936075,
-    "tmdb_id": 936075,
-    "type": "movie",
-    "title": "Michael",
-    "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
-    "poster": "https://image.tmdb.org/t/p/w342/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-    "rating": 8.551,
-    "votes": 4866,
-    "release": "2026-04-22",
-    "genres": [
-      10402,
-      18
-    ],
-    "popularity": 30.3845
+    "popularity": 27.5421
   },
   {
     "id": 155,
@@ -272,15 +272,15 @@
     "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
     "poster": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
-    "rating": 8.542,
-    "votes": 37622,
+    "rating": 8.5,
+    "votes": 37636,
     "release": "2008-07-16",
     "genres": [
       28,
       53,
       80
     ],
-    "popularity": 56.7434
+    "popularity": 58.4541
   },
   {
     "id": 129,
@@ -291,7 +291,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
     "rating": 8.537,
-    "votes": 19372,
+    "votes": 19383,
     "release": "2001-07-20",
     "genres": [
       16,
@@ -299,7 +299,7 @@
       14,
       12
     ],
-    "popularity": 49.5008
+    "popularity": 48.7226
   },
   {
     "id": 1630423,
@@ -317,7 +317,7 @@
       18,
       10749
     ],
-    "popularity": 10.0311
+    "popularity": 10.1078
   },
   {
     "id": 122,
@@ -328,14 +328,14 @@
     "poster": "https://image.tmdb.org/t/p/w342/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
     "rating": 8.51,
-    "votes": 28017,
+    "votes": 28027,
     "release": "2003-12-17",
     "genres": [
       12,
       14,
       28
     ],
-    "popularity": 45.0235
+    "popularity": 43.0721
   },
   {
     "id": 497,
@@ -346,13 +346,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
     "rating": 8.504,
-    "votes": 20278,
+    "votes": 20285,
     "release": "1999-12-10",
     "genres": [
       14,
       18,
       80
     ],
-    "popularity": 36.7737
+    "popularity": 35.561
   }
 ]

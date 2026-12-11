@@ -61,6 +61,12 @@
     "link": "https://podcasts.apple.com/us/podcast/the-tim-ferriss-show/id863897795?uo=4",
     "episodes": [
       {
+        "title": "#893: A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More",
+        "date": "Thu, 10 Dec 2026 22:00:00 -0000",
+        "duration": "02:30:29",
+        "url": "https://rss.art19.com/episodes/7b38c822-8f3c-43d6-be72-088b5406d4a5.mp3?rss_browser=BAhJIglub2RlBjoGRVQ%3D--b4c2ce09c7f15789c6d18d17f62b2782e08eb434"
+      },
+      {
         "title": "#892: Jason Fried — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap",
         "date": "Thu, 03 Dec 2026 19:00:00 -0000",
         "duration": "02:04:17",
@@ -71,12 +77,6 @@
         "date": "Wed, 25 Nov 2026 23:30:00 -0000",
         "duration": "02:21:30",
         "url": "https://rss.art19.com/episodes/998ca052-7244-44c4-8eb7-5bc635667572.mp3?rss_browser=BAhJIglub2RlBjoGRVQ%3D--b4c2ce09c7f15789c6d18d17f62b2782e08eb434"
-      },
-      {
-        "title": "#890: Timeless Principles for Fast-Changing Times — Asymmetric Bets, Effectiveness Over Efficiency, Identity Diversification, and The Books I Keep Rereading",
-        "date": "Fri, 20 Nov 2026 17:00:00 -0000",
-        "duration": "00:37:00",
-        "url": "https://rss.art19.com/episodes/3cdeb162-b02e-40c3-b316-2889180d8294.mp3?rss_browser=BAhJIglub2RlBjoGRVQ%3D--b4c2ce09c7f15789c6d18d17f62b2782e08eb434"
       }
     ]
   },
@@ -135,26 +135,26 @@
     ]
   },
   {
-    "title": "The Changelog: Software Development, Open Source",
+    "title": "Changelog Master Feed",
     "artist": "Changelog Media",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/b5/b1/43/b5b14333-7cbe-123d-c444-0204e5d08102/mza_311421542997449775.png/600x600bb.jpg",
-    "feedUrl": "https://changelog.com/podcast/feed",
-    "link": "https://podcasts.apple.com/us/podcast/the-changelog-software-development-open-source/id341623264?uo=4",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/58/3a/e7/583ae751-ad59-d364-c95a-6e54c4ead563/mza_17180086510982144662.png/600x600bb.jpg",
+    "feedUrl": "https://changelog.com/master/feed",
+    "link": "https://podcasts.apple.com/us/podcast/changelog-master-feed/id1164554936?uo=4",
     "episodes": [
       {
-        "title": "My wife made me build this (Interview)",
+        "title": "My wife made me build this (Changelog Interviews #694)",
         "date": "Thu, 03 Dec 2026 20:00:00 +0000",
         "duration": "2:19:39",
         "url": "https://changelog.com/podcast/694"
       },
       {
-        "title": "Warp bets on the software factory (Interview)",
+        "title": "Warp bets on the software factory (Changelog Interviews #693)",
         "date": "Tue, 24 Nov 2026 20:00:00 +0000",
         "duration": "1:48:01",
         "url": "https://changelog.com/podcast/693"
       },
       {
-        "title": "A seminal moment in computing (Interview)",
+        "title": "A seminal moment in computing (Changelog Interviews #692)",
         "date": "Fri, 20 Nov 2026 20:00:00 +0000",
         "duration": "1:13:16",
         "url": "https://changelog.com/podcast/692"
