@@ -8,49 +8,14 @@
     "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
     "rating": 7.96,
-    "votes": 4444,
+    "votes": 4446,
     "release": "1999-09-20",
     "genres": [
       80,
       18,
       9648
     ],
-    "popularity": 2097.2695
-  },
-  {
-    "id": 4614,
-    "tmdb_id": 4614,
-    "type": "tv",
-    "title": "NCIS",
-    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-    "rating": 7.602,
-    "votes": 2639,
-    "release": "2003-09-23",
-    "genres": [
-      80,
-      18,
-      10759
-    ],
-    "popularity": 1008.5924
-  },
-  {
-    "id": 22980,
-    "tmdb_id": 22980,
-    "type": "tv",
-    "title": "Watch What Happens Live with Andy Cohen",
-    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
-    "rating": 4.886,
-    "votes": 105,
-    "release": "2009-07-16",
-    "genres": [
-      10767,
-      35
-    ],
-    "popularity": 794.6813
+    "popularity": 1894.542
   },
   {
     "id": 33238,
@@ -67,7 +32,42 @@
       35,
       10764
     ],
-    "popularity": 786.4249
+    "popularity": 806.4308
+  },
+  {
+    "id": 22980,
+    "tmdb_id": 22980,
+    "type": "tv",
+    "title": "Watch What Happens Live with Andy Cohen",
+    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
+    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+    "rating": 4.886,
+    "votes": 105,
+    "release": "2009-07-16",
+    "genres": [
+      10767,
+      35
+    ],
+    "popularity": 771.0452
+  },
+  {
+    "id": 4614,
+    "tmdb_id": 4614,
+    "type": "tv",
+    "title": "NCIS",
+    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+    "rating": 7.601,
+    "votes": 2640,
+    "release": "2003-09-23",
+    "genres": [
+      80,
+      18,
+      10759
+    ],
+    "popularity": 639.319
   },
   {
     "id": 456,
@@ -78,13 +78,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
     "rating": 8.031,
-    "votes": 11241,
+    "votes": 11242,
     "release": "1989-12-17",
     "genres": [
       16,
       35
     ],
-    "popularity": 684.3162
+    "popularity": 589.2782
   },
   {
     "id": 2261,
@@ -94,13 +94,13 @@
     "overview": "The Tonight Show Starring Johnny Carson is a talk show hosted by Johnny Carson under The Tonight Show franchise from 1962 to 1992. It originally aired during late-night. For its first ten years, Carson's Tonight Show was based in New York City with occasional trips to Burbank, California; in May 1972, the show moved permanently to Burbank, California. In 2002, The Tonight Show Starring Johnny Carson was ranked #12 on TV Guide's 50 Greatest TV Shows of All Time.",
     "poster": "https://image.tmdb.org/t/p/w342/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
-    "rating": 7.481,
-    "votes": 103,
+    "rating": 7.418,
+    "votes": 104,
     "release": "1962-10-01",
     "genres": [
       10767
     ],
-    "popularity": 593.3573
+    "popularity": 574.242
   },
   {
     "id": 59941,
@@ -110,14 +110,14 @@
     "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
     "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
-    "rating": 5.777,
-    "votes": 410,
+    "rating": 5.765,
+    "votes": 411,
     "release": "2014-02-17",
     "genres": [
       35,
       10767
     ],
-    "popularity": 578.8488
+    "popularity": 564.9562
   },
   {
     "id": 66732,
@@ -128,14 +128,14 @@
     "poster": "https://image.tmdb.org/t/p/w342/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "rating": 8.536,
-    "votes": 22282,
+    "votes": 22287,
     "release": "2016-07-15",
     "genres": [
       10759,
       9648,
       10765
     ],
-    "popularity": 545.8793
+    "popularity": 502.0022
   },
   {
     "id": 2224,
@@ -146,52 +146,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
     "rating": 6.432,
-    "votes": 688,
+    "votes": 689,
     "release": "1996-07-22",
     "genres": [
       10763,
       35
     ],
-    "popularity": 507.9822
-  },
-  {
-    "id": 65733,
-    "tmdb_id": 65733,
-    "type": "tv",
-    "title": "Doraemon",
-    "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
-    "poster": "https://image.tmdb.org/t/p/w342/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
-    "rating": 8.078,
-    "votes": 268,
-    "release": "2005-04-22",
-    "genres": [
-      10759,
-      16,
-      35,
-      10765,
-      10762,
-      10751
-    ],
-    "popularity": 504.6156
-  },
-  {
-    "id": 1402,
-    "tmdb_id": 1402,
-    "type": "tv",
-    "title": "The Walking Dead",
-    "overview": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
-    "poster": "https://image.tmdb.org/t/p/w342/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
-    "rating": 8.076,
-    "votes": 18451,
-    "release": "2010-10-31",
-    "genres": [
-      10759,
-      18,
-      10765
-    ],
-    "popularity": 499.3587
+    "popularity": 499.8179
   },
   {
     "id": 94722,
@@ -201,13 +162,52 @@
     "overview": "German daily news program, the oldest still existing program on German television.",
     "poster": "https://image.tmdb.org/t/p/w342/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/jWXrQstj7p3Wl5MfYWY6IHqRpDb.jpg",
-    "rating": 6.8,
-    "votes": 256,
+    "rating": 6.745,
+    "votes": 257,
     "release": "1952-12-26",
     "genres": [
       10763
     ],
-    "popularity": 497.9971
+    "popularity": 485.0823
+  },
+  {
+    "id": 65733,
+    "tmdb_id": 65733,
+    "type": "tv",
+    "title": "Doraemon",
+    "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
+    "poster": "https://image.tmdb.org/t/p/w342/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
+    "rating": 8.059,
+    "votes": 270,
+    "release": "2005-04-22",
+    "genres": [
+      10759,
+      16,
+      35,
+      10765,
+      10762,
+      10751
+    ],
+    "popularity": 465.0054
+  },
+  {
+    "id": 1402,
+    "tmdb_id": 1402,
+    "type": "tv",
+    "title": "The Walking Dead",
+    "overview": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
+    "poster": "https://image.tmdb.org/t/p/w342/ng3cMtxYKt1OSQYqFlnKWnVsqNO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+    "rating": 8.1,
+    "votes": 18454,
+    "release": "2010-10-31",
+    "genres": [
+      10759,
+      18,
+      10765
+    ],
+    "popularity": 463.0373
   },
   {
     "id": 498,
@@ -217,14 +217,14 @@
     "overview": "David Letterman uses mature humor to appeal to his audience in this weeknight series, which gets its music from a house band led by Paul Shaffer. Among the show's most-famous segments are the Top Ten List and Stupid Pet Tricks, the latter of which subsequently led to an additional recurring segment called Stupid Human Tricks.",
     "poster": "https://image.tmdb.org/t/p/w342/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/7jEnft2CLNbILWAiBRIBrXNN7Qh.jpg",
-    "rating": 6.43,
-    "votes": 178,
+    "rating": 6.399,
+    "votes": 179,
     "release": "1993-08-30",
     "genres": [
       10767,
       35
     ],
-    "popularity": 478.6733
+    "popularity": 460.6496
   },
   {
     "id": 61818,
@@ -241,7 +241,7 @@
       10767,
       35
     ],
-    "popularity": 465.32
+    "popularity": 455.4644
   },
   {
     "id": 63770,
@@ -252,13 +252,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/gMMnf8VRg3Z98WaFmOLr9Jk8pIs.jpg",
     "rating": 6.103,
-    "votes": 379,
+    "votes": 380,
     "release": "2015-09-08",
     "genres": [
       35,
       10767
     ],
-    "popularity": 464.3527
+    "popularity": 447.6044
   },
   {
     "id": 206559,
@@ -274,24 +274,40 @@
     "genres": [
       10766
     ],
-    "popularity": 442.1764
+    "popularity": 441.4107
   },
   {
-    "id": 211288,
-    "tmdb_id": 211288,
+    "id": 549,
+    "tmdb_id": 549,
     "type": "tv",
-    "title": "Tracker",
-    "overview": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
-    "poster": "https://image.tmdb.org/t/p/w342/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-    "rating": 7.608,
-    "votes": 361,
-    "release": "2024-02-11",
+    "title": "Law & Order",
+    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
+    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+    "rating": 7.272,
+    "votes": 750,
+    "release": "1990-09-13",
     "genres": [
-      18,
-      80
+      80,
+      18
     ],
-    "popularity": 430.6773
+    "popularity": 410.3044
+  },
+  {
+    "id": 11890,
+    "tmdb_id": 11890,
+    "type": "tv",
+    "title": "Goede Tijden, Slechte Tijden",
+    "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
+    "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
+    "rating": 4.75,
+    "votes": 26,
+    "release": "1990-10-01",
+    "genres": [
+      10766
+    ],
+    "popularity": 395.8745
   },
   {
     "id": 14424,
@@ -309,39 +325,23 @@
       35,
       18
     ],
-    "popularity": 409.2983
+    "popularity": 392.0403
   },
   {
-    "id": 11890,
-    "tmdb_id": 11890,
+    "id": 45789,
+    "tmdb_id": 45789,
     "type": "tv",
-    "title": "Goede Tijden, Slechte Tijden",
-    "overview": "Goede tijden, slechte tijden, also known as GTST, is the longest-running Dutch soap opera,  revolving around the lives of the families Alberts, Sanders, De Jong, Van Houten and Bouwhuis. It all takes place in the fictional town of Meerdijk.",
-    "poster": "https://image.tmdb.org/t/p/w342/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
-    "rating": 4.9,
-    "votes": 25,
-    "release": "1990-10-01",
+    "title": "Sturm der Liebe",
+    "overview": "These are the stories of relationships taking place in the fictional five-star hotel Fürstenhof, located in Feldkirchen-Westerham near Rosenheim with the plot revolving around members of the family room area, the hotel owners, and employees.",
+    "poster": "https://image.tmdb.org/t/p/w342/jfFNydakwvbeACEwSd2Gh8UWtba.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/kGxPVyra9Lvf5tPmTXnMEBpwOip.jpg",
+    "rating": 6,
+    "votes": 39,
+    "release": "2005-09-26",
     "genres": [
+      18,
       10766
     ],
-    "popularity": 409.1947
-  },
-  {
-    "id": 549,
-    "tmdb_id": 549,
-    "type": "tv",
-    "title": "Law & Order",
-    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
-    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
-    "rating": 7.272,
-    "votes": 750,
-    "release": "1990-09-13",
-    "genres": [
-      80,
-      18
-    ],
-    "popularity": 400.5015
+    "popularity": 383.9992
   }
 ]
