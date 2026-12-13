@@ -1,22 +1,5 @@
 [
   {
-    "id": 33238,
-    "tmdb_id": 33238,
-    "type": "tv",
-    "title": "Running Man",
-    "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
-    "poster": "https://image.tmdb.org/t/p/w342/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
-    "rating": 8.121,
-    "votes": 231,
-    "release": "2010-07-11",
-    "genres": [
-      35,
-      10764
-    ],
-    "popularity": 806.4308
-  },
-  {
     "id": 22980,
     "tmdb_id": 22980,
     "type": "tv",
@@ -31,7 +14,24 @@
       10767,
       35
     ],
-    "popularity": 771.0452
+    "popularity": 724.953
+  },
+  {
+    "id": 33238,
+    "tmdb_id": 33238,
+    "type": "tv",
+    "title": "Running Man",
+    "overview": "These days, as variety shows are gradually disappearing, this is one of Korea’s representative variety shows that has been responsible for Sunday evenings for over 10 years. This program features numerous stars and members going around various places, playing games, and completing missions. In particular, among the many fun elements of variety shows, this one focuses solely on laughter.\n\nOpen your eyes! Big fun is coming in!\n\nOpen your mouth! Big laughter is coming in!\n\nOpen your heart! Useful lessons are coming in!",
+    "poster": "https://image.tmdb.org/t/p/w342/2Wmmu1MkqxJ48J7aySET9EKEjXz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+    "rating": 8.1,
+    "votes": 231,
+    "release": "2010-07-11",
+    "genres": [
+      35,
+      10764
+    ],
+    "popularity": 750.0893
   },
   {
     "id": 456,
@@ -41,35 +41,14 @@
     "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
     "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-    "rating": 8,
-    "votes": 11242,
+    "rating": 8.031,
+    "votes": 11244,
     "release": "1989-12-17",
     "genres": [
       16,
       35
     ],
-    "popularity": 589.2782
-  },
-  {
-    "id": 65733,
-    "tmdb_id": 65733,
-    "type": "tv",
-    "title": "Doraemon",
-    "overview": "Robotic cat Doraemon is sent back in time from the 22nd century to protect 10-year-old Noby, a lazy and uncoordinated boy who is destined to have a tragic future. Doraemon can create secret gadgets from a pocket on his stomach, but they usually cause more bad than good because of Noby's propensity to misuse them.",
-    "poster": "https://image.tmdb.org/t/p/w342/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
-    "rating": 8.059,
-    "votes": 270,
-    "release": "2005-04-22",
-    "genres": [
-      10759,
-      16,
-      35,
-      10765,
-      10762,
-      10751
-    ],
-    "popularity": 465.0054
+    "popularity": 532.5973
   },
   {
     "id": 206559,
@@ -85,7 +64,7 @@
     "genres": [
       10766
     ],
-    "popularity": 441.4107
+    "popularity": 434.0431
   },
   {
     "id": 11890,
@@ -101,7 +80,7 @@
     "genres": [
       10766
     ],
-    "popularity": 395.8745
+    "popularity": 354.5503
   },
   {
     "id": 2661,
@@ -119,7 +98,7 @@
       10765,
       18
     ],
-    "popularity": 372.8266
+    "popularity": 377.9962
   },
   {
     "id": 4656,
@@ -135,7 +114,7 @@
     "genres": [
       10764
     ],
-    "popularity": 352.0516
+    "popularity": 327.8789
   },
   {
     "id": 65270,
@@ -151,7 +130,7 @@
     "genres": [
       10767
     ],
-    "popularity": 341.9523
+    "popularity": 313.9874
   },
   {
     "id": 291,
@@ -167,7 +146,7 @@
     "genres": [
       10766
     ],
-    "popularity": 338.8172
+    "popularity": 338.8646
   },
   {
     "id": 57775,
@@ -184,7 +163,7 @@
       16,
       35
     ],
-    "popularity": 286.448
+    "popularity": 257.3388
   },
   {
     "id": 70672,
@@ -201,7 +180,7 @@
       10764,
       35
     ],
-    "popularity": 285.6219
+    "popularity": 293.563
   },
   {
     "id": 72879,
@@ -219,7 +198,7 @@
       18,
       10766
     ],
-    "popularity": 282.1114
+    "popularity": 250.8355
   },
   {
     "id": 1871,
@@ -237,7 +216,7 @@
       18,
       80
     ],
-    "popularity": 276.4992
+    "popularity": 261.5878
   },
   {
     "id": 81329,
@@ -253,7 +232,7 @@
     "genres": [
       10766
     ],
-    "popularity": 275.9748
+    "popularity": 254.0867
   },
   {
     "id": 2912,
@@ -270,7 +249,7 @@
       10764,
       10751
     ],
-    "popularity": 238.8483
+    "popularity": 234.8093
   },
   {
     "id": 502,
@@ -287,7 +266,7 @@
       10762,
       35
     ],
-    "popularity": 232.8676
+    "popularity": 241.233
   },
   {
     "id": 112470,
@@ -304,26 +283,7 @@
       10766,
       18
     ],
-    "popularity": 230.0375
-  },
-  {
-    "id": 30983,
-    "tmdb_id": 30983,
-    "type": "tv",
-    "title": "Detective Conan",
-    "overview": "The son of a world famous mystery writer, Jimmy Kudo, has achieved his own notoriety by assisting the local police as a student detective. He has always been able to solve the most difficult of criminal cases using his wits and power of reason.",
-    "poster": "https://image.tmdb.org/t/p/w342/iHfA63x7rFaWbP2C832uCe2r0zy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
-    "rating": 8.02,
-    "votes": 807,
-    "release": "1996-01-08",
-    "genres": [
-      16,
-      80,
-      9648,
-      35
-    ],
-    "popularity": 218.9963
+    "popularity": 215.5979
   },
   {
     "id": 78648,
@@ -340,6 +300,40 @@
       35,
       10764
     ],
-    "popularity": 216.003
+    "popularity": 207.4167
+  },
+  {
+    "id": 65282,
+    "tmdb_id": 65282,
+    "type": "tv",
+    "title": "Home Alone",
+    "overview": "It can be a badge of honor to be “single.” “I Live Alone” is a documentary-style South Korean reality series that follows the members of a self-formed club called Rainbow, which is comprised of  celebrities who are single and live alone.",
+    "poster": "https://image.tmdb.org/t/p/w342/1hqGagr94soBq70Lq7tPHvNmmxy.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
+    "rating": 7.2,
+    "votes": 19,
+    "release": "2013-03-22",
+    "genres": [
+      10764
+    ],
+    "popularity": 227.9988
+  },
+  {
+    "id": 153312,
+    "tmdb_id": 153312,
+    "type": "tv",
+    "title": "Tulsa King",
+    "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+    "rating": 8.32,
+    "votes": 3008,
+    "release": "2022-11-13",
+    "genres": [
+      80,
+      18,
+      35
+    ],
+    "popularity": 224.7916
   }
 ]
