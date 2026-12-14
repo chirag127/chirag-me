@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "node": {
+      "id": 52991,
+      "title": "Sousou no Frieren",
+      "main_picture": {
+        "medium": "https://cdn.myanimelist.net/images/anime/1015/138006.jpg",
+        "large": "https://cdn.myanimelist.net/images/anime/1015/138006l.jpg"
+      },
+      "mean": 9.24,
+      "num_episodes": 28
+    },
+    "list_status": {
+      "status": "watching",
+      "score": 0,
+      "num_episodes_watched": 0,
+      "is_rewatching": false,
+      "updated_at": "2026-12-13T19:12:00+00:00"
+    }
+  }
+]

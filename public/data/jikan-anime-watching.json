@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "entry": {
+      "mal_id": 52991,
+      "title": "Sousou no Frieren",
+      "images": {
+        "jpg": {
+          "image_url": "https://cdn.myanimelist.net/images/anime/1015/138006.jpg",
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1015/138006l.jpg"
+        }
+      },
+      "type": "tv",
+      "num_episodes": 28
+    },
+    "score": 0,
+    "status": "watching",
+    "num_episodes_watched": 0,
+    "num_chapters_read": 0
+  }
+]

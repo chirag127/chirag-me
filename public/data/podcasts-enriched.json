@@ -1,32 +1,5 @@
 [
   {
-    "title": "Lex Fridman Podcast",
-    "artist": "Lex Fridman",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ea/42/d7/ea42d7b1-8d4e-dd97-da5d-c508756550ca/mza_16782152345430036863.jpg/600x600bb.jpg",
-    "feedUrl": "https://lexfridman.com/feed/podcast/",
-    "link": "https://podcasts.apple.com/us/podcast/lex-fridman-podcast/id1434243584?uo=4",
-    "episodes": [
-      {
-        "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
-        "date": "Tue, 01 Dec 2026 22:43:29 +0000",
-        "duration": "3:48:01",
-        "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=daniel-kokotajlo"
-      },
-      {
-        "title": "#505 – GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami &#038; Money",
-        "date": "Thu, 19 Nov 2026 04:37:34 +0000",
-        "duration": "3:26:58",
-        "url": "https://lexfridman.com/larry-lawton/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=larry-lawton"
-      },
-      {
-        "title": "#504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare",
-        "date": "Tue, 10 Nov 2026 23:52:44 +0000",
-        "duration": "3:01:15",
-        "url": "https://lexfridman.com/ukraine-war-preston-stewart-michael-kofman/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukraine-war-preston-stewart-michael-kofman"
-      }
-    ]
-  },
-  {
     "title": "Huberman Lab",
     "artist": "Scicomm Media",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/9a/d3/19/9ad31912-0b5a-a16e-2d7c-9fd074698b9c/mza_8994222203629500925.jpg/600x600bb.jpg",
@@ -34,9 +7,15 @@
     "link": "https://podcasts.apple.com/us/podcast/huberman-lab/id1545953110?uo=4",
     "episodes": [
       {
-        "title": "Essentials: How Meditation Works & Science-Based Effective Meditations",
+        "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+        "date": "Mon, 14 Dec 2026 09:00:00 -0000",
+        "duration": "8845",
+        "url": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman"
+      },
+      {
+        "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
         "date": "Thu, 10 Dec 2026 09:00:00 -0000",
-        "duration": "2117",
+        "duration": "2132",
         "url": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices"
       },
       {
@@ -44,12 +23,6 @@
         "date": "Mon, 07 Dec 2026 09:00:00 -0000",
         "duration": "8071",
         "url": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon"
-      },
-      {
-        "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
-        "date": "Thu, 03 Dec 2026 09:00:00 -0000",
-        "duration": "2251",
-        "url": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin"
       }
     ]
   },
