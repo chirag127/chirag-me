@@ -7,13 +7,13 @@
     "overview": "Nurullah’s coffeehouse is on the verge of closing under mounting unpaid tabs. When Recep learns that one of its biggest debtors, Hulusi, was fired and denied his retirement payment, he decides to step in. Taking Hulusi’s place, Recep becomes a security guard for the first time. His new job soon leads him into a string of funny, unexpected, and increasingly complicated adventures in every new role.",
     "poster": "https://image.tmdb.org/t/p/w342/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
-    "rating": 4.7,
-    "votes": 12,
+    "rating": 5.1,
+    "votes": 14,
     "release": "2026-12-11",
     "genres": [
       35
     ],
-    "popularity": 1379.6697
+    "popularity": 970.8714
   },
   {
     "id": 1003596,
@@ -21,51 +21,34 @@
     "type": "movie",
     "title": "Avengers: Doomsday",
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "poster": "https://image.tmdb.org/t/p/w342/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-    "rating": 7.7,
-    "votes": 36,
-    "release": "2026-12-15",
+    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+    "rating": 7.4,
+    "votes": 46,
+    "release": "2026-12-16",
     "genres": [
       878,
       28,
       12
     ],
-    "popularity": 410.705
+    "popularity": 771.7777
   },
   {
-    "id": 1301248,
-    "tmdb_id": 1301248,
+    "id": 1170608,
+    "tmdb_id": 1170608,
     "type": "movie",
-    "title": "Between 2 Families",
-    "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
-    "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
-    "rating": 6.8,
-    "votes": 10,
-    "release": "2026-12-03",
+    "title": "Dune: Part Three",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "rating": 5.9,
+    "votes": 41,
+    "release": "2026-12-15",
     "genres": [
-      35
+      878,
+      12
     ],
-    "popularity": 183.6329
-  },
-  {
-    "id": 1368337,
-    "tmdb_id": 1368337,
-    "type": "movie",
-    "title": "The Odyssey",
-    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
-    "rating": 8,
-    "votes": 6051,
-    "release": "2026-07-15",
-    "genres": [
-      12,
-      28,
-      14
-    ],
-    "popularity": 204.5979
+    "popularity": 444.4001
   },
   {
     "id": 1400940,
@@ -75,15 +58,15 @@
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-    "rating": 7.7,
-    "votes": 1037,
+    "rating": 7.709,
+    "votes": 1072,
     "release": "2026-10-19",
     "genres": [
       27,
       53,
       878
     ],
-    "popularity": 224.6656
+    "popularity": 209.6415
   },
   {
     "id": 969681,
@@ -92,35 +75,32 @@
     "title": "Spider-Man: Brand New Day",
     "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
     "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-    "rating": 8.4,
-    "votes": 7578,
+    "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "rating": 8.418,
+    "votes": 7604,
     "release": "2026-07-29",
     "genres": [
       878,
       28,
       12
     ],
-    "popularity": 204.1415
+    "popularity": 201.6736
   },
   {
-    "id": 1481600,
-    "tmdb_id": 1481600,
+    "id": 1515392,
+    "tmdb_id": 1515392,
     "type": "movie",
-    "title": "Operation Kabul",
-    "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
-    "poster": "https://image.tmdb.org/t/p/w342/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
-    "rating": 6.955,
-    "votes": 11,
-    "release": "2025-11-20",
+    "title": "Bad Day",
+    "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+    "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+    "rating": 6.1,
+    "votes": 132,
+    "release": "2026-12-11",
     "genres": [
-      28,
-      36,
-      18,
-      10752
+      35
     ],
-    "popularity": 150.1502
+    "popularity": 186.7734
   },
   {
     "id": 1300968,
@@ -131,65 +111,67 @@
     "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
     "rating": 7.6,
-    "votes": 720,
+    "votes": 740,
     "release": "2026-11-18",
     "genres": [
       878,
       28,
       12
     ],
-    "popularity": 173.852
+    "popularity": 164.3067
   },
   {
-    "id": 1515392,
-    "tmdb_id": 1515392,
+    "id": 1368337,
+    "tmdb_id": 1368337,
     "type": "movie",
-    "title": "Bad Day",
-    "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-    "poster": "https://image.tmdb.org/t/p/w342/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-    "rating": 6.196,
-    "votes": 112,
-    "release": "2026-12-11",
+    "title": "The Odyssey",
+    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+    "rating": 8.048,
+    "votes": 6079,
+    "release": "2026-07-15",
+    "genres": [
+      12,
+      28,
+      14
+    ],
+    "popularity": 162.367
+  },
+  {
+    "id": 1301248,
+    "tmdb_id": 1301248,
+    "type": "movie",
+    "title": "Between 2 Families",
+    "overview": "Two families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.",
+    "poster": "https://image.tmdb.org/t/p/w342/IBJ6cot7bAAsq1TTnJmKMDffBT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+    "rating": 6.9,
+    "votes": 11,
+    "release": "2026-12-03",
     "genres": [
       35
     ],
-    "popularity": 188.8364
+    "popularity": 125.1025
   },
   {
-    "id": 1170608,
-    "tmdb_id": 1170608,
+    "id": 1481600,
+    "tmdb_id": 1481600,
     "type": "movie",
-    "title": "Dune: Part Three",
-    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "poster": "https://image.tmdb.org/t/p/w342/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "rating": 5.485,
-    "votes": 34,
-    "release": "2026-12-15",
-    "genres": [
-      878,
-      12
-    ],
-    "popularity": 147.1362
-  },
-  {
-    "id": 1437511,
-    "tmdb_id": 1437511,
-    "type": "movie",
-    "title": "How to Rob a Bank",
-    "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-    "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-    "rating": 6.644,
-    "votes": 212,
-    "release": "2026-11-10",
+    "title": "Operation Kabul",
+    "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+    "poster": "https://image.tmdb.org/t/p/w342/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+    "rating": 6.8,
+    "votes": 12,
+    "release": "2025-11-20",
     "genres": [
       28,
-      80,
-      53
+      36,
+      18,
+      10752
     ],
-    "popularity": 123.2957
+    "popularity": 124.527
   },
   {
     "id": 771,
@@ -199,68 +181,14 @@
     "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
     "poster": "https://image.tmdb.org/t/p/w342/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-    "rating": 7.48,
-    "votes": 13318,
+    "rating": 7.481,
+    "votes": 13330,
     "release": "1990-11-16",
     "genres": [
       35,
       10751
     ],
-    "popularity": 120.6096
-  },
-  {
-    "id": 791523,
-    "tmdb_id": 791523,
-    "type": "movie",
-    "title": "Wildwood",
-    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-    "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-    "rating": 8.286,
-    "votes": 457,
-    "release": "2026-10-22",
-    "genres": [
-      16,
-      14,
-      12
-    ],
-    "popularity": 119.8786
-  },
-  {
-    "id": 1137888,
-    "tmdb_id": 1137888,
-    "type": "movie",
-    "title": "The Man with the Bag",
-    "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-    "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-    "rating": 6.549,
-    "votes": 381,
-    "release": "2026-12-02",
-    "genres": [
-      10751,
-      35,
-      28,
-      14
-    ],
-    "popularity": 108.7455
-  },
-  {
-    "id": 1402181,
-    "tmdb_id": 1402181,
-    "type": "movie",
-    "title": "Scene",
-    "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-    "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-    "rating": 7.6,
-    "votes": 43,
-    "release": "2026-11-05",
-    "genres": [
-      35,
-      53
-    ],
-    "popularity": 105.2742
+    "popularity": 115.8243
   },
   {
     "id": 1623160,
@@ -270,15 +198,51 @@
     "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
     "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-    "rating": 7.995,
-    "votes": 98,
+    "rating": 8,
+    "votes": 127,
     "release": "2026-12-11",
     "genres": [
       9648,
       53,
-      18
+      80
     ],
-    "popularity": 98.9949
+    "popularity": 113.1369
+  },
+  {
+    "id": 1437511,
+    "tmdb_id": 1437511,
+    "type": "movie",
+    "title": "How to Rob a Bank",
+    "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+    "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+    "rating": 6.7,
+    "votes": 230,
+    "release": "2026-11-10",
+    "genres": [
+      28,
+      80,
+      53
+    ],
+    "popularity": 112.8745
+  },
+  {
+    "id": 791523,
+    "tmdb_id": 791523,
+    "type": "movie",
+    "title": "Wildwood",
+    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+    "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+    "rating": 8.292,
+    "votes": 474,
+    "release": "2026-10-22",
+    "genres": [
+      16,
+      14,
+      12
+    ],
+    "popularity": 111.0251
   },
   {
     "id": 693134,
@@ -288,14 +252,33 @@
     "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
     "poster": "https://image.tmdb.org/t/p/w342/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-    "rating": 8.145,
-    "votes": 9254,
+    "rating": 8.1,
+    "votes": 9274,
     "release": "2024-02-27",
     "genres": [
       878,
       12
     ],
-    "popularity": 96.676
+    "popularity": 97.9758
+  },
+  {
+    "id": 1137888,
+    "tmdb_id": 1137888,
+    "type": "movie",
+    "title": "The Man with the Bag",
+    "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+    "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+    "rating": 6.6,
+    "votes": 397,
+    "release": "2026-12-02",
+    "genres": [
+      10751,
+      35,
+      28,
+      14
+    ],
+    "popularity": 92.3893
   },
   {
     "id": 1653298,
@@ -314,7 +297,24 @@
       80,
       35
     ],
-    "popularity": 87.9261
+    "popularity": 84.3218
+  },
+  {
+    "id": 1402181,
+    "tmdb_id": 1402181,
+    "type": "movie",
+    "title": "Scene",
+    "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+    "poster": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+    "rating": 7.636,
+    "votes": 44,
+    "release": "2026-11-05",
+    "genres": [
+      35,
+      53
+    ],
+    "popularity": 84.1854
   },
   {
     "id": 755898,
@@ -324,29 +324,30 @@
     "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
     "poster": "https://image.tmdb.org/t/p/w342/yvirUYrva23IudARHn3mMGVxWqM.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
-    "rating": 4.039,
-    "votes": 1242,
+    "rating": 4.04,
+    "votes": 1243,
     "release": "2025-07-29",
     "genres": [
       878,
       53
     ],
-    "popularity": 88.9923
+    "popularity": 83.8436
   },
   {
-    "id": 1765072,
-    "tmdb_id": 1765072,
+    "id": 438631,
+    "tmdb_id": 438631,
     "type": "movie",
-    "title": "You Can See Everything",
-    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "poster": "https://image.tmdb.org/t/p/w342/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-    "rating": 8.3,
-    "votes": 539,
-    "release": "2026-10-16",
+    "title": "Dune",
+    "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+    "poster": "https://image.tmdb.org/t/p/w342/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+    "rating": 7.788,
+    "votes": 16267,
+    "release": "2021-09-15",
     "genres": [
-      99
+      878,
+      12
     ],
-    "popularity": 82.4196
+    "popularity": 82.8112
   }
 ]
