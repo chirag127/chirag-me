@@ -1,5 +1,22 @@
 [
   {
+    "id": 337372,
+    "tmdb_id": 337372,
+    "type": "tv",
+    "title": "Eshref Tek",
+    "overview": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+    "poster": "https://image.tmdb.org/t/p/w342/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+    "rating": 9.1,
+    "votes": 29,
+    "release": "2026-12-15",
+    "genres": [
+      10759,
+      80
+    ],
+    "popularity": 1959.3163
+  },
+  {
     "id": 33238,
     "tmdb_id": 33238,
     "type": "tv",
@@ -14,7 +31,7 @@
       35,
       10764
     ],
-    "popularity": 690.9475
+    "popularity": 727.0514
   },
   {
     "id": 22980,
@@ -31,7 +48,7 @@
       10767,
       35
     ],
-    "popularity": 676.5619
+    "popularity": 626.0308
   },
   {
     "id": 65733,
@@ -52,7 +69,7 @@
       10762,
       10751
     ],
-    "popularity": 436.3453
+    "popularity": 432.6746
   },
   {
     "id": 206559,
@@ -68,7 +85,7 @@
     "genres": [
       10766
     ],
-    "popularity": 421.3823
+    "popularity": 392.4092
   },
   {
     "id": 456,
@@ -78,14 +95,14 @@
     "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
     "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-    "rating": 8.031,
-    "votes": 11249,
+    "rating": 8.03,
+    "votes": 11252,
     "release": "1989-12-17",
     "genres": [
       16,
       35
     ],
-    "popularity": 400.5403
+    "popularity": 389.6269
   },
   {
     "id": 11890,
@@ -101,7 +118,7 @@
     "genres": [
       10766
     ],
-    "popularity": 385.8251
+    "popularity": 348.5306
   },
   {
     "id": 2661,
@@ -119,7 +136,7 @@
       10765,
       18
     ],
-    "popularity": 374.4171
+    "popularity": 369.0098
   },
   {
     "id": 61818,
@@ -136,7 +153,7 @@
       10767,
       35
     ],
-    "popularity": 368.9915
+    "popularity": 327.6768
   },
   {
     "id": 291,
@@ -152,7 +169,7 @@
     "genres": [
       10766
     ],
-    "popularity": 330.0401
+    "popularity": 311.1308
   },
   {
     "id": 4656,
@@ -168,7 +185,7 @@
     "genres": [
       10764
     ],
-    "popularity": 324.2454
+    "popularity": 303.5466
   },
   {
     "id": 65270,
@@ -184,7 +201,7 @@
     "genres": [
       10767
     ],
-    "popularity": 280.81
+    "popularity": 248.0583
   },
   {
     "id": 57775,
@@ -201,7 +218,7 @@
       16,
       35
     ],
-    "popularity": 256.35
+    "popularity": 235.2168
   },
   {
     "id": 1871,
@@ -219,7 +236,7 @@
       18,
       80
     ],
-    "popularity": 251.2724
+    "popularity": 234.2475
   },
   {
     "id": 40663,
@@ -237,7 +254,7 @@
       80,
       9648
     ],
-    "popularity": 247.7074
+    "popularity": 203.8535
   },
   {
     "id": 81329,
@@ -253,7 +270,7 @@
     "genres": [
       10766
     ],
-    "popularity": 245.3593
+    "popularity": 224.8187
   },
   {
     "id": 70672,
@@ -270,7 +287,7 @@
       10764,
       35
     ],
-    "popularity": 244.4397
+    "popularity": 213.965
   },
   {
     "id": 72896,
@@ -287,7 +304,7 @@
       10764,
       10767
     ],
-    "popularity": 224.1207
+    "popularity": 197.1122
   },
   {
     "id": 72879,
@@ -297,15 +314,15 @@
     "overview": "The story revolves around the people of Sète, France. Their lives are punctuated by family rivalries, romance and scenes from daily life, but also by plots involving police investigations, secrets and betrayals.",
     "poster": "https://image.tmdb.org/t/p/w342/n6LIjlzlTFbowOik0EghVJUTysA.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
-    "rating": 6.154,
-    "votes": 78,
+    "rating": 6.089,
+    "votes": 79,
     "release": "2017-07-17",
     "genres": [
       80,
       18,
       10766
     ],
-    "popularity": 223.2274
+    "popularity": 232.2436
   },
   {
     "id": 112470,
@@ -315,30 +332,13 @@
     "overview": "This television drama series is centered around the prestigious culinary school of renowned chef Auguste Armand. The show follows the lives of students and staff as they navigate the challenges and pressures of the culinary world—delving into their personal and professional lives, revealing secrets, rivalries, and complex relationships.",
     "poster": "https://image.tmdb.org/t/p/w342/umIMGX0BucQ0AFFd3NYrOaV1lMY.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg",
-    "rating": 6.8,
-    "votes": 93,
+    "rating": 6.697,
+    "votes": 94,
     "release": "2020-11-02",
     "genres": [
       10766,
       18
     ],
-    "popularity": 211.2245
-  },
-  {
-    "id": 2912,
-    "tmdb_id": 2912,
-    "type": "tv",
-    "title": "Jeopardy!",
-    "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-    "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
-    "rating": 6.9,
-    "votes": 171,
-    "release": "1984-09-10",
-    "genres": [
-      10764,
-      10751
-    ],
-    "popularity": 210.1914
+    "popularity": 194.1389
   }
 ]

@@ -1,5 +1,22 @@
 [
   {
+    "id": 337372,
+    "tmdb_id": 337372,
+    "type": "tv",
+    "title": "Esref Tek",
+    "overview": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+    "poster": "https://image.tmdb.org/t/p/w342/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+    "rating": 9.074,
+    "votes": 27,
+    "release": "2026-12-15",
+    "genres": [
+      10759,
+      80
+    ],
+    "popularity": 1959.3163
+  },
+  {
     "id": 33238,
     "tmdb_id": 33238,
     "type": "tv",
@@ -14,7 +31,7 @@
       35,
       10764
     ],
-    "popularity": 690.9475
+    "popularity": 727.0514
   },
   {
     "id": 22980,
@@ -31,7 +48,7 @@
       10767,
       35
     ],
-    "popularity": 676.5619
+    "popularity": 626.0308
   },
   {
     "id": 4614,
@@ -49,7 +66,7 @@
       18,
       10759
     ],
-    "popularity": 520.8911
+    "popularity": 468.7888
   },
   {
     "id": 2261,
@@ -65,24 +82,7 @@
     "genres": [
       10767
     ],
-    "popularity": 507.5141
-  },
-  {
-    "id": 59941,
-    "tmdb_id": 59941,
-    "type": "tv",
-    "title": "The Tonight Show Starring Jimmy Fallon",
-    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
-    "rating": 5.8,
-    "votes": 413,
-    "release": "2014-02-17",
-    "genres": [
-      35,
-      10767
-    ],
-    "popularity": 476.0783
+    "popularity": 470.004
   },
   {
     "id": 94722,
@@ -98,7 +98,7 @@
     "genres": [
       10763
     ],
-    "popularity": 450.5638
+    "popularity": 435.8416
   },
   {
     "id": 2224,
@@ -115,7 +115,24 @@
       10763,
       35
     ],
-    "popularity": 445.6915
+    "popularity": 416.0835
+  },
+  {
+    "id": 59941,
+    "tmdb_id": 59941,
+    "type": "tv",
+    "title": "The Tonight Show Starring Jimmy Fallon",
+    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
+    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w780/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
+    "rating": 5.8,
+    "votes": 413,
+    "release": "2014-02-17",
+    "genres": [
+      35,
+      10767
+    ],
+    "popularity": 436.4868
   },
   {
     "id": 65733,
@@ -136,7 +153,7 @@
       10762,
       10751
     ],
-    "popularity": 436.3453
+    "popularity": 432.6746
   },
   {
     "id": 206559,
@@ -152,7 +169,7 @@
     "genres": [
       10766
     ],
-    "popularity": 421.3823
+    "popularity": 392.4092
   },
   {
     "id": 456,
@@ -163,13 +180,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
     "rating": 8.031,
-    "votes": 11249,
+    "votes": 11251,
     "release": "1989-12-17",
     "genres": [
       16,
       35
     ],
-    "popularity": 400.5403
+    "popularity": 389.6269
   },
   {
     "id": 498,
@@ -186,7 +203,7 @@
       10767,
       35
     ],
-    "popularity": 395.1228
+    "popularity": 359.3127
   },
   {
     "id": 11890,
@@ -202,7 +219,7 @@
     "genres": [
       10766
     ],
-    "popularity": 385.8251
+    "popularity": 348.5306
   },
   {
     "id": 2661,
@@ -220,7 +237,7 @@
       10765,
       18
     ],
-    "popularity": 374.4171
+    "popularity": 369.0098
   },
   {
     "id": 63770,
@@ -237,7 +254,7 @@
       35,
       10767
     ],
-    "popularity": 370.3396
+    "popularity": 335.1594
   },
   {
     "id": 61818,
@@ -254,7 +271,7 @@
       10767,
       35
     ],
-    "popularity": 368.9915
+    "popularity": 327.6768
   },
   {
     "id": 2734,
@@ -272,7 +289,7 @@
       18,
       9648
     ],
-    "popularity": 366.2902
+    "popularity": 355.2958
   },
   {
     "id": 14424,
@@ -290,7 +307,7 @@
       35,
       18
     ],
-    "popularity": 360.8598
+    "popularity": 328.4079
   },
   {
     "id": 45789,
@@ -307,7 +324,7 @@
       18,
       10766
     ],
-    "popularity": 351.173
+    "popularity": 333.498
   },
   {
     "id": 549,
@@ -324,22 +341,6 @@
       80,
       18
     ],
-    "popularity": 343.3876
-  },
-  {
-    "id": 291,
-    "tmdb_id": 291,
-    "type": "tv",
-    "title": "Coronation Street",
-    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg",
-    "rating": 5.268,
-    "votes": 123,
-    "release": "1960-12-09",
-    "genres": [
-      10766
-    ],
-    "popularity": 330.0401
+    "popularity": 322.6975
   }
 ]

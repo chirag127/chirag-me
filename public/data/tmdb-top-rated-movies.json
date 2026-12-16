@@ -8,7 +8,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/360qdtu2hLnqMu8SVHMywn420w1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
     "rating": 8.975,
-    "votes": 550,
+    "votes": 552,
     "release": "2026-06-23",
     "genres": [
       16,
@@ -16,7 +16,7 @@
       12,
       18
     ],
-    "popularity": 30.0972
+    "popularity": 31.94
   },
   {
     "id": 980431,
@@ -26,8 +26,8 @@
     "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
     "poster": "https://image.tmdb.org/t/p/w342/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-    "rating": 8.903,
-    "votes": 1521,
+    "rating": 8.9,
+    "votes": 1522,
     "release": "2026-07-24",
     "genres": [
       16,
@@ -35,7 +35,7 @@
       14,
       28
     ],
-    "popularity": 32.6597
+    "popularity": 31.9686
   },
   {
     "id": 1007757,
@@ -54,7 +54,7 @@
       10751,
       14
     ],
-    "popularity": 24.0753
+    "popularity": 23.0157
   },
   {
     "id": 1632181,
@@ -71,7 +71,7 @@
       35,
       10749
     ],
-    "popularity": 10.2119
+    "popularity": 9.7783
   },
   {
     "id": 1311031,
@@ -89,7 +89,7 @@
       28,
       14
     ],
-    "popularity": 28.2066
+    "popularity": 26.8485
   },
   {
     "id": 278,
@@ -99,14 +99,14 @@
     "overview": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
     "poster": "https://image.tmdb.org/t/p/w342/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
-    "rating": 8.7,
-    "votes": 32109,
+    "rating": 8.736,
+    "votes": 32115,
     "release": "1994-09-23",
     "genres": [
       18,
       80
     ],
-    "popularity": 59.5228
+    "popularity": 56.2963
   },
   {
     "id": 1621552,
@@ -124,7 +124,7 @@
       28,
       53
     ],
-    "popularity": 16.022
+    "popularity": 17.0258
   },
   {
     "id": 238,
@@ -135,13 +135,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/tSPT36ZKlP2WVHJLM4cQPLSzv3b.jpg",
     "rating": 8.691,
-    "votes": 24192,
+    "votes": 24197,
     "release": "1972-03-14",
     "genres": [
       18,
       80
     ],
-    "popularity": 58.4387
+    "popularity": 54.0413
   },
   {
     "id": 687163,
@@ -151,15 +151,15 @@
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "poster": "https://image.tmdb.org/t/p/w342/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
-    "rating": 8.601,
-    "votes": 9288,
+    "rating": 8.602,
+    "votes": 9297,
     "release": "2026-03-15",
     "genres": [
       878,
       12,
       35
     ],
-    "popularity": 70.3096
+    "popularity": 67.6241
   },
   {
     "id": 389,
@@ -170,12 +170,12 @@
     "poster": "https://image.tmdb.org/t/p/w342/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
     "rating": 8.581,
-    "votes": 10733,
+    "votes": 10735,
     "release": "1957-04-10",
     "genres": [
       18
     ],
-    "popularity": 26.9975
+    "popularity": 26.2593
   },
   {
     "id": 240,
@@ -186,13 +186,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
     "rating": 8.575,
-    "votes": 14760,
+    "votes": 14764,
     "release": "1974-12-20",
     "genres": [
       18,
       80
     ],
-    "popularity": 29.7126
+    "popularity": 26.7975
   },
   {
     "id": 424,
@@ -203,14 +203,14 @@
     "poster": "https://image.tmdb.org/t/p/w342/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
     "rating": 8.57,
-    "votes": 18338,
+    "votes": 18341,
     "release": "1993-12-15",
     "genres": [
       18,
       36,
       10752
     ],
-    "popularity": 27.5033
+    "popularity": 26.3678
   },
   {
     "id": 1218925,
@@ -220,8 +220,8 @@
     "overview": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
     "poster": "https://image.tmdb.org/t/p/w342/jRCu8F0nypHTj9O2ofVZ42FcPER.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
-    "rating": 8.552,
-    "votes": 1375,
+    "rating": 8.554,
+    "votes": 1377,
     "release": "2025-09-19",
     "genres": [
       16,
@@ -229,7 +229,7 @@
       10749,
       14
     ],
-    "popularity": 27.6401
+    "popularity": 26.7217
   },
   {
     "id": 155,
@@ -239,15 +239,15 @@
     "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
     "poster": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
-    "rating": 8.5,
-    "votes": 37681,
+    "rating": 8.542,
+    "votes": 37690,
     "release": "2008-07-16",
     "genres": [
       28,
       53,
       80
     ],
-    "popularity": 58.8418
+    "popularity": 58.7152
   },
   {
     "id": 1232449,
@@ -264,7 +264,7 @@
       18,
       10749
     ],
-    "popularity": 14.8433
+    "popularity": 14.6014
   },
   {
     "id": 129,
@@ -275,7 +275,7 @@
     "poster": "https://image.tmdb.org/t/p/w342/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
     "rating": 8.537,
-    "votes": 19411,
+    "votes": 19420,
     "release": "2001-07-20",
     "genres": [
       16,
@@ -283,7 +283,7 @@
       14,
       12
     ],
-    "popularity": 46.8144
+    "popularity": 45.9116
   },
   {
     "id": 936075,
@@ -293,14 +293,14 @@
     "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
     "poster": "https://image.tmdb.org/t/p/w342/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-    "rating": 8.532,
-    "votes": 4899,
+    "rating": 8.531,
+    "votes": 4903,
     "release": "2026-04-22",
     "genres": [
       10402,
       18
     ],
-    "popularity": 29.3272
+    "popularity": 30.3499
   },
   {
     "id": 1630423,
@@ -318,7 +318,7 @@
       18,
       10749
     ],
-    "popularity": 10.513
+    "popularity": 10.5969
   },
   {
     "id": 122,
@@ -329,14 +329,14 @@
     "poster": "https://image.tmdb.org/t/p/w342/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
     "rating": 8.51,
-    "votes": 28071,
+    "votes": 28075,
     "release": "2003-12-17",
     "genres": [
       12,
       14,
       28
     ],
-    "popularity": 41.5793
+    "popularity": 38.7497
   },
   {
     "id": 497,
@@ -347,13 +347,13 @@
     "poster": "https://image.tmdb.org/t/p/w342/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w780/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
     "rating": 8.504,
-    "votes": 20306,
+    "votes": 20310,
     "release": "1999-12-10",
     "genres": [
       14,
       18,
       80
     ],
-    "popularity": 29.7976
+    "popularity": 27.9987
   }
 ]

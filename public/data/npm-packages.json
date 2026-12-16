@@ -1,12 +1,69 @@
 [
   {
     "downloads": {
+      "monthly": 567,
+      "weekly": 171
+    },
+    "dependents": 0,
+    "updated": "2026-12-14T11:26:10.670Z",
+    "searchScore": 31.150139,
+    "package": {
+      "name": "@chirag127/oz-ai",
+      "keywords": [
+        "g4f",
+        "gpt4free",
+        "ai",
+        "llm",
+        "chat",
+        "no-key",
+        "failover",
+        "openai-compatible",
+        "oriz",
+        "design-system",
+        "framework-agnostic"
+      ],
+      "version": "0.3.3",
+      "description": "Single client-side AI client for the fleet — wraps g4f (@gpt4free/g4f.dev) with multi-provider failover (default auto-router → DeepInfra → Puter). Framework-agnostic TS. chat/complete/vision/image/listModels, streaming, AbortSignal. Change the provider st",
+      "sanitized_name": "@chirag127/oz-ai",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-08-17T10:00:29.177Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/design-system#readme",
+        "repository": "git+https://github.com/chirag127/design-system.git",
+        "bugs": "https://github.com/chirag127/design-system/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/oz-ai"
+      }
+    },
+    "score": {
+      "final": 31.150139,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
       "monthly": 522,
       "weekly": 182
     },
     "dependents": 0,
     "updated": "2026-12-14T07:51:13.633Z",
-    "searchScore": 31.372952,
+    "searchScore": 30.917753,
     "package": {
       "name": "@chirag127/oriz-ai-providers",
       "keywords": [
@@ -48,64 +105,7 @@
       }
     },
     "score": {
-      "final": 31.372952,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 567,
-      "weekly": 171
-    },
-    "dependents": 0,
-    "updated": "2026-12-14T11:26:10.670Z",
-    "searchScore": 31.045832,
-    "package": {
-      "name": "@chirag127/oz-ai",
-      "keywords": [
-        "g4f",
-        "gpt4free",
-        "ai",
-        "llm",
-        "chat",
-        "no-key",
-        "failover",
-        "openai-compatible",
-        "oriz",
-        "design-system",
-        "framework-agnostic"
-      ],
-      "version": "0.3.3",
-      "description": "Single client-side AI client for the fleet — wraps g4f (@gpt4free/g4f.dev) with multi-provider failover (default auto-router → DeepInfra → Puter). Framework-agnostic TS. chat/complete/vision/image/listModels, streaming, AbortSignal. Change the provider st",
-      "sanitized_name": "@chirag127/oz-ai",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-08-17T10:00:29.177Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/design-system#readme",
-        "repository": "git+https://github.com/chirag127/design-system.git",
-        "bugs": "https://github.com/chirag127/design-system/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/oz-ai"
-      }
-    },
-    "score": {
-      "final": 31.045832,
+      "final": 30.917753,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -123,7 +123,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-15T05:51:07.728Z",
-    "searchScore": 28.24423,
+    "searchScore": 27.452858,
     "package": {
       "name": "@chirag127/ai",
       "keywords": [
@@ -160,7 +160,7 @@
       }
     },
     "score": {
-      "final": 28.24423,
+      "final": 27.452858,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -173,60 +173,12 @@
   },
   {
     "downloads": {
-      "monthly": 172,
-      "weekly": 23
+      "monthly": 240,
+      "weekly": 70
     },
     "dependents": 0,
-    "updated": "2026-12-14T11:41:12.862Z",
-    "searchScore": 25.424063,
-    "package": {
-      "name": "@chirag127/astro-chrome",
-      "keywords": [
-        "chirag127",
-        "oriz"
-      ],
-      "version": "0.1.7",
-      "description": "Shared visual chrome for chirag127 Astro sites — Header / Footer / Wordmark / AccountPanel / FinishSignIn / MultiSearch / StatusBanner / ConsentBanner / LegalFooter. Mobile-first responsive at 320/768/1024/1440. Peer-deps on @chirag127/astro-shell.",
-      "sanitized_name": "@chirag127/astro-chrome",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-06-22T09:37:39.921Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/astro-chrome-npm-pkg#readme",
-        "repository": "git+https://github.com/chirag127/astro-chrome-npm-pkg.git",
-        "bugs": "https://github.com/chirag127/astro-chrome-npm-pkg/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/astro-chrome"
-      }
-    },
-    "score": {
-      "final": 25.424063,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 180,
-      "weekly": 60
-    },
-    "dependents": 0,
-    "updated": "2026-12-09T07:06:09.885Z",
-    "searchScore": 24.783224,
+    "updated": "2026-12-16T07:11:08.346Z",
+    "searchScore": 26.437195,
     "package": {
       "name": "@chirag127/astro-shell",
       "keywords": [
@@ -256,7 +208,55 @@
       }
     },
     "score": {
-      "final": 24.783224,
+      "final": 26.437195,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 172,
+      "weekly": 23
+    },
+    "dependents": 0,
+    "updated": "2026-12-14T11:41:12.862Z",
+    "searchScore": 25.642773,
+    "package": {
+      "name": "@chirag127/astro-chrome",
+      "keywords": [
+        "chirag127",
+        "oriz"
+      ],
+      "version": "0.1.7",
+      "description": "Shared visual chrome for chirag127 Astro sites — Header / Footer / Wordmark / AccountPanel / FinishSignIn / MultiSearch / StatusBanner / ConsentBanner / LegalFooter. Mobile-first responsive at 320/768/1024/1440. Peer-deps on @chirag127/astro-shell.",
+      "sanitized_name": "@chirag127/astro-chrome",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-06-22T09:37:39.921Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/astro-chrome-npm-pkg#readme",
+        "repository": "git+https://github.com/chirag127/astro-chrome-npm-pkg.git",
+        "bugs": "https://github.com/chirag127/astro-chrome-npm-pkg/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/astro-chrome"
+      }
+    },
+    "score": {
+      "final": 25.642773,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -274,7 +274,7 @@
     },
     "dependents": "1",
     "updated": "2026-12-15T07:46:12.198Z",
-    "searchScore": 24.783224,
+    "searchScore": 24.86649,
     "package": {
       "name": "@chirag127/keyless-kilo",
       "keywords": [
@@ -312,7 +312,7 @@
       }
     },
     "score": {
-      "final": 24.783224,
+      "final": 24.86649,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -330,7 +330,7 @@
     },
     "dependents": "1",
     "updated": "2026-12-15T08:41:26.459Z",
-    "searchScore": 23.920057,
+    "searchScore": 23.249844,
     "package": {
       "name": "@chirag127/keyless-pollinations",
       "keywords": [
@@ -367,7 +367,55 @@
       }
     },
     "score": {
-      "final": 23.920057,
+      "final": 23.249844,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 109,
+      "weekly": 19
+    },
+    "dependents": 0,
+    "updated": "2026-12-13T19:11:13.844Z",
+    "searchScore": 23.057627,
+    "package": {
+      "name": "@chirag127/astro-data",
+      "keywords": [
+        "chirag127",
+        "oriz"
+      ],
+      "version": "0.1.1",
+      "description": "Data-fetching primitives — TanStack Query setup, typed Firestore helpers, LocalStorage hooks.",
+      "sanitized_name": "@chirag127/astro-data",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-06-21T17:05:49.184Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/astro-data-npm-pkg#readme",
+        "repository": "git+https://github.com/chirag127/astro-data-npm-pkg.git",
+        "bugs": "https://github.com/chirag127/astro-data-npm-pkg/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/astro-data"
+      }
+    },
+    "score": {
+      "final": 23.057627,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -385,7 +433,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-14T20:01:11.499Z",
-    "searchScore": 23.380955,
+    "searchScore": 22.988575,
     "package": {
       "name": "@chirag127/mdv-mcp",
       "keywords": [
@@ -425,107 +473,7 @@
       }
     },
     "score": {
-      "final": 23.380955,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 109,
-      "weekly": 19
-    },
-    "dependents": 0,
-    "updated": "2026-12-13T19:11:13.844Z",
-    "searchScore": 22.996532,
-    "package": {
-      "name": "@chirag127/astro-data",
-      "keywords": [
-        "chirag127",
-        "oriz"
-      ],
-      "version": "0.1.1",
-      "description": "Data-fetching primitives — TanStack Query setup, typed Firestore helpers, LocalStorage hooks.",
-      "sanitized_name": "@chirag127/astro-data",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-06-21T17:05:49.184Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/astro-data-npm-pkg#readme",
-        "repository": "git+https://github.com/chirag127/astro-data-npm-pkg.git",
-        "bugs": "https://github.com/chirag127/astro-data-npm-pkg/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/astro-data"
-      }
-    },
-    "score": {
-      "final": 22.996532,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 116,
-      "weekly": 35
-    },
-    "dependents": 0,
-    "updated": "2026-12-13T15:31:12.758Z",
-    "searchScore": 22.923635,
-    "package": {
-      "name": "@chirag127/astro-test-utils",
-      "keywords": [
-        "chirag127",
-        "oriz",
-        "testing",
-        "vitest",
-        "playwright",
-        "msw"
-      ],
-      "version": "0.1.1",
-      "description": "Common Vitest + Playwright + MSW + Firebase test fixtures for the chirag127/oriz family. Thin wrapper over @firebase/rules-unit-testing, msw, @playwright/test.",
-      "sanitized_name": "@chirag127/astro-test-utils",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "SEE LICENSE IN LICENSE",
-      "date": "2026-06-21T13:26:16.235Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/astro-test-utils-npm-pkg#readme",
-        "repository": "git+https://github.com/chirag127/astro-test-utils-npm-pkg.git",
-        "bugs": "https://github.com/chirag127/astro-test-utils-npm-pkg/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/astro-test-utils"
-      }
-    },
-    "score": {
-      "final": 22.923635,
+      "final": 22.988575,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -543,7 +491,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-11T14:31:09.261Z",
-    "searchScore": 22.839655,
+    "searchScore": 22.900333,
     "package": {
       "name": "@chirag127/oz-tokens-base",
       "keywords": [
@@ -578,7 +526,7 @@
       }
     },
     "score": {
-      "final": 22.839655,
+      "final": 22.900333,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -596,7 +544,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-15T07:51:37.597Z",
-    "searchScore": 22.776125,
+    "searchScore": 22.804306,
     "package": {
       "name": "@chirag127/keyless-opencode-zen",
       "keywords": [
@@ -634,7 +582,7 @@
       }
     },
     "score": {
-      "final": 22.776125,
+      "final": 22.804306,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -652,7 +600,7 @@
     },
     "dependents": "0",
     "updated": "2026-12-15T07:51:37.042Z",
-    "searchScore": 22.724806,
+    "searchScore": 22.752924,
     "package": {
       "name": "@chirag127/keyless-ai",
       "keywords": [
@@ -690,7 +638,7 @@
       }
     },
     "score": {
-      "final": 22.724806,
+      "final": 22.752924,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -708,7 +656,7 @@
     },
     "dependents": "1",
     "updated": "2026-12-15T08:41:30.918Z",
-    "searchScore": 22.49412,
+    "searchScore": 22.687624,
     "package": {
       "name": "@chirag127/keyless-ovh",
       "keywords": [
@@ -746,7 +694,59 @@
       }
     },
     "score": {
-      "final": 22.49412,
+      "final": 22.687624,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 116,
+      "weekly": 35
+    },
+    "dependents": 0,
+    "updated": "2026-12-13T15:31:12.758Z",
+    "searchScore": 22.53893,
+    "package": {
+      "name": "@chirag127/astro-test-utils",
+      "keywords": [
+        "chirag127",
+        "oriz",
+        "testing",
+        "vitest",
+        "playwright",
+        "msw"
+      ],
+      "version": "0.1.1",
+      "description": "Common Vitest + Playwright + MSW + Firebase test fixtures for the chirag127/oriz family. Thin wrapper over @firebase/rules-unit-testing, msw, @playwright/test.",
+      "sanitized_name": "@chirag127/astro-test-utils",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "SEE LICENSE IN LICENSE",
+      "date": "2026-06-21T13:26:16.235Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/astro-test-utils-npm-pkg#readme",
+        "repository": "git+https://github.com/chirag127/astro-test-utils-npm-pkg.git",
+        "bugs": "https://github.com/chirag127/astro-test-utils-npm-pkg/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/astro-test-utils"
+      }
+    },
+    "score": {
+      "final": 22.53893,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -764,7 +764,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-11T14:31:09.248Z",
-    "searchScore": 22.26742,
+    "searchScore": 21.893728,
     "package": {
       "name": "@chirag127/oz-chrome",
       "keywords": [
@@ -798,7 +798,7 @@
       }
     },
     "score": {
-      "final": 22.26742,
+      "final": 21.893728,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -816,7 +816,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-11T14:31:07.529Z",
-    "searchScore": 21.813278,
+    "searchScore": 21.886566,
     "package": {
       "name": "@chirag127/oz-file",
       "keywords": [
@@ -853,7 +853,58 @@
       }
     },
     "score": {
-      "final": 21.813278,
+      "final": 21.886566,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 90,
+      "weekly": 38
+    },
+    "dependents": 0,
+    "updated": "2026-12-16T01:41:19.389Z",
+    "searchScore": 21.163137,
+    "package": {
+      "name": "@chirag127/astro-billing",
+      "keywords": [
+        "chirag127",
+        "oriz",
+        "razorpay",
+        "billing",
+        "astro"
+      ],
+      "version": "0.1.2",
+      "description": "Razorpay checkout (single-domain on oriz.in) + 3-tier <Pricing /> + Firestore webhook for the oriz family.",
+      "sanitized_name": "@chirag127/astro-billing",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-06-23T10:31:12.480Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/astro-billing-npm-pkg#readme",
+        "repository": "git+https://github.com/chirag127/astro-billing-npm-pkg.git",
+        "bugs": "https://github.com/chirag127/astro-billing-npm-pkg/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/astro-billing"
+      }
+    },
+    "score": {
+      "final": 21.163137,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -871,7 +922,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-14T06:51:10.154Z",
-    "searchScore": 20.751823,
+    "searchScore": 20.806955,
     "package": {
       "name": "@chirag127/omni-publish",
       "keywords": [
@@ -913,7 +964,7 @@
       }
     },
     "score": {
-      "final": 20.751823,
+      "final": 20.806955,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -931,7 +982,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-14T09:01:09.487Z",
-    "searchScore": 20.267838,
+    "searchScore": 19.973766,
     "package": {
       "name": "@chirag127/oriz-ui",
       "keywords": [
@@ -965,58 +1016,7 @@
       }
     },
     "score": {
-      "final": 20.267838,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 58,
-      "weekly": 25
-    },
-    "dependents": 0,
-    "updated": "2026-12-09T01:36:22.439Z",
-    "searchScore": 19.121298,
-    "package": {
-      "name": "@chirag127/astro-billing",
-      "keywords": [
-        "chirag127",
-        "oriz",
-        "razorpay",
-        "billing",
-        "astro"
-      ],
-      "version": "0.1.2",
-      "description": "Razorpay checkout (single-domain on oriz.in) + 3-tier <Pricing /> + Firestore webhook for the oriz family.",
-      "sanitized_name": "@chirag127/astro-billing",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-06-23T10:31:12.480Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/astro-billing-npm-pkg#readme",
-        "repository": "git+https://github.com/chirag127/astro-billing-npm-pkg.git",
-        "bugs": "https://github.com/chirag127/astro-billing-npm-pkg/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/astro-billing"
-      }
-    },
-    "score": {
-      "final": 19.121298,
+      "final": 19.973766,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1034,7 +1034,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-13T12:36:15.551Z",
-    "searchScore": 17.952843,
+    "searchScore": 18.000538,
     "package": {
       "name": "@chirag127/astro-forms",
       "keywords": [
@@ -1070,7 +1070,60 @@
       }
     },
     "score": {
-      "final": 17.952843,
+      "final": 18.000538,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 37,
+      "weekly": 15
+    },
+    "dependents": 0,
+    "updated": "2026-12-16T09:06:10.758Z",
+    "searchScore": 17.724398,
+    "package": {
+      "name": "@chirag127/data-firebase",
+      "keywords": [
+        "firebase",
+        "firestore",
+        "data-adapter",
+        "user-data",
+        "oriz",
+        "design-system",
+        "framework-agnostic"
+      ],
+      "version": "0.2.0",
+      "description": "Thin framework-agnostic Firebase Firestore adapter for small user-data. Inits from PUBLIC_FIREBASE_* env, exposes tiny getDoc/setDoc/onSnapshot wrappers. Never hardcodes secrets — config read from env or passed explicitly.",
+      "sanitized_name": "@chirag127/data-firebase",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-08-05T07:30:57.693Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/design-system#readme",
+        "repository": "git+https://github.com/chirag127/design-system.git",
+        "bugs": "https://github.com/chirag127/design-system/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/data-firebase"
+      }
+    },
+    "score": {
+      "final": 17.724398,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1088,7 +1141,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-14T08:41:08.837Z",
-    "searchScore": 17.6257,
+    "searchScore": 17.569403,
     "package": {
       "name": "@chirag127/oriz-rate-limit",
       "keywords": [
@@ -1123,7 +1176,7 @@
       }
     },
     "score": {
-      "final": 17.6257,
+      "final": 17.569403,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1136,26 +1189,26 @@
   },
   {
     "downloads": {
-      "monthly": 41,
-      "weekly": 13
+      "monthly": 42,
+      "weekly": 16
     },
     "dependents": 0,
-    "updated": "2026-12-10T23:21:10.173Z",
-    "searchScore": 17.285906,
+    "updated": "2026-12-16T09:06:15.461Z",
+    "searchScore": 17.550388,
     "package": {
-      "name": "@chirag127/okf-knowledge-mcp",
+      "name": "@chirag127/auth",
       "keywords": [
-        "mcp",
-        "model-context-protocol",
-        "knowledge-base",
-        "okf",
-        "markdown",
-        "ai-agent",
-        "git"
+        "clerk",
+        "auth",
+        "react",
+        "island",
+        "oriz",
+        "design-system",
+        "framework-agnostic"
       ],
-      "version": "1.0.0",
-      "description": "MCP server to read, search, write, and automatically sync OKF (Open Knowledge Format) markdown knowledge bases",
-      "sanitized_name": "@chirag127/okf-knowledge-mcp",
+      "version": "0.2.0",
+      "description": "Clerk auth adapter for oriz family sites. Drop-in React island — ClerkProvider wrapper, sign-in/out buttons, account panel, and useOrizAuth hook. Unstyled with data-oriz-auth-* hooks so each site themes it.",
+      "sanitized_name": "@chirag127/auth",
       "publisher": {
         "email": "whyiswhen@gmail.com",
         "username": "chirag127"
@@ -1167,13 +1220,16 @@
         }
       ],
       "license": "MIT",
-      "date": "2026-07-16T21:37:25.062Z",
+      "date": "2026-08-05T07:30:43.402Z",
       "links": {
-        "npm": "https://www.npmjs.com/package/@chirag127/okf-knowledge-mcp"
+        "homepage": "https://github.com/chirag127/design-system#readme",
+        "repository": "git+https://github.com/chirag127/design-system.git",
+        "bugs": "https://github.com/chirag127/design-system/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/auth"
       }
     },
     "score": {
-      "final": 17.285906,
+      "final": 17.550388,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1191,7 +1247,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-11T12:46:07.693Z",
-    "searchScore": 17.054468,
+    "searchScore": 17.201178,
     "package": {
       "name": "envpact-cli",
       "keywords": [
@@ -1229,7 +1285,7 @@
       }
     },
     "score": {
-      "final": 17.054468,
+      "final": 17.201178,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1242,21 +1298,26 @@
   },
   {
     "downloads": {
-      "monthly": 35,
-      "weekly": 10
+      "monthly": 41,
+      "weekly": 13
     },
     "dependents": 0,
-    "updated": "2026-12-13T14:36:08.565Z",
-    "searchScore": 16.688763,
+    "updated": "2026-12-10T23:21:10.173Z",
+    "searchScore": 17.035099,
     "package": {
-      "name": "@chirag127/auth-cli",
+      "name": "@chirag127/okf-knowledge-mcp",
       "keywords": [
-        "chirag127",
-        "oriz"
+        "mcp",
+        "model-context-protocol",
+        "knowledge-base",
+        "okf",
+        "markdown",
+        "ai-agent",
+        "git"
       ],
-      "version": "0.1.0",
-      "description": "CLI auth — Firebase OAuth device-code flow + token store at ~/.config/oriz/auth.json + refresh on 401. Peer-deps on @chirag127/auth-core.",
-      "sanitized_name": "@chirag127/auth-cli",
+      "version": "1.0.0",
+      "description": "MCP server to read, search, write, and automatically sync OKF (Open Knowledge Format) markdown knowledge bases",
+      "sanitized_name": "@chirag127/okf-knowledge-mcp",
       "publisher": {
         "email": "whyiswhen@gmail.com",
         "username": "chirag127"
@@ -1267,17 +1328,118 @@
           "username": "chirag127"
         }
       ],
-      "license": "SEE LICENSE IN LICENSE",
-      "date": "2026-06-21T12:33:18.461Z",
+      "license": "MIT",
+      "date": "2026-07-16T21:37:25.062Z",
       "links": {
-        "homepage": "https://github.com/chirag127/auth-cli-npm-pkg#readme",
-        "repository": "git+https://github.com/chirag127/auth-cli-npm-pkg.git",
-        "bugs": "https://github.com/chirag127/auth-cli-npm-pkg/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/auth-cli"
+        "npm": "https://www.npmjs.com/package/@chirag127/okf-knowledge-mcp"
       }
     },
     "score": {
-      "final": 16.688763,
+      "final": 17.035099,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 37,
+      "weekly": 14
+    },
+    "dependents": "1",
+    "updated": "2026-12-16T09:06:12.967Z",
+    "searchScore": 16.865484,
+    "package": {
+      "name": "@chirag127/a11y",
+      "keywords": [
+        "a11y",
+        "accessibility",
+        "focus-trap",
+        "roving-tabindex",
+        "aria",
+        "framework-agnostic",
+        "design-system"
+      ],
+      "version": "0.2.0",
+      "description": "Framework-agnostic accessibility primitives: focus-trap, roving-tabindex, ARIA helpers. Zero dependencies — works in Astro, Next, Vue, Svelte, or plain HTML.",
+      "sanitized_name": "@chirag127/a11y",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-08-05T07:30:16.673Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/design-system#readme",
+        "repository": "git+https://github.com/chirag127/design-system.git",
+        "bugs": "https://github.com/chirag127/design-system/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/a11y"
+      }
+    },
+    "score": {
+      "final": 16.865484,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 39,
+      "weekly": 14
+    },
+    "dependents": "3",
+    "updated": "2026-12-16T09:06:23.267Z",
+    "searchScore": 16.695652,
+    "package": {
+      "name": "@chirag127/tokens",
+      "keywords": [
+        "design-tokens",
+        "css-variables",
+        "theme",
+        "design-system",
+        "framework-agnostic"
+      ],
+      "version": "0.2.0",
+      "description": "Framework-agnostic design tokens: shared primitives + per-archetype identity palettes (editorial, marketing, dashboard, docs). Pure CSS — works in Astro, Next.js, React, Vue, Svelte, or plain HTML.",
+      "sanitized_name": "@chirag127/tokens",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-08-05T07:31:12.219Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/design-system#readme",
+        "repository": "git+https://github.com/chirag127/design-system.git",
+        "bugs": "https://github.com/chirag127/design-system/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/tokens"
+      }
+    },
+    "score": {
+      "final": 16.695652,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1295,7 +1457,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-15T07:51:18.878Z",
-    "searchScore": 16.594591,
+    "searchScore": 16.650345,
     "package": {
       "name": "envpact-mcp",
       "keywords": [
@@ -1334,7 +1496,59 @@
       }
     },
     "score": {
-      "final": 16.594591,
+      "final": 16.650345,
+      "detail": {
+        "popularity": 1,
+        "quality": 1,
+        "maintenance": 1
+      }
+    },
+    "flags": {
+      "insecure": 0
+    }
+  },
+  {
+    "downloads": {
+      "monthly": 38,
+      "weekly": 14
+    },
+    "dependents": "2",
+    "updated": "2026-12-16T09:06:14.884Z",
+    "searchScore": 16.633545,
+    "package": {
+      "name": "@chirag127/atoms",
+      "keywords": [
+        "web-components",
+        "atoms",
+        "ui",
+        "design-system",
+        "framework-agnostic",
+        "vanilla-js"
+      ],
+      "version": "0.2.0",
+      "description": "Framework-agnostic atomic web components (buttons, chips, cards, badges, fields, nav links, prose). Vanilla custom elements, zero dependencies — they restyle automatically under any @chirag127/theme archetype.",
+      "sanitized_name": "@chirag127/atoms",
+      "publisher": {
+        "email": "whyiswhen@gmail.com",
+        "username": "chirag127"
+      },
+      "maintainers": [
+        {
+          "email": "whyiswhen@gmail.com",
+          "username": "chirag127"
+        }
+      ],
+      "license": "MIT",
+      "date": "2026-08-05T07:30:28.028Z",
+      "links": {
+        "homepage": "https://github.com/chirag127/design-system#readme",
+        "repository": "git+https://github.com/chirag127/design-system.git",
+        "bugs": "https://github.com/chirag127/design-system/issues",
+        "npm": "https://www.npmjs.com/package/@chirag127/atoms"
+      }
+    },
+    "score": {
+      "final": 16.633545,
       "detail": {
         "popularity": 1,
         "quality": 1,
@@ -1352,7 +1566,7 @@
     },
     "dependents": 0,
     "updated": "2026-12-09T20:16:16.499Z",
-    "searchScore": 16.54611,
+    "searchScore": 16.566582,
     "package": {
       "name": "@chirag127/md3-tokens",
       "keywords": [
@@ -1384,213 +1598,7 @@
       }
     },
     "score": {
-      "final": 16.54611,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 33,
-      "weekly": 10
-    },
-    "dependents": 0,
-    "updated": "2026-12-14T08:41:09.814Z",
-    "searchScore": 16.294285,
-    "package": {
-      "name": "@chirag127/oriz-consent",
-      "keywords": [
-        "chirag127",
-        "oriz",
-        "consent",
-        "gdpr",
-        "dpdp",
-        "gpc",
-        "klaro",
-        "cookie-banner"
-      ],
-      "version": "0.1.0",
-      "description": "Klaro-based consent manager covering EU GDPR + UK + India DPDP + US GPC (Global Privacy Control) signals. Cookie banner + preference center.",
-      "sanitized_name": "@chirag127/oriz-consent",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-06-22T06:37:01.283Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/oriz-consent-npm-pkg#readme",
-        "repository": "git+https://github.com/chirag127/oriz-consent-npm-pkg.git",
-        "bugs": "https://github.com/chirag127/oriz-consent-npm-pkg/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/oriz-consent"
-      }
-    },
-    "score": {
-      "final": 16.294285,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 34,
-      "weekly": 12
-    },
-    "dependents": 0,
-    "updated": "2026-12-09T20:21:13.709Z",
-    "searchScore": 16.249472,
-    "package": {
-      "name": "@chirag127/date-utils",
-      "keywords": [
-        "date",
-        "time",
-        "utilities",
-        "timeago"
-      ],
-      "version": "1.0.0",
-      "description": "Tiny date utilities — timeAgo, formatDate, fromUnix, toISO",
-      "sanitized_name": "@chirag127/date-utils",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-07-08T18:32:55.789Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/workspace#readme",
-        "repository": "git+https://github.com/chirag127/workspace.git",
-        "bugs": "https://github.com/chirag127/workspace/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/date-utils"
-      }
-    },
-    "score": {
-      "final": 16.249472,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 32,
-      "weekly": 11
-    },
-    "dependents": 0,
-    "updated": "2026-12-10T03:16:24.810Z",
-    "searchScore": 16.222078,
-    "package": {
-      "name": "@chirag127/astro-analytics",
-      "keywords": [
-        "astro",
-        "analytics",
-        "cloudflare",
-        "clarity",
-        "posthog",
-        "google-analytics",
-        "ga4",
-        "sentry",
-        "umami",
-        "pirsch",
-        "plausible"
-      ],
-      "version": "1.1.0",
-      "description": "Multi-provider analytics for Astro — CF, Clarity, PostHog, GA4, Sentry, Umami, Pirsch, Plausible",
-      "sanitized_name": "@chirag127/astro-analytics",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-07-08T18:31:08.680Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/workspace#readme",
-        "repository": "git+https://github.com/chirag127/workspace.git",
-        "bugs": "https://github.com/chirag127/workspace/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/astro-analytics"
-      }
-    },
-    "score": {
-      "final": 16.222078,
-      "detail": {
-        "popularity": 1,
-        "quality": 1,
-        "maintenance": 1
-      }
-    },
-    "flags": {
-      "insecure": 0
-    }
-  },
-  {
-    "downloads": {
-      "monthly": 28,
-      "weekly": 11
-    },
-    "dependents": 0,
-    "updated": "2026-12-09T20:21:11.453Z",
-    "searchScore": 16.210653,
-    "package": {
-      "name": "@chirag127/astro-layout",
-      "keywords": [],
-      "version": "1.0.0",
-      "description": "Shared Astro BaseLayout with MD3 dark theme for all chirag127 sites",
-      "sanitized_name": "@chirag127/astro-layout",
-      "publisher": {
-        "email": "whyiswhen@gmail.com",
-        "username": "chirag127"
-      },
-      "maintainers": [
-        {
-          "email": "whyiswhen@gmail.com",
-          "username": "chirag127"
-        }
-      ],
-      "license": "MIT",
-      "date": "2026-07-08T18:31:47.007Z",
-      "links": {
-        "homepage": "https://github.com/chirag127/workspace#readme",
-        "repository": "git+https://github.com/chirag127/workspace.git",
-        "bugs": "https://github.com/chirag127/workspace/issues",
-        "npm": "https://www.npmjs.com/package/@chirag127/astro-layout"
-      }
-    },
-    "score": {
-      "final": 16.210653,
+      "final": 16.566582,
       "detail": {
         "popularity": 1,
         "quality": 1,

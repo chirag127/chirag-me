@@ -142,6 +142,12 @@
     "link": "https://podcasts.apple.com/us/podcast/changelog-master-feed/id1164554936?uo=4",
     "episodes": [
       {
+        "title": "Let Detail sweat the details (Changelog Interviews #695)",
+        "date": "Tue, 15 Dec 2026 21:00:00 +0000",
+        "duration": "2:30:07",
+        "url": "https://changelog.com/podcast/695"
+      },
+      {
         "title": "My wife made me build this (Changelog Interviews #694)",
         "date": "Thu, 03 Dec 2026 20:00:00 +0000",
         "duration": "2:19:39",
@@ -152,12 +158,6 @@
         "date": "Tue, 24 Nov 2026 20:00:00 +0000",
         "duration": "1:48:01",
         "url": "https://changelog.com/podcast/693"
-      },
-      {
-        "title": "A seminal moment in computing (Changelog Interviews #692)",
-        "date": "Fri, 20 Nov 2026 20:00:00 +0000",
-        "duration": "1:13:16",
-        "url": "https://changelog.com/podcast/692"
       }
     ]
   }
