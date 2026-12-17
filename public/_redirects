@@ -1,0 +1,3 @@
+# Old me.oriz.in/me/* pages moved up one level (served by the oriz-site Worker for /me).
+/me/me/ /me/profile/ 301
+/me/me/* /me/:splat 301

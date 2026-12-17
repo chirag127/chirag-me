@@ -45,8 +45,8 @@ const scrobbles  = Number(lfmUser.playcount || 0).toLocaleString()
         MCP servers, browser extensions, and the oriz.in family of free tools. This site is the readout: work, open source, and the feeds of a day.
       </p>
       <div class="hero-ctas">
-        <a href="/work/projects" class="btn-primary">Trace the work →</a>
-        <a href="/resume/chirag-singhal-resume.pdf" class="btn-ghost">Résumé</a>
+        <a href="/me/work/projects" class="btn-primary">Trace the work →</a>
+        <a href="/me/resume/chirag-singhal-resume.pdf" class="btn-ghost">Résumé</a>
       </div>
       <div class="hero-links">
         <a href="https://github.com/chirag127" target="_blank" rel="noopener" class="hero-link">github</a>
@@ -65,15 +65,15 @@ const scrobbles  = Number(lfmUser.playcount || 0).toLocaleString()
         <span class="rl">coding · 7d</span>
         {topLang && <span class="ru">{topLang}</span>}
       </a>
-      <a href="/work/open-source" class="readout">
+      <a href="/me/work/open-source" class="readout">
         <span class="rv">{ghUser.public_repos}+</span>
         <span class="rl">github repos</span>
       </a>
-      <a href="/library/music/stats" class="readout">
+      <a href="/me/library/music/stats" class="readout">
         <span class="rv">{scrobbles}</span>
         <span class="rl">scrobbles</span>
       </a>
-      <a href="/library/movies/watched" class="readout">
+      <a href="/me/library/movies/watched" class="readout">
         <span class="rv">{traktStats.movies?.watched ?? 0}</span>
         <span class="rl">films logged</span>
       </a>
@@ -102,7 +102,7 @@ const scrobbles  = Number(lfmUser.playcount || 0).toLocaleString()
           </div>
         )}
         {lastMovie?._tmdb?.poster_path && (
-          <a href="/library/movies/watched" class="poster-card poster-card--sm">
+          <a href="/me/library/movies/watched" class="poster-card poster-card--sm">
             <img src={`https://image.tmdb.org/t/p/w185${lastMovie._tmdb.poster_path}`} alt={lastMovie.movie?.title ?? 'Last watched'} loading="lazy" />
             <div class="overlay"><div class="overlay-title">{lastMovie.movie?.title}</div></div>
           </a>
@@ -185,7 +185,7 @@ const scrobbles  = Number(lfmUser.playcount || 0).toLocaleString()
     </div>
   </section>
 
-  <!-- PERSONAL CHANNEL: Clerk-gated, public-first note -->
+  <!-- PERSONAL CHANNEL: pinned pages, synced when signed in -->
   <section class="section-block animate-in">
     <div class="kicker">Your channel · optional</div>
     <div class="card pin-card">

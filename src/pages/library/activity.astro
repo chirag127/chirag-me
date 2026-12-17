@@ -75,8 +75,8 @@ const typeColor: Record<string, string> = {
     <div class="feed">
       {feed.map(f => (
         <div class="feed-row">
-          <span class="type-badge" style={`color:${typeColor[f.type] ?? 'var(--muted)'}`}>{f.typeLabel}</span>
-          <span class="type-label" style={`color:${typeColor[f.type] ?? 'var(--muted)'}`}>{f.type}</span>
+          <span class="type-badge" style={`color:${typeColor[f.type] ?? 'var(--muted-foreground)'}`}>{f.typeLabel}</span>
+          <span class="type-label" style={`color:${typeColor[f.type] ?? 'var(--muted-foreground)'}`}>{f.type}</span>
           <div class="feed-info">
             <span class="feed-title">{f.title}</span>
             {f.sub && <span class="feed-sub">{f.sub}</span>}

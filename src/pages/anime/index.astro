@@ -16,7 +16,7 @@ const avgScore = completed.length
 
 <Layout title="Anime" active="/anime/">
   <h1 style="font-family:var(--font-display);font-size:2rem;font-weight:800;margin-bottom:0.25rem">Anime</h1>
-  <p style="color:var(--muted);margin-bottom:2rem;font-size:0.95rem">MyAnimeList watchlist — watching, completed &amp; plan to watch</p>
+  <p style="color:var(--muted-foreground);margin-bottom:2rem;font-size:0.95rem">MyAnimeList watchlist — watching, completed &amp; plan to watch</p>
 
   <!-- Stats row -->
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-bottom:2.5rem">
@@ -149,7 +149,7 @@ const avgScore = completed.length
                 <div style="flex:1;min-width:0">
                   <div style="font-size:0.875rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{title}</div>
                   <div style="display:flex;gap:0.75rem;margin-top:0.2rem">
-                    {mean && <span style="color:var(--muted);font-size:0.75rem">★ {Number(mean).toFixed(1)}</span>}
+                    {mean && <span style="color:var(--muted-foreground);font-size:0.75rem">★ {Number(mean).toFixed(1)}</span>}
                     {eps  && <span style="color:var(--faint);font-size:0.75rem">{eps} ep</span>}
                   </div>
                 </div>

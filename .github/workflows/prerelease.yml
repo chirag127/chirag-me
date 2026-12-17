@@ -12,6 +12,10 @@ concurrency:
 permissions:
   contents: write
 
+env:
+  ME: subs/oriz-personal/subs/oriz-personal-me
+  KIT: subs/oriz-misc/subs/oriz-kit
+
 jobs:
   prerelease:
     # Guard against tag-push recursion (this job creates tags).
@@ -19,23 +23,33 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
+        with:
+          path: ${{ env.ME }}
+      - uses: actions/checkout@v4
+        with:
+          repository: chirag127/oriz-kit
+          path: ${{ env.KIT }}
+          submodules: false
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.28.0
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          cache: npm
-
-      - run: npm ci
-
-      - run: npm run build
-
+          node-version: 24
+      - working-directory: ${{ env.KIT }}
+        run: |
+          pnpm install --frozen-lockfile --filter "@chirag127/oriz-shell..." --filter "@chirag127/oriz-design..." --filter "@chirag127/errors..."
+          pnpm --filter "@chirag127/oriz-shell" --filter "@chirag127/errors" build
+      - working-directory: ${{ env.ME }}
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm build
       - name: Compute deterministic tag
         id: tag
+        working-directory: ${{ env.ME }}
         run: echo "tag=prerelease-$(date -u +%Y%m%d)-$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
-
       - name: Package dist tarball
-        run: tar -czf me-${{ steps.tag.outputs.tag }}.tar.gz -C dist .
-
+        run: tar -czf me-${{ steps.tag.outputs.tag }}.tar.gz -C ${{ env.ME }}/dist .
       - name: Publish prerelease
         uses: softprops/action-gh-release@v3
         with:

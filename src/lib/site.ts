@@ -1,7 +1,7 @@
 /**
  * Single source of identity for the site. Every value is a PUBLIC_* build-time
  * env var with today's live value as the fallback, so a fork with no .env looks
- * identical to me.oriz.in and a fork with a .env is a different person's site.
+ * identical to oriz.in/me and a fork with a .env is a different person's site.
  *
  * Only PUBLIC_* vars belong here: this module is imported by client islands, and
  * Astro inlines PUBLIC_* (and only PUBLIC_*) into the browser bundle.
@@ -9,7 +9,7 @@
 const env = import.meta.env
 
 // Trailing slash stripped so `${SITE.url}${path}` never doubles up.
-const url = (env.PUBLIC_SITE_URL || 'https://me.oriz.in').replace(/\/+$/, '')
+const url = (env.PUBLIC_SITE_URL || 'https://oriz.in/me').replace(/\/+$/, '')
 
 export const SITE = {
   url,
@@ -31,8 +31,6 @@ export const SITE = {
   x: env.PUBLIC_OWNER_X || 'chirag127',
   familyName: env.PUBLIC_FAMILY_NAME || 'oriz.in',
   familyUrl: env.PUBLIC_FAMILY_URL || 'https://oriz.in',
-  /** Empty string disables the Plausible snippet instead of publishing to someone else's domain. */
-  analyticsDomain: env.PUBLIC_ANALYTICS_DOMAIN || '',
   hireMe: env.PUBLIC_HIRE_ME !== 'false',
 }
 

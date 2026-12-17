@@ -83,7 +83,7 @@ const TYPE_COLOR: Record<string, string> = {
 <Layout title="Activity" active="/activity/">
   <header style="margin-bottom:2rem">
     <h1 style="font-family:var(--font-display);font-size:2rem;font-weight:800;margin-bottom:0.25rem">Activity</h1>
-    <p style="color:var(--muted);font-size:0.95rem">Recent listening, watching — live feed.</p>
+    <p style="color:var(--muted-foreground);font-size:0.95rem">Recent listening, watching — live feed.</p>
   </header>
 
   <!-- Legend -->
@@ -114,7 +114,7 @@ const TYPE_COLOR: Record<string, string> = {
           <div style="flex:1;min-width:0">
             <div style="font-size:0.9rem;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{item.title}</div>
             {item.subtitle && (
-              <div style="font-size:0.78rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{item.subtitle}</div>
+              <div style="font-size:0.78rem;color:var(--muted-foreground);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{item.subtitle}</div>
             )}
           </div>
           <!-- Timestamp -->

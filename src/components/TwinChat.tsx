@@ -72,7 +72,8 @@ const PROVIDERS = [
  * rotates providers server-side, which is worth the wait when a visitor sees it.
  */
 async function callG4FClient(system: string, messages: Message[]): Promise<string> {
-  const mod = await import(/* @vite-ignore */ 'https://g4f.dev/dist/js/client.js');
+  const url: string = 'https://g4f.dev/dist/js/client.js';
+  const mod = await import(/* @vite-ignore */ url);
   const client = new (mod.default ?? mod.Client)();
   const res = await client.chat.completions.create({
     model: 'auto',
@@ -165,7 +166,7 @@ function ChatWindow({ onClose }: { onClose: () => void }) {
   // facts; a visitor's first question waits at most one small fetch.
   useEffect(() => {
     let alive = true;
-    fetch('/ai/context.json')
+    fetch('/me/ai/context.json')
       .then((r) => (r.ok ? r.json() : []))
       .then((d) => { if (alive && Array.isArray(d)) contextRef.current = d; })
       .catch(() => {});

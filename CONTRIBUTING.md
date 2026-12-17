@@ -2,35 +2,32 @@
 
 ## Setup
 
+This repo builds inside `chirag127/oriz-site`, because it links the shared kit at
+`../../../oriz-misc/subs/oriz-kit`. Clone oriz-site with submodules, then:
+
 ```bash
-npm ci
+cd subs/oriz-personal/subs/oriz-personal-me
+pnpm install
 ```
 
 ## Develop
 
 ```bash
-npm run dev        # Astro dev server (hot-reload)
-npm run build      # build from snapshots; no feed credentials needed
+pnpm dev      # Astro dev server at http://localhost:4321/me/
+pnpm build    # build from snapshots; no feed credentials needed
 ```
 
-Data refresh is explicit: run `npm run fetch-data` only with the required API
-credentials. Ordinary builds preserve `public/data/` snapshots.
+Ordinary builds keep the `public/data/` snapshots. Only `refresh-data.yml` refreshes them.
 
 ## Tests
 
 ```bash
-npm run test:e2e   # Playwright end-to-end suite (build first)
+pnpm exec playwright install chromium   # once
+pnpm test:e2e                           # smoke, theme, no trackers, axe in light and dark
 ```
 
-Run `npx playwright install chromium` once before the first test run.
+## Conventions
 
-## Branch / PR conventions
-
-- Commit direct to `main` for small fixes.
-- For larger changes open a PR from a feature branch.
-- Use conventional commits: `feat:`, `fix:`, `docs:`, `chore:`, etc.
-
-## Code style
-
-Astro + React + Tailwind. No extra formatter config — just keep your output
-consistent with the surrounding code. TypeScript strict mode is on.
+- Commit to `main` for small fixes; open a PR for larger changes.
+- Conventional commits: `feat:`, `fix:`, `docs:`, `chore:`.
+- Use the kit components and tokens. Write every internal link with the `/me/` prefix.

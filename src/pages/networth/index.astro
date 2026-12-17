@@ -1,22 +1,15 @@
 ---
 /*
- * /networth — owner-only net worth dashboard.
- *
- * Privacy approach:
- *   - This page ships ZERO rupee figures in static HTML.
- *   - Real numbers live in src/data/networth.private.json (gitignored).
- *   - prebuild copies it to public/data/networth.json (also gitignored).
- *   - NetWorthIsland (Clerk-gated React island) fetches /data/networth.json
- *     client-side ONLY after Clerk confirms the user is signed in AND the
- *     primary email matches PUBLIC_OWNER_EMAIL (chirag@oriz.in).
- *   - Anonymous visitors see "Private — owner access only" + a sign-in button.
- *     No numbers in the DOM, no numbers in the fetch (404 on public builds).
+ * /me/networth/: owner-only net worth dashboard.
+ * The page ships no figures. NetWorthIsland signs in with the oriz.in Firebase project and reads
+ * users/{uid}/me/networth from Firestore. The rules allow each user only their own subtree,
+ * so only the owner's account finds a document.
  */
 import Layout from '~/layouts/Layout.astro'
 import NetWorthIsland from '~/components/NetWorthIsland'
 ---
 
-<Layout title="Net Worth" description="Private — owner access only." showAuth={false}>
+<Layout title="Net Worth" description="Private, owner access only." noindex>
 
   <div class="nw-page-stamp">PRIVATE · OWNER ONLY</div>
 

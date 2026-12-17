@@ -30,7 +30,7 @@ function timeAgo(uts: string | undefined): string {
   <div style="margin-bottom:2rem">
     <p style="color:var(--primary);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.35rem">Music</p>
     <h1 style="font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--fg);line-height:1.1;margin-bottom:0.4rem">Last.fm scrobbles</h1>
-    <p style="color:var(--muted);font-size:0.9rem">
+    <p style="color:var(--muted-foreground);font-size:0.9rem">
       Tracked via <a href={`https://www.last.fm/user/${userInfo.name ?? 'lastfmwhy'}`} target="_blank" rel="noopener" style="color:var(--primary);text-decoration:none">last.fm/user/{userInfo.name ?? 'lastfmwhy'}</a>
     </p>
   </div>
@@ -56,7 +56,7 @@ function timeAgo(uts: string | undefined): string {
       <div style="min-width:0">
         <p style="color:var(--primary);font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.15rem">Now Playing</p>
         <p style="color:var(--fg);font-size:0.95rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{nowPlaying.name}</p>
-        <p style="color:var(--muted);font-size:0.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{nowPlaying.artist?.['#text']}</p>
+        <p style="color:var(--muted-foreground);font-size:0.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{nowPlaying.artist?.['#text']}</p>
       </div>
       {nowPlaying.image?.[2]?.['#text'] && (
         <img src={nowPlaying.image[2]['#text']} alt="" width="48" height="48" style="border-radius:6px;margin-left:auto;flex-shrink:0;object-fit:cover" loading="lazy" />
@@ -106,7 +106,7 @@ function timeAgo(uts: string | undefined): string {
               </div>
               <div style="min-width:0;flex:1">
                 <p style="color:var(--fg);font-size:0.875rem;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{t.name}</p>
-                <p style="color:var(--muted);font-size:0.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{t.artist?.['#text']}</p>
+                <p style="color:var(--muted-foreground);font-size:0.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{t.artist?.['#text']}</p>
               </div>
               <span style={`font-size:0.72rem;flex-shrink:0;${isNow ? 'color:var(--primary)' : 'color:var(--faint)'}`}>
                 {isNow ? '▶ now' : timeAgo(t.date?.uts)}

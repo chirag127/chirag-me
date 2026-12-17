@@ -21,12 +21,14 @@ const arr = (f) => { const d = read(f); return Array.isArray(d) ? d : [] }
 const records = []
 const add = (title, url, text) => {
   const clean = String(text ?? '').replace(/\s+/g, ' ').trim()
-  if (clean) records.push({ t: title, u: url, x: clean.slice(0, 600) })
+  // Site is served at /me; keep every link under it.
+  const u = url.startsWith('/me/') ? url : `/me${url}`
+  if (clean) records.push({ t: title, u, x: clean.slice(0, 600) })
 }
 
 // ── Identity, stated once and edited by hand ────────────────────────────────
-add('Who Chirag is', '/me/', 'Chirag Singhal is a backend and applied AI engineer. This site is a personal dashboard: work history, a media library, and notes. Contact: chirag@oriz.in.')
-add('What the site is', '/', 'me.oriz.in is Chirag\'s personal site and live dashboard. Every library section is fed by real API snapshots, refreshed on a schedule, not typed by hand.')
+add('Who Chirag is', '/me/profile/', 'Chirag Singhal is a backend and applied AI engineer. This site is a personal dashboard: work history, a media library, and notes. Contact: chirag@oriz.in.')
+add('What the site is', '/', 'oriz.in/me is Chirag\'s personal site and live dashboard. Every library section is fed by real API snapshots, refreshed on a schedule, not typed by hand.')
 
 // ── GitHub ─────────────────────────────────────────────────────────────────
 const ghUser = read('github-user.json')

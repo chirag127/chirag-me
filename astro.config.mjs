@@ -1,76 +1,87 @@
 // @ts-check
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { loadEnv } from 'vite'
 import react from '@astrojs/react'
 import sitemap from '@astrojs/sitemap'
 import tailwindcss from '@tailwindcss/vite'
-import AstroPWA from '@vite-pwa/astro'
+import { AstroPWAIntegration as AstroPWA } from '@vite-pwa/astro'
 import { defineConfig } from 'astro/config'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
-// astro.config runs before Vite's import.meta.env exists, so identity has to be
-// read here through loadEnv (which does read .env files, unlike process.env).
-const env = loadEnv(process.env.NODE_ENV ?? 'production', __dirname, '')
-const site = (env.PUBLIC_SITE_URL || 'https://me.oriz.in').replace(/\/+$/, '')
-// GitHub Pages serves a project site from /<repo>/, so the mirror build needs a
-// base path. Unset for the Cloudflare deploy, which serves from the root.
-const base = process.env.GH_PAGES_BASE || '/'
+// astro.config runs before import.meta.env exists. pnpm does not hoist vite, so read process.env.
+const env = process.env
+
+// oriz-site CI passes the fleet keys as NEXT_PUBLIC_*. Map them to the PUBLIC_* names this site reads.
+// PUBLIC_POSTHOG_KEY is left alone on purpose: the kit shell would then render a second banner.
+for (const [to, from] of [
+	['PUBLIC_FIREBASE_API_KEY', 'NEXT_PUBLIC_FIREBASE_API_KEY'],
+	['PUBLIC_FIREBASE_AUTH_DOMAIN', 'NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN'],
+	['PUBLIC_FIREBASE_PROJECT_ID', 'NEXT_PUBLIC_FIREBASE_PROJECT_ID'],
+	['PUBLIC_FIREBASE_APP_ID', 'NEXT_PUBLIC_FIREBASE_APP_ID'],
+	['PUBLIC_FIREBASE_STORAGE_BUCKET', 'NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET'],
+	['PUBLIC_FIREBASE_MESSAGING_SENDER_ID', 'NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID'],
+	['PUBLIC_TURNSTILE_SITE_KEY', 'NEXT_PUBLIC_TURNSTILE_SITE_KEY'],
+	['PUBLIC_AUTH_EMAIL_ENDPOINT', 'NEXT_PUBLIC_AUTH_EMAIL_ENDPOINT'],
+	['PUBLIC_CF_BEACON', 'NEXT_PUBLIC_CF_BEACON_TOKEN'],
+	['PUBLIC_GA4_ID', 'NEXT_PUBLIC_GA_ID'],
+	['PUBLIC_CLARITY_ID', 'NEXT_PUBLIC_CLARITY_ID'],
+	['PUBLIC_POSTHOG_PROJECT_KEY', 'NEXT_PUBLIC_POSTHOG_KEY'],
+	['PUBLIC_POSTHOG_API_HOST', 'NEXT_PUBLIC_POSTHOG_HOST'],
+	['PUBLIC_SENTRY_DSN', 'NEXT_PUBLIC_SENTRY_DSN'],
+]) {
+	if (!env[to] && env[from]) env[to] = env[from]
+}
 const ownerName = env.PUBLIC_OWNER_NAME || 'Chirag Singhal'
 const ownerRole = env.PUBLIC_OWNER_ROLE || 'Software Engineer'
-const description = `${ownerName} — ${ownerRole} · Backend · AI Systems · Open Source`
+const description = `${ownerName}, ${ownerRole}. Backend, AI systems and open source.`
 
+// The site is served at oriz.in/me/ by oriz-site. me.oriz.in and chirag127.com 301 here.
 export default defineConfig({
-	site,
-	base,
+	site: 'https://oriz.in',
+	base: '/me',
+	output: 'static',
+	build: { format: 'directory' },
 	integrations: [
 		react(),
-		sitemap(),
+		sitemap({ filter: (p) => !p.includes('/404') && !p.includes('/networth') && !p.includes('/sign-in') }),
 		AstroPWA({
 			registerType: 'autoUpdate',
 			injectRegister: false,
 			includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png'],
 			manifest: {
-				id: '/',
-				name: `${ownerName} — Instrument Bench`,
+				id: '/me/',
+				name: `${ownerName} | Oriz Me`,
 				short_name: ownerName.split(/\s+/)[0],
 				description,
-				start_url: '/',
-				scope: '/',
+				start_url: '/me/',
+				scope: '/me/',
 				display: 'standalone',
-				theme_color: '#35e0c0',
-				background_color: '#0b1116',
+				theme_color: '#ffffff',
+				background_color: '#ffffff',
 				icons: [
-					{ src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
-					{ src: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
-					{ src: '/icons/maskable-192.png', sizes: '192x192', type: 'image/png', purpose: 'maskable' },
-					{ src: '/icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+					{ src: '/me/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+					{ src: '/me/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+					{ src: '/me/icons/maskable-192.png', sizes: '192x192', type: 'image/png', purpose: 'maskable' },
+					{ src: '/me/icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
 				],
 			},
 			workbox: {
 				globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'],
 				navigateFallback: null,
 				runtimeCaching: [
-					{
-						urlPattern: ({ url }) => url.pathname.startsWith('/data/'),
-						handler: 'NetworkOnly',
-					},
-					{
-						urlPattern: ({ url }) => url.origin !== self.location.origin,
-						handler: 'NetworkOnly',
-					},
+					{ urlPattern: ({ url }) => url.pathname.startsWith('/me/data/'), handler: 'NetworkOnly' },
+					{ urlPattern: ({ url }) => url.origin !== self.location.origin, handler: 'NetworkOnly' },
 				],
 			},
 		}),
 	],
-	output: 'static',
 	vite: {
 		plugins: [tailwindcss()],
 		resolve: {
-			alias: {
-				'~': path.resolve(__dirname, 'src'),
-			},
+			// The kit packages are linked from outside this repo. One copy of each keeps hooks and Firebase working.
+			dedupe: ['react', 'react-dom', 'firebase', 'lucide-react'],
+			alias: { '~': path.resolve(__dirname, 'src') },
 		},
 	},
 })

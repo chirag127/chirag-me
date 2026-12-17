@@ -13,29 +13,46 @@ concurrency:
 permissions:
   contents: read
 
+# The site links oriz-kit at ../../../oriz-misc/subs/oriz-kit, as it sits inside oriz-site.
+# CI recreates that layout: this repo and the kit are checked out at the same relative paths.
+env:
+  ME: subs/oriz-personal/subs/oriz-personal-me
+  KIT: subs/oriz-misc/subs/oriz-kit
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-
+        with:
+          path: ${{ env.ME }}
+      - uses: actions/checkout@v4
+        with:
+          repository: chirag127/oriz-kit
+          path: ${{ env.KIT }}
+          submodules: false
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.28.0
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          cache: npm
-
-      - run: npm ci
-
+          node-version: 24
+      - name: Build the kit packages this site links
+        working-directory: ${{ env.KIT }}
+        run: |
+          pnpm install --frozen-lockfile --filter "@chirag127/oriz-shell..." --filter "@chirag127/oriz-design..." --filter "@chirag127/errors..."
+          pnpm --filter "@chirag127/oriz-shell" --filter "@chirag127/errors" build
+      - run: pnpm install --frozen-lockfile
+        working-directory: ${{ env.ME }}
       - name: Build from committed snapshots
-        run: npm run build
-
-      - name: Install browser
-        run: npx playwright install --with-deps chromium
-
-      - name: Browser smoke tests
-        run: npm run test:e2e
-
-      - name: Validate build artifact
-        shell: bash
-        run: test -s dist/index.html
+        run: pnpm build
+        working-directory: ${{ env.ME }}
+      - name: JS budget (220 KB gzip per page)
+        run: node ${{ github.workspace }}/${{ env.KIT }}/scripts/check-budget.ts dist --budget-kb=220 --base=/me
+        working-directory: ${{ env.ME }}
+      - name: Browser tests (smoke, theme, no trackers, axe)
+        working-directory: ${{ env.ME }}
+        run: |
+          pnpm exec playwright install --with-deps chromium
+          pnpm test:e2e

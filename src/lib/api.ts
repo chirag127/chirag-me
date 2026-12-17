@@ -135,7 +135,7 @@ export async function getGoodreadsShelf(shelf = 'currently-reading') {
 
 export async function getHardcoverBooks(status: 'reading' | 'read' | 'want' | 'dnf' = 'reading') {
   try {
-    const r = await fetch(`/data/hardcover-${status}.json`)
+    const r = await fetch(`/me/data/hardcover-${status}.json`)
     if (!r.ok) return []
     return r.json()
   } catch { return [] }
@@ -214,8 +214,9 @@ export async function getLBListeningNow() {
 }
 
 export async function getLBStats(range: 'week' | 'month' | 'year' | 'all_time' = 'month') {
+  type LBStats = { payload?: { artists?: unknown[]; recordings?: unknown[]; total_artist_count?: number } }
   return safe(async () => {
-    const [artists, recordings] = await Promise.all([
+    const [artists, recordings]: LBStats[] = await Promise.all([
       fetch(`https://api.listenbrainz.org/1/stats/user/${LB_USER}/artists?range=${range}&count=10`).then(r => r.ok ? r.json() : {}),
       fetch(`https://api.listenbrainz.org/1/stats/user/${LB_USER}/recordings?range=${range}&count=10`).then(r => r.ok ? r.json() : {}),
     ])

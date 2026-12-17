@@ -1,34 +1,10 @@
-import { ClerkProvider, SignedIn, SignedOut, SignInButton, useUser } from '@clerk/clerk-react'
+// Owner-only net worth. The figures live in Firestore at users/{uid}/me/networth. The kit
+// firestore.rules let a signed-in user read only their own users/{uid}/ subtree, so only the owner's
+// account finds a document. Nothing is in the public build.
+import { AuthProvider, useUser } from '@chirag127/auth/react'
 import { useEffect, useState } from 'react'
-
-const publishableKey = import.meta.env.PUBLIC_CLERK_PUBLISHABLE_KEY as string | undefined
-const OWNER_EMAIL = import.meta.env.PUBLIC_OWNER_EMAIL || 'whyiswhen@gmail.com'
-
-const appearance = {
-  variables: {
-    colorPrimary: '#35e0c0',
-    colorText: '#e6eef2',
-    colorTextSecondary: '#9fb2bd',
-    colorBackground: '#111a22',
-    colorInputBackground: '#0b1116',
-    colorInputText: '#e6eef2',
-    colorDanger: '#f2a65a',
-    borderRadius: '6px',
-    fontFamily: "'IBM Plex Sans', system-ui, sans-serif",
-  },
-  elements: {
-    card: { backgroundColor: '#111a22', border: '1px solid rgba(120,160,175,0.14)' },
-    headerTitle: { fontFamily: "'Space Grotesk', system-ui, sans-serif", color: '#e6eef2' },
-    formButtonPrimary: {
-      backgroundColor: '#35e0c0',
-      color: '#0b1116',
-      fontFamily: "'IBM Plex Mono', monospace",
-      fontWeight: '600',
-      textTransform: 'none' as const,
-    },
-    footerActionLink: { color: '#35e0c0' },
-  },
-} as const
+import Account from '~/components/Account'
+import { firebaseConfig, userDoc } from '~/lib/auth'
 
 interface NetWorthData {
   generated: string
@@ -273,93 +249,43 @@ function Dashboard({ data }: { data: NetWorthData }) {
   )
 }
 
-function Gate() {
-  return (
-    <SignInButton mode="modal">
-      <button
-        type="button"
-        style={{
-          fontFamily: 'IBM Plex Mono, monospace',
-          fontSize: '13px',
-          color: '#35e0c0',
-          background: 'rgba(53,224,192,0.08)',
-          border: '1px solid rgba(53,224,192,0.25)',
-          borderRadius: '6px',
-          padding: '10px 20px',
-          cursor: 'pointer',
-        }}
-      >
-        Sign in to view
-      </button>
-    </SignInButton>
-  )
-}
-
 function OwnerContent() {
-  const { user } = useUser()
+  const { user, status } = useUser()
   const [data, setData] = useState<NetWorthData | null>(null)
-  const [err, setErr] = useState('')
-
-  const email = user?.primaryEmailAddress?.emailAddress ?? ''
-  const isOwner = email === OWNER_EMAIL
+  const [state, setState] = useState<'idle' | 'loading' | 'none' | 'error'>('idle')
 
   useEffect(() => {
-    if (!isOwner) return
-    fetch('/data/networth.json')
-      .then(r => {
-        if (!r.ok) throw new Error('data unavailable')
-        return r.json()
+    if (!user) return
+    setState('loading')
+    userDoc(user.uid, 'me', 'networth')
+      .then((d) => d.read<NetWorthData>())
+      .then((d) => {
+        setData(d)
+        setState(d ? 'idle' : 'none')
       })
-      .then(setData)
-      .catch(() => setErr('Net worth data not available in this build.'))
-  }, [isOwner])
+      .catch(() => setState('error'))
+  }, [user])
 
-  if (!isOwner) {
+  if (status === 'loading') return <p className="text-sm text-muted-foreground">Checking your account…</p>
+  if (!user) {
     return (
-      <p style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: '13px', color: '#9fb2bd' }}>
-        Private — restricted to owner.
-      </p>
+      <div className="grid max-w-md gap-4">
+        <p className="text-sm text-muted-foreground">Private page. Owner access only.</p>
+        <Account />
+      </div>
     )
   }
-  if (err) {
-    return (
-      <p style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: '13px', color: '#9fb2bd' }}>
-        {err}
-      </p>
-    )
-  }
-  if (!data) {
-    return (
-      <p style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: '13px', color: '#465966', animation: 'nw-blink 1.2s step-end infinite' }}>
-        Loading…
-        <style>{`@keyframes nw-blink{0%,100%{opacity:1}50%{opacity:0.3}}`}</style>
-      </p>
-    )
-  }
+  if (state === 'loading') return <p className="text-sm text-muted-foreground">Loading…</p>
+  if (state === 'error') return <p className="text-sm text-muted-foreground">Could not read the data. Try again later.</p>
+  if (state === 'none' || !data) return <p className="text-sm text-muted-foreground">Private. No net worth data for this account.</p>
   return <Dashboard data={data} />
 }
 
 export default function NetWorthIsland() {
-  if (!publishableKey) {
-    return (
-      <p style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: '13px', color: '#9fb2bd' }}>
-        Sign-in not configured on this build.
-      </p>
-    )
-  }
+  if (!firebaseConfig) return <p className="text-sm text-muted-foreground">Sign-in is not configured on this build.</p>
   return (
-    <ClerkProvider publishableKey={publishableKey} appearance={appearance}>
-      <SignedOut>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', alignItems: 'flex-start' }}>
-          <p style={{ fontFamily: 'IBM Plex Mono, monospace', fontSize: '13px', color: '#6d828f' }}>
-            Private page — owner access only.
-          </p>
-          <Gate />
-        </div>
-      </SignedOut>
-      <SignedIn>
-        <OwnerContent />
-      </SignedIn>
-    </ClerkProvider>
+    <AuthProvider firebaseConfig={firebaseConfig}>
+      <OwnerContent />
+    </AuthProvider>
   )
 }

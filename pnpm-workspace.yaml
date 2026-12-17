@@ -1,0 +1,6 @@
+# Settings for this package only. It is built by oriz-site's build-subs.mjs with `pnpm build`.
+allowBuilds:
+  esbuild: true
+  sharp: true
+  "@firebase/util": false
+  protobufjs: false

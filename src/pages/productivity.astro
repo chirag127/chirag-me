@@ -71,7 +71,7 @@ const CLASS_COLORS: Record<string, string> = {
         <span class="badge" style={`background:${CLASS_COLORS[cls] ?? '#818cf8'}22;color:${CLASS_COLORS[cls] ?? '#818cf8'};border-color:${CLASS_COLORS[cls] ?? '#818cf8'}44`}>
           Level {lvl} {cls.charAt(0).toUpperCase() + cls.slice(1)}
         </span>
-        <div style="font-size:0.75rem;color:var(--muted);margin-top:4px">{auth.username ?? profile.name ?? 'chirag127'}</div>
+        <div style="font-size:0.75rem;color:var(--muted-foreground);margin-top:4px">{auth.username ?? profile.name ?? 'chirag127'}</div>
       </div>
       <div class="gp-badge">
         <span class="gp-val">{Math.floor(gp)}</span>

@@ -33,11 +33,11 @@ import Layout from '~/layouts/Layout.astro'
     <!-- Page links -->
     <div style="display:flex;flex-direction:column;gap:4px;">
       {[
-        { href: '/work/career',         label: 'Career',          desc: 'TCS + QRsay timeline' },
-        { href: '/work/projects',       label: 'Projects',        desc: 'open-source repos' },
-        { href: '/work/skills',         label: 'Skills',          desc: 'Tech stack by category' },
-        { href: '/work/education',      label: 'Education',       desc: 'Degree + class rank' },
-        { href: '/work/certifications', label: 'Certifications',  desc: 'Claude cert + Udemy' },
+        { href: '/me/work/career',         label: 'Career',          desc: 'TCS + QRsay timeline' },
+        { href: '/me/work/projects',       label: 'Projects',        desc: 'open-source repos' },
+        { href: '/me/work/skills',         label: 'Skills',          desc: 'Tech stack by category' },
+        { href: '/me/work/education',      label: 'Education',       desc: 'Degree + class rank' },
+        { href: '/me/work/certifications', label: 'Certifications',  desc: 'Claude cert + Udemy' },
       ].map(l => (
         <a href={l.href} style="display:flex;align-items:center;justify-content:space-between;height:40px;padding:0 12px;border-radius:6px;border:1px solid var(--border);background:var(--surface);text-decoration:none;">
           <span style="font-size:13px;color:#fff;">{l.label}</span>

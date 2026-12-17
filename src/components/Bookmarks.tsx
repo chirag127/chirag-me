@@ -1,86 +1,78 @@
+// Pinned pages. Stored in this browser; synced to users/{uid}/me/bookmarks when signed in.
+import { AuthProvider, useOptionalUser } from '@chirag127/auth/react'
 import { useEffect, useState } from 'react'
-import { ClerkProvider, SignedIn, SignedOut, SignInButton, useUser } from '@clerk/clerk-react'
-import { getUserDoc, setUserDoc } from '~/lib/firebase'
+import { firebaseConfig, userDoc } from '~/lib/auth'
 
-const publishableKey = import.meta.env.PUBLIC_CLERK_PUBLISHABLE_KEY as string | undefined
-
+const KEY = 'oriz-me:pins'
 const PAGES = [
-  { href: '/work/projects', label: 'Projects' },
-  { href: '/me/wakatime', label: 'Coding activity' },
-  { href: '/library/music', label: 'Music' },
-  { href: '/me/now', label: 'Now' },
-  { href: '/work/open-source', label: 'Open source' },
+  { href: '/me/work/projects/', label: 'Projects' },
+  { href: '/me/wakatime/', label: 'Coding activity' },
+  { href: '/me/library/music/', label: 'Music' },
+  { href: '/me/now/', label: 'Now' },
+  { href: '/me/work/open-source/', label: 'Open source' },
 ]
 
-function Panel() {
-  const { user } = useUser()
-  const [pins, setPins] = useState<string[]>([])
-  const [saved, setSaved] = useState<'idle' | 'saving' | 'ok' | 'off'>('idle')
+const readLocal = (): string[] => {
+  try {
+    const v = JSON.parse(localStorage.getItem(KEY) ?? '[]')
+    return Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : []
+  } catch {
+    return []
+  }
+}
 
+function Panel() {
+  const uid = useOptionalUser()?.user?.uid
+  const [pins, setPins] = useState<string[]>([])
+  const [note, setNote] = useState('Saved in this browser.')
+
+  useEffect(() => setPins(readLocal()), [])
   useEffect(() => {
-    if (!user) return
-    getUserDoc<{ pins?: string[] }>(user.id)
-      .then((d) => setPins(d?.pins ?? []))
-      .catch(() => {})
-  }, [user])
+    if (!uid) return
+    userDoc(uid, 'me', 'bookmarks')
+      .then((d) => d.read<{ pins?: string[] }>())
+      .then((d) => {
+        if (d?.pins) setPins(d.pins)
+        setNote('Synced to your Oriz account.')
+      })
+      .catch(() => setNote('Sync is unavailable. Pins stay in this browser.'))
+  }, [uid])
 
   async function toggle(href: string) {
-    if (!user) return
     const next = pins.includes(href) ? pins.filter((p) => p !== href) : [...pins, href]
     setPins(next)
-    setSaved('saving')
-    const ok = await setUserDoc(user.id, { pins: next }).catch(() => false)
-    setSaved(ok ? 'ok' : 'off')
+    try {
+      localStorage.setItem(KEY, JSON.stringify(next))
+    } catch {}
+    if (!uid) return
+    try {
+      await (await userDoc(uid, 'me', 'bookmarks')).write({ pins: next })
+      setNote('Synced to your Oriz account.')
+    } catch {
+      setNote('Sync failed. Pins stay in this browser.')
+    }
   }
 
   return (
-    <div>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-        {PAGES.map((p) => {
-          const on = pins.includes(p.href)
-          return (
-            <label
-              key={p.href}
-              style={{
-                display: 'flex', alignItems: 'center', gap: 10, padding: '8px 10px',
-                border: '1px solid var(--hair)', borderRadius: 6, cursor: 'pointer',
-                background: on ? 'color-mix(in srgb, var(--phosphor) 8%, transparent)' : 'transparent',
-              }}
-            >
-              <input type="checkbox" checked={on} onChange={() => toggle(p.href)} style={{ accentColor: '#35e0c0' }} />
-              <span style={{ fontFamily: 'var(--font-mono)', fontSize: 12, color: on ? 'var(--phosphor)' : 'var(--ink-2)' }}>{p.label}</span>
-            </label>
-          )
-        })}
-      </div>
-      <p style={{ fontFamily: 'var(--font-mono)', fontSize: 10, color: 'var(--ink-3)', marginTop: 10, letterSpacing: '0.06em' }}>
-        {saved === 'saving' && 'WRITING…'}
-        {saved === 'ok' && 'SYNCED TO oriz.in'}
-        {saved === 'off' && 'FIREBASE OFFLINE — set PUBLIC_FIREBASE_* to enable'}
-        {saved === 'idle' && 'pins sync across *.oriz.in'}
+    <div className="grid gap-2">
+      {PAGES.map((p) => (
+        <label key={p.href} className="flex cursor-pointer items-center gap-3 rounded-md border px-3 py-2 text-sm hover:bg-muted">
+          <input type="checkbox" className="size-4 accent-primary" checked={pins.includes(p.href)} onChange={() => toggle(p.href)} />
+          {p.label}
+        </label>
+      ))}
+      <p className="text-xs text-muted-foreground">
+        {note} {!uid && <a className="underline underline-offset-4" href="/me/sign-in/">Sign in to sync</a>}
       </p>
     </div>
   )
 }
 
 export default function Bookmarks() {
-  if (!publishableKey) {
-    return (
-      <p style={{ fontFamily: 'var(--font-mono)', fontSize: 12, color: 'var(--ink-3)' }}>
-        Sign-in configured at deploy. Public pages stay open to everyone.
-      </p>
-    )
-  }
+  if (!firebaseConfig) return <Panel />
   return (
-    <ClerkProvider publishableKey={publishableKey}>
-      <SignedOut>
-        <SignInButton mode="modal">
-          <button className="btn-ghost" type="button">Sign in to pin pages</button>
-        </SignInButton>
-      </SignedOut>
-      <SignedIn>
-        <Panel />
-      </SignedIn>
-    </ClerkProvider>
+    <AuthProvider firebaseConfig={firebaseConfig}>
+      <Panel />
+    </AuthProvider>
   )
 }

@@ -1,0 +1,56 @@
+---
+// Grouped sidebar for oriz.in/me in the kit's shadcn style. Desktop shows it as a rail;
+// phones get the same groups inside a "Browse pages" disclosure above the content.
+import { buttonVariants, cn } from '@chirag127/oriz-shell'
+import { NAV_GROUPS, isCurrent, norm } from '~/lib/nav'
+
+interface Props {
+  mobile?: boolean
+}
+const { mobile = false } = Astro.props
+const path = norm(Astro.url.pathname)
+const link = (href: string, sub = false) =>
+  cn(
+    buttonVariants({ variant: 'ghost', size: 'sm' }),
+    'h-8 w-full justify-start font-normal',
+    sub && 'pl-6 text-muted-foreground',
+    isCurrent(path, href) && 'bg-muted font-medium text-foreground',
+  )
+const groupOpen = (hrefs: string[]) => mobile ? false : hrefs.some((h) => path.startsWith(norm(h)))
+---
+
+<nav
+  aria-label={mobile ? 'All pages (menu)' : 'All pages'}
+  class={mobile ? 'grid gap-2 p-2' : 'hidden w-64 shrink-0 border-r p-3 md:block'}
+>
+  {
+    NAV_GROUPS.map((g) => (
+      <details class="group" open={mobile || g.links.some((l) => path.startsWith(norm(l.href))) || (g.label === 'Work' && path === '/me/') || undefined}>
+        <summary class="flex cursor-pointer list-none items-center justify-between rounded-md px-2 py-1.5 text-xs font-medium text-muted-foreground hover:text-foreground [&::-webkit-details-marker]:hidden">
+          {g.label}
+          <span aria-hidden="true" class="transition-transform group-open:rotate-90">›</span>
+        </summary>
+        <ul class="mt-1 grid gap-0.5">
+          {g.links.map((l) => (
+            <li>
+              <a href={l.href} class={link(l.href)} aria-current={isCurrent(path, l.href) ? 'page' : undefined}>
+                {l.label}
+              </a>
+              {l.sub && groupOpen([l.href]) && (
+                <ul class="grid gap-0.5">
+                  {l.sub.map((s) => (
+                    <li>
+                      <a href={s.href} class={link(s.href, true)} aria-current={isCurrent(path, s.href) ? 'page' : undefined}>
+                        {s.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))}
+        </ul>
+      </details>
+    ))
+  }
+</nav>

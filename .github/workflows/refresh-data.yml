@@ -15,13 +15,10 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-          cache: npm
-
-      - run: npm ci
+          node-version: 24
 
       - name: Fetch all data
-        run: npm run fetch-data
+        run: npx -y tsx@4.19.2 scripts/fetch-data.ts
         env:
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
           LASTFM_USERNAME: ${{ secrets.LASTFM_USERNAME }}
