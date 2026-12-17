@@ -1,14 +1,41 @@
 ---
 type: Reference
-description: Design decisions evident in the chirag-me code and config.
+description: Design decisions for oriz-personal-me (formerly chirag-me), including the 2026-12-17 grill rounds that move the personal site to oriz.in/me/.
 tags: [decisions]
-generated: {by: claude-code, at: 2026-12-07}
+generated: {by: claude-code, at: 2026-12-17}
 ---
 
 # Decisions
 
-- Data is fetched at build time. There is no runtime backend. API snapshots are committed as JSON.
-- `npm run build` does not fetch data, so CI and deploy cannot wipe the snapshots.
+## Standing decisions
+
+- Data is fetched at build time. API snapshots are committed as JSON.
+- `build` does not fetch data, so CI and deploy cannot wipe the snapshots.
 - The digital twin uses retrieved records verbatim, so stale data shows as stale. The Ask box is model-backed (oz-ai) and may paraphrase.
-- Clerk and Firebase SSO are optional and gate nothing public.
-- Use npm, not pnpm, on Windows because pnpm skips the esbuild optional binary.
+
+## Personal site at oriz.in/me/ (owner decisions 2026-12-17)
+
+- Name and place: the GitHub repo `chirag127/chirag-me` is renamed `chirag127/oriz-personal-me`. GitHub
+  refused `oriz-me` and `oriz-me-site` with "name has been retired and cannot be reused". It is a submodule of
+  `chirag127/oriz-personal` at `subs/oriz-personal-me`, inside `oriz-site`. The old top-level `C:/ws` submodule
+  `repos/own/public/chirag-me` is removed.
+- URL: the site is served at `oriz.in/me/` (Astro `base: '/me'`). `me.oriz.in/*`, `chirag127.com/*` and
+  `www.chirag127.com/*` get wildcard 301s to the same path under `oriz.in/me/`. The PWA scope is `/me/`, so it
+  installs as its own app.
+- `oriz.in/personal/` lists Me as its item and links to `/me/`.
+- Old repo: port anything `chirag127/chirag127.com` has that oriz-personal-me lacks, then archive that repo and remove
+  its `C:/ws` submodule. `chirag127.github.io` and the private `me-site-private-data` stay separate.
+- Design: the oriz.in look from oriz-site's own kit copy (`subs/oriz-misc/subs/oriz-kit`), linked as
+  `@chirag127/oriz-shell` and `@chirag127/oriz-design`: shadcn/ui, Tailwind v4, Light, Dark and System theme.
+  Astro 7, AGPL-3.0-or-later, pnpm (like every oriz child).
+- Hosting: built and deployed by oriz-site like the other children. The old Pages project `oriz-me` no longer
+  exists. The GitHub Pages mirror (`mirror.oriz.in`) is dropped.
+- Sign-in: the oriz.in Firebase project through `@chirag127/auth`, Google plus email link. Email links go
+  through one shared Worker `oriz-auth` (kit template), sending with Resend from the `oriz.in` domain. Clerk
+  and the old Firebase project are removed. Bookmarks start fresh.
+- Net worth: owner-only. The numbers live in Firestore under `users/{ownerUid}/` and are shown after sign-in.
+  Nothing goes into the public build.
+- Personal pages stay public with a flag per page (2026-12-10 decision kept).
+- Analytics: the oriz fleet GA4, Microsoft Clarity, PostHog and Cloudflare Web Analytics IDs, with the same
+  consent gate as oriz.in. No ads. The kit Sentry error reporter starts after consent.
+- App wrappers: `package-android.yml` and `package-windows.yml` stay and point at `https://oriz.in/me/`.
